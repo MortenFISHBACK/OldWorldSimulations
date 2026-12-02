@@ -24,3 +24,4 @@
 | new-turn-step1-288-2026-12-02 | 2026-12-02 | e87f412c | 288 | 55 | batches/new-turn-step1-288-2026-12-02/report.md |
 | new-turn-step2-288-2026-12-02 | 2026-12-02 | 41837dc8 | 288 | 55 | batches/new-turn-step2-288-2026-12-02/report.md |
 | new-turn-step3-288-2026-12-02 | 2026-12-02 | 3ec1f42f | 288 | 56 | batches/new-turn-step3-288-2026-12-02/report.md |
+| fight-steps-288-2026-12-02 | 2026-12-02 | a3edf444 | 288 | 56 | batches/fight-steps-288-2026-12-02/report.md |

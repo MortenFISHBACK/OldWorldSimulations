@@ -1,0 +1,2 @@
+# Trial game (2026-12-02, a3edf444, L0102 seed 1, OWWT_NEW_TURN=mine)
+Ended 1244-379, no findings, 137 rules off on both sides (step 3's 136 + his-answer-by-points). Mine (new turn): CHARGE NOW JOB 7, FIGHT BY SCORING STEPS 3, HIS ANSWER 2, HUNT 2, HUNT STRUCK FIRST 2; the hunt line shows "(FIGHT BY SCORING STEPS: what the rules score at its end; ~X VP paid per wound)". Step 3's trial of the same game: 1242-375.

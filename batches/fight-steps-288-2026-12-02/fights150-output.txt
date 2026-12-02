@@ -1,0 +1,5 @@
+charges priced above 150 VP: 249
+made contact 193
+target gone by the end of the third round 181
+priced sum 69107; target VP given up by game end 52515 (244 found); charger VP given up by game end 9692
+unmatched target names 5
