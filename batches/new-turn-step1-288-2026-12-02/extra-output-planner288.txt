@@ -1,0 +1,3 @@
+games 288
+A {'declared': (1082, 3.76), 'contact': (792, 2.75), 'declared_300plus': (448, 1.56), 'declared_unknown_pts': (0, 0.0), 'charge_now_rows': (0, 0.0), 'setup_twice_no_charge': (0, 0.0), 'big_picks': (1733, 6.02)}
+B {'declared': (1488, 5.17), 'contact': (1022, 3.55), 'declared_300plus': (607, 2.11), 'declared_unknown_pts': (0, 0.0), 'charge_now_rows': (0, 0.0), 'setup_twice_no_charge': (326, 1.13), 'big_picks': (740, 2.57)}
