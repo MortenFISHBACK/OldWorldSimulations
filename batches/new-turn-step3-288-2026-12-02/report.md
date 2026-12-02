@@ -56,4 +56,4 @@ The speed flag in the hand-over (the step-0 set-up spot probe, up to 28 s a turn
 
 - Folder: /mnt/project-files/new-turn-step3-288-2026-12-02/. It holds merge-output.txt, extra-output.txt, extra-per-game.json, plan-times-per-game.tsv, play-check.txt and scripts/extra.py.
 - Replays: branch claude/project-thread-jn1klg, commit bf70ac2a, folders nt3-*. This batch is now the one on the site list, and step 2's logs left the tip.
-- Archive: OldWorldSimulations, the same branch.
+- Archive: OldWorldSimulations, the same branch, commit 4f08357 (96 rounds, checksums in SHA256SUMS).
