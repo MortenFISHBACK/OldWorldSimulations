@@ -1,0 +1,3 @@
+nt games 288 last turn seen {6: 288}
+A {'declared': 5.0, 'unit_moves': 25.8, 'plans': 6.0} plan median 1.2 slowest median 2.5
+B {'declared': 5.0, 'unit_moves': 25.7, 'plans': 6.0} plan median 1.2 slowest median 2.5

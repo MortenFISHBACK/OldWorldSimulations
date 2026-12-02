@@ -27,3 +27,4 @@
 | fight-steps-288-2026-12-02 | 2026-12-02 | a3edf444 | 288 | 56 | batches/fight-steps-288-2026-12-02/report.md |
 | new-turn-step4-288-2026-12-02 | 2026-12-02 | 65713637 | 288 | 56 | batches/new-turn-step4-288-2026-12-02/report.md |
 | hold-by-points-288-2026-12-02 | 2026-12-02 | 169d7d13 | 288 | 56 | batches/hold-by-points-288-2026-12-02/report.md |
+| charger-next-turn-288-2026-12-02 | 2026-12-02 | b707ea51 | 288 | 56 | batches/charger-next-turn-288-2026-12-02/report.md |

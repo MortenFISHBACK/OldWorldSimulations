@@ -1,0 +1,10 @@
+games 288
+pairs 144 margin new-old -0 ± 23 (1 SE)
+new side games won/same/lost by margin sign 143 0 145
+pairs better/worse/same 31 25 88
+plan median: new median 1.2 v old 1.2  (mean 1.2 v 1.2)
+slowest plan: new median 2.5 v old 2.5  (mean 2.6 v 2.5)
+plan seconds a game: new median 8.0 v old 7.9  (mean 8.1 v 8.1)
+minutes a game median 3.2
+new {'declared': 1439, 'front': 735, 'contact': 1057, 'rear': 155, 'flank': 549, 'fell short': 131}
+old {'declared': 1433, 'front': 713, 'flank': 563, 'contact': 1035, 'fell short': 128, 'rear': 157}
