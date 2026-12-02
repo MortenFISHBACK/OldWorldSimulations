@@ -1,0 +1,10 @@
+A HOLD BY POINTS rows 51 CHANGED 7
+  holds: 635  (units worth 118484 pts gave up 69900 VP by game end)
+  flees: 94  (units worth 11550 pts gave up 6023 VP by game end)
+  stands and shoots: 136  (units worth 18715 pts gave up 13240 VP by game end)
+  fires and flees: 4  (units worth 516 pts gave up 194 VP by game end)
+B HOLD BY POINTS rows 0 CHANGED 0
+  holds: 874  (units worth 156108 pts gave up 103396 VP by game end)
+  flees: 105  (units worth 10061 pts gave up 7113 VP by game end)
+  stands and shoots: 173  (units worth 21500 pts gave up 17273 VP by game end)
+  fires and flees: 12  (units worth 1258 pts gave up 923 VP by game end)
