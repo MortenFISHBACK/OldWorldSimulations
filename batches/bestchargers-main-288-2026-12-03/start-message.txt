@@ -1,0 +1,34 @@
+Start message for parts 21-47 of bestchargers-main-288-2026-12-03 (replace N and the two round numbers: N and N+48).
+BEFORE SENDING to part N: if /mnt/project-files/bestchargers-main-288-2026-12-03/part-N/local exists, the owner's container plays it: do not send.
+(The run script also refuses such a part, so a slip does no harm.) The owner's container plays from 48 downward.
+
+New batch, you are PART N. Read /mnt/project-files/bestchargers-main-288-2026-12-03/HOW-TO-RUN-A-PART.md and follow it with N = N (rounds N and N+48). The go file exists, so start right after the set-up. Build: main at 8fee9c33. The rules-off file names 130 rules (one of them for one side only). Owner: the thread "Test the planner against simple pricing". Reply when part-N/done exists.
+
+Part threads (part number, thread id):
+21	cmsg_01UAkEmFCZaVyiEY4rv4XRKjGpxz9nWjoaMhGd2bomLMrU
+22	cmsg_01UAkEmFCZaVyiEY4rv4XRKjU7g3oLYw6aKzZbE2er7j8U
+23	cmsg_01UAkEmFCZaVyiEY4rv4XRKj157wQC7WJcKft8zF2ZWY75
+24	cmsg_01UAkEmFCZaVyiEY4rv4XRKjBX7q66EkJM41HJXsxpzrBE
+25	cmsg_01UAkEmFCZaVyiEY4rv4XRKjXWQ3VQDiXvDiWEYvHTwDPo
+26	cmsg_01UAkEmFCZaVyiEY4rv4XRKjCx5wyx5dP9KFjK5mFXTjFq
+27	cmsg_01UAkEmFCZaVyiEY4rv4XRKjGkWXzV86P5hXHZATsSMe6V
+28	cmsg_01UAkEmFCZaVyiEY4rv4XRKj5MxTXoCm35P1wbz9ZKZmB5
+29	cmsg_01UAkEmFCZaVyiEY4rv4XRKj43vVS95Z8YQEARrJmBxzAX
+30	cmsg_01UAkEmFCZaVyiEY4rv4XRKjTboAFtw2DXQfnCmerpPYgZ
+31	cmsg_01UAkEmFCZaVyiEY4rv4XRKjXDpsg1PBSF5VWG7Dh6Tv2B
+32	cmsg_01UAkEmFCZaVyiEY4rv4XRKjULSFeJTTUS9pvMSxuJoaMi
+33	cmsg_01UAkEmFCZaVyiEY4rv4XRKj9CTKpAcaEapaQgnYSEoRip
+34	cmsg_01UAkEmFCZaVyiEY4rv4XRKjPo6eNCcxfmywWo1rAPu4B8
+35	cmsg_01UAkEmFCZaVyiEY4rv4XRKjHwvySVQTw3mPfj6uQLDqN9
+36	cmsg_01UAkEmFCZaVyiEY4rv4XRKjTD4hve9AiHr3QMBxZBSkuN
+37	cmsg_01UAkEmFCZaVyiEY4rv4XRKjHcS7ueYMkPt2q4dNYiowKG
+38	cmsg_01UAkEmFCZaVyiEY4rv4XRKj1MwHxutnbxvhxBYceMujAx
+39	cmsg_01UAkEmFCZaVyiEY4rv4XRKj9LQczcW6x6puBxxi3poHhU
+40	cmsg_01UAkEmFCZaVyiEY4rv4XRKjJwLFdgNMQKSX59yM57exGJ
+41	cmsg_01UAkEmFCZaVyiEY4rv4XRKjXaeyEbM7vQTEnLtRQSUmu5
+42	cmsg_01UAkEmFCZaVyiEY4rv4XRKjFxsB4ZNeW8YxgAiSxRBq1z
+43	cmsg_01UAkEmFCZaVyiEY4rv4XRKj7ctVfAEMYSVhH6GXraa6ua
+44	cmsg_01UAkEmFCZaVyiEY4rv4XRKjABYg6HzWpiXYfyHkotdyUQ
+45	cmsg_01UAkEmFCZaVyiEY4rv4XRKjS6gnobSPjdJ96mrFUHXx6D
+46	cmsg_01UAkEmFCZaVyiEY4rv4XRKjMNaaFhog8EZnNWhSaauV3V
+47	cmsg_01UAkEmFCZaVyiEY4rv4XRKjMotJwEEi8G8ZdkJH2QWLe6
