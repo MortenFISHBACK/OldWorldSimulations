@@ -30,3 +30,4 @@
 | charger-next-turn-288-2026-12-02 | 2026-12-02 | b707ea51 | 288 | 56 | batches/charger-next-turn-288-2026-12-02/report.md |
 | still-tied-288-2026-12-02 | 2026-12-02 | d015ba63 | 288 | 56 | batches/still-tied-288-2026-12-02/report.md |
 | markers-288-2026-12-02 | 2026-12-03 | 5fd14071 | 288 | 57 | batches/markers-288-2026-12-02/report.md |
+| bestchargers-288-2026-12-03 | 2026-12-03 | 8e68d7a9 | 288 | 57 | batches/bestchargers-288-2026-12-03/report.md |
