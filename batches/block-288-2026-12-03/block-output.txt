@@ -1,0 +1,2 @@
+A {'block NOT AS PRICED': 42, 'block rows': 126, 'block rows CHANGED': 126, 'his charger: charged another unit': 16, 'his charger: charged the blocker': 10, 'his charger: no charge': 88, 'his charger: still charged the friend': 12}
+B {}

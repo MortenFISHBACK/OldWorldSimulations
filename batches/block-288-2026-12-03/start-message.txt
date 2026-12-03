@@ -1,0 +1,55 @@
+Start message for all 48 parts of block-288-2026-12-03 (replace N; rounds N and N+48). The batch waits for the go file, which the owner creates when the best-chargers-on-main batch is merged, so parts can be sent before that: they wait.
+Skip a part whose folder has a file named local (the owner's container plays it).
+The owner's container plays from part 48 downward, one part at a time; please send from part 1 upward.
+
+New batch, you are PART N. Read /mnt/project-files/block-288-2026-12-03/HOW-TO-RUN-A-PART.md and follow it with N = N (rounds N and N+48). Do the set-up now and start when the go file exists (the how-to has a waiter). Build: branch claude/project-thread-dkte66 at 102e5ca0, not main. The rules-off file names 130 rules (one of them for one side only). Owner: the thread "Test the planner against simple pricing". Reply when part-N/done exists.
+
+Part threads (part number, thread id):
+1	cmsg_01UAkEmFCZaVyiEY4rv4XRKj38DRZLwcp9SXFXEGuiao76
+2	cmsg_01UAkEmFCZaVyiEY4rv4XRKj1zoPkpAdn1rR7yZXhszdAC
+3	cmsg_01UAkEmFCZaVyiEY4rv4XRKjGq89HdxhCVxKh31i4PXUQP
+4	cmsg_01UAkEmFCZaVyiEY4rv4XRKj7EEv4AWrbPfQVzVGgw9FnZ
+5	cmsg_01UAkEmFCZaVyiEY4rv4XRKj3TSP5kog5M3FbeJW2oeMkJ
+6	cmsg_01UAkEmFCZaVyiEY4rv4XRKjVgaNFvuJNBJ9LHpzs6QRYX
+7	cmsg_01UAkEmFCZaVyiEY4rv4XRKjTUco1JTpfDYkUnVSv8xCKQ
+8	cmsg_01UAkEmFCZaVyiEY4rv4XRKjHXtAgaDaBvRgeNL5c5uQYe
+9	cmsg_01UAkEmFCZaVyiEY4rv4XRKjCxoihw9Fi4RyyPKMmLvVkL
+10	cmsg_01UAkEmFCZaVyiEY4rv4XRKjM4D6uyioqd2gRL6B4oeoGc
+11	cmsg_01UAkEmFCZaVyiEY4rv4XRKj6KdDDSejKDeStDZxccdkYh
+12	cmsg_01UAkEmFCZaVyiEY4rv4XRKj6ApRRAU4QfrCmnca2Nce74
+13	cmsg_01UAkEmFCZaVyiEY4rv4XRKjTnuRVK2XoyoMcpAYBBHiPg
+14	cmsg_01UAkEmFCZaVyiEY4rv4XRKj4HaJr8XJT7z3APkzh6nYVc
+15	cmsg_01UAkEmFCZaVyiEY4rv4XRKj51r9AEqqhpVKZCwFngiHYq
+16	cmsg_01UAkEmFCZaVyiEY4rv4XRKj5u4KCKUrNjYooiYBYgv57D
+17	cmsg_01UAkEmFCZaVyiEY4rv4XRKj3LeNRR1bVxDEJRc2vjjphS
+18	cmsg_01UAkEmFCZaVyiEY4rv4XRKjR9avPCsUfG5emjwWzRRKC2
+19	cmsg_01UAkEmFCZaVyiEY4rv4XRKj9eqwAQFzkvrANd3C1UddjE
+20	cmsg_01UAkEmFCZaVyiEY4rv4XRKjW9F7KhK6J1DuEnGR5xsuxg
+21	cmsg_01UAkEmFCZaVyiEY4rv4XRKjGpxz9nWjoaMhGd2bomLMrU
+22	cmsg_01UAkEmFCZaVyiEY4rv4XRKjU7g3oLYw6aKzZbE2er7j8U
+23	cmsg_01UAkEmFCZaVyiEY4rv4XRKj157wQC7WJcKft8zF2ZWY75
+24	cmsg_01UAkEmFCZaVyiEY4rv4XRKjBX7q66EkJM41HJXsxpzrBE
+25	cmsg_01UAkEmFCZaVyiEY4rv4XRKjXWQ3VQDiXvDiWEYvHTwDPo
+26	cmsg_01UAkEmFCZaVyiEY4rv4XRKjCx5wyx5dP9KFjK5mFXTjFq
+27	cmsg_01UAkEmFCZaVyiEY4rv4XRKjGkWXzV86P5hXHZATsSMe6V
+28	cmsg_01UAkEmFCZaVyiEY4rv4XRKj5MxTXoCm35P1wbz9ZKZmB5
+29	cmsg_01UAkEmFCZaVyiEY4rv4XRKj43vVS95Z8YQEARrJmBxzAX
+30	cmsg_01UAkEmFCZaVyiEY4rv4XRKjTboAFtw2DXQfnCmerpPYgZ
+31	cmsg_01UAkEmFCZaVyiEY4rv4XRKjXDpsg1PBSF5VWG7Dh6Tv2B
+32	cmsg_01UAkEmFCZaVyiEY4rv4XRKjULSFeJTTUS9pvMSxuJoaMi
+33	cmsg_01UAkEmFCZaVyiEY4rv4XRKj9CTKpAcaEapaQgnYSEoRip
+34	cmsg_01UAkEmFCZaVyiEY4rv4XRKjPo6eNCcxfmywWo1rAPu4B8
+35	cmsg_01UAkEmFCZaVyiEY4rv4XRKjHwvySVQTw3mPfj6uQLDqN9
+36	cmsg_01UAkEmFCZaVyiEY4rv4XRKjTD4hve9AiHr3QMBxZBSkuN
+37	cmsg_01UAkEmFCZaVyiEY4rv4XRKjHcS7ueYMkPt2q4dNYiowKG
+38	cmsg_01UAkEmFCZaVyiEY4rv4XRKj1MwHxutnbxvhxBYceMujAx
+39	cmsg_01UAkEmFCZaVyiEY4rv4XRKj9LQczcW6x6puBxxi3poHhU
+40	cmsg_01UAkEmFCZaVyiEY4rv4XRKjJwLFdgNMQKSX59yM57exGJ
+41	cmsg_01UAkEmFCZaVyiEY4rv4XRKjXaeyEbM7vQTEnLtRQSUmu5
+42	cmsg_01UAkEmFCZaVyiEY4rv4XRKjFxsB4ZNeW8YxgAiSxRBq1z
+43	cmsg_01UAkEmFCZaVyiEY4rv4XRKj7ctVfAEMYSVhH6GXraa6ua
+44	cmsg_01UAkEmFCZaVyiEY4rv4XRKjABYg6HzWpiXYfyHkotdyUQ
+45	cmsg_01UAkEmFCZaVyiEY4rv4XRKjS6gnobSPjdJ96mrFUHXx6D
+46	cmsg_01UAkEmFCZaVyiEY4rv4XRKjMNaaFhog8EZnNWhSaauV3V
+47	cmsg_01UAkEmFCZaVyiEY4rv4XRKjMotJwEEi8G8ZdkJH2QWLe6
+48	cmsg_01UAkEmFCZaVyiEY4rv4XRKj1LyAEjsbe9pzwB1CU19ESC
