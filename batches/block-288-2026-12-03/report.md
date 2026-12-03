@@ -72,3 +72,5 @@
 ## Where things are
 
 - **Folder:** /mnt/project-files/block-288-2026-12-03/. It holds merge-output.txt, block-output.txt, extra-output.txt, check-rounds-output.txt, trial.md, start-message.txt and scripts/ (block.py, check_rounds.py, extra.py).
+- **Replays:** branch claude/project-thread-jn1klg, commit d7afbde809 (bk-* folders, now the batch on the site list).
+- **Archive:** OldWorldSimulations, the same branch, commit bc66425.
