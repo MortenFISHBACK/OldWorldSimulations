@@ -1,0 +1,12 @@
+MOVE KINDS rows: {('A', 'CHANGED'): 102, ('A', 'count only'): 366}
+by kind: {('A', 'wheel'): 45, ('A', 'reform'): 83, ('A', 'redress'): 7, ('A', 'pivot'): 135, ('A', 'turn about'): 95, ('A', 'step sideways'): 73, ('A', 'steps sideways'): 29, ('A', 'turns about'): 1}
+NOT AS PRICED: A 535 B 550
+kills 726 686 40
+objectives 581 566 15
+leaders 39 35 4
+A thinking s per computer turn: median 8.59 90th 17.12 max 202.77 turns 2016
+B thinking s per computer turn: median 8.32 90th 16.88 max 130.99 turns 2016
+EX MOVE KINDS: +5.5 VP: Razorgor 2 wheels and moves off: a move the fast list did not have before (a wheel of 90° without a march); the best without it: standing with no set-up on it ~0 VP | CHANGED: +5.5 VP v +0.0 VP inste
+EX MOVE KINDS: +64.7 VP: Wargor (Mantle of Drifting Shadow) hunts: a move the fast list did not have before (a reform where it stands)
+EX MOVE KINDS: +50.2 VP: Gors (Obsidian Lodestone) hunts: a move the fast list did not have before (a redress of its ranks (+5 in the front rank))
+EX MOVE KINDS: +3.0 VP: Iron Daemon 2 hunts: a move the fast list did not have before (its move, then a pivot 31° to its right)

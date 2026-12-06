@@ -1,0 +1,7 @@
+pivot after a move                 rows  172  NOT AS PRICED   35
+turn about                         rows  106  NOT AS PRICED    6
+step sideways                      rows   99  NOT AS PRICED    0
+reform                             rows   78  NOT AS PRICED    0
+redress                            rows    7  NOT AS PRICED    0
+90-degree wheel without a march    rows    6  NOT AS PRICED    0
+all 468 41
