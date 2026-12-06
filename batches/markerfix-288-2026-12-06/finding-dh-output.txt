@@ -1,0 +1,24 @@
+
+ dear units: A 829 B 828
+  HOLDING: charged, charger NOT named in the row                              A    1 units    236 VP | B    0 units      0 VP | diff   +0.8 a game
+  HOLDING: charged, charger named, gain priced above risk                     A    2 units    398 VP | B    0 units      0 VP | diff   +1.4 a game
+  HOLDING: charged, row saw risk above the gain (charger NOT named)           A    2 units    420 VP | B    0 units      0 VP | diff   +1.5 a game
+  HOLDING: charged, row saw risk above the gain (charger named)               A    4 units   1186 VP | B    0 units      0 VP | diff   +4.1 a game
+  gave up                                                                     A  277 units  88879 VP | B  276 units  87565 VP | diff   +4.6 a game
+  it charged                                                                  A   62 units  22237 VP | B   62 units  22255 VP | diff   -0.1 a game
+  no charge involved (shot, magic, panic, other)                              A   70 units  23101 VP | B   71 units  21218 VP | diff   +6.5 a game
+  was charged after a new-turn job (hold job first)                           A    1 units    398 VP | B    0 units      0 VP | diff   +1.4 a game
+  was charged after a new-turn job (other job)                                A   38 units  14025 VP | B   50 units  16812 VP | diff   -9.7 a game
+  was charged on another job (advance, close in, shoot)                       A   97 units  26878 VP | B   93 units  27280 VP | diff   -1.4 a game
+
+ cheap units: A 2664 B 2665
+  HOLDING: charged, charger NOT named in the row                              A   14 units   1315 VP | B   14 units   1171 VP | diff   +0.5 a game
+  HOLDING: charged, charger named, gain priced above risk                     A   25 units   1720 VP | B   35 units   2524 VP | diff   -2.8 a game
+  HOLDING: charged, row saw risk above the gain (charger NOT named)           A    4 units    366 VP | B    9 units   1069 VP | diff   -2.4 a game
+  HOLDING: charged, row saw risk above the gain (charger named)               A   32 units   3391 VP | B   45 units   4330 VP | diff   -3.3 a game
+  gave up                                                                     A 1268 units 134865 VP | B 1321 units 140549 VP | diff  -19.7 a game
+  it charged                                                                  A  217 units  21215 VP | B  179 units  18498 VP | diff   +9.4 a game
+  no charge involved (shot, magic, panic, other)                              A  482 units  54188 VP | B  490 units  54055 VP | diff   +0.5 a game
+  was charged after a new-turn job (hold job first)                           A   15 units   1647 VP | B    8 units    733 VP | diff   +3.2 a game
+  was charged after a new-turn job (other job)                                A   74 units   7609 VP | B  105 units  11580 VP | diff  -13.8 a game
+  was charged on another job (advance, close in, shoot)                       A  405 units  43414 VP | B  436 units  46589 VP | diff  -11.0 a game

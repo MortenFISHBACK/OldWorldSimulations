@@ -1,0 +1,13 @@
+('BaggageTrainDestroyed', True) A 56 14000 B 42 10500 diff/game 12.2
+('Hill', True) A 123 12300 B 126 12600 diff/game -1.0
+('StrategicLocation', True) A 1628 48840 B 1648 49440 diff/game -2.1
+('AChanceEncounter', 'BaggageTrainDestroyed') 1250 1250 0
+('CloseQuarters', 'StrategicLocation') 9060 8820 240
+('DrawnBattlelines', 'BaggageTrainDestroyed') 4000 2250 1750
+('DrawnBattlelines', 'StrategicLocation') 17820 17760 60
+('Encirclement', 'BaggageTrainDestroyed') 2500 2500 0
+('Encirclement', 'StrategicLocation') 11610 13530 -1920
+('KingOfTheHill', 'BaggageTrainDestroyed') 2750 1500 1250
+('KingOfTheHill', 'Hill') 12300 12600 -300
+('UponTheFieldOfGlory', 'BaggageTrainDestroyed') 3500 3000 500
+('UponTheFieldOfGlory', 'StrategicLocation') 10350 9330 1020

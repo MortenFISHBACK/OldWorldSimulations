@@ -1,0 +1,33 @@
+*                    later: Herdstone                           A       0 B      52
+*                    later: The hill                            A       0 B      23
+*                    later: The special feature                 A       1 B     205
+*                    later: baggage                             A       0 B     184
+cheap Core           moves                                      A    4427 B    4420
+cheap Core           objective-later pull, job not hold         A       1 B     449
+cheap Core           objective-later, job hold                  A     175 B     388
+cheap Core           objective-now in the move, job not hold    A     354 B     179
+cheap Core           vp later                                   A      68 B   33295
+cheap character      moves                                      A     804 B     800
+cheap character      objective-later pull, job not hold         A       0 B       2
+cheap character      objective-later, job hold                  A       0 B       2
+cheap character      vp later                                   A       0 B     202
+cheap not Core       moves                                      A    3080 B    3106
+cheap not Core       objective-later pull, job not hold         A       0 B       7
+cheap not Core       objective-later, job hold                  A      13 B       5
+cheap not Core       objective-now in the move, job not hold    A       4 B       1
+cheap not Core       vp later                                   A       0 B     921
+dear Core            moves                                      A     918 B     906
+dear Core            objective-later pull, job not hold         A       0 B       6
+dear Core            objective-later, job hold                  A      56 B      21
+dear Core            objective-now in the move, job not hold    A     102 B      10
+dear Core            vp later                                   A       0 B    1056
+dear character       moves                                      A    1106 B    1121
+dear character       objective-later, job hold                  A       7 B       1
+dear character       objective-now in the move, job not hold    A       2 B       1
+dear not Core        moves                                      A     543 B     542
+dear not Core        objective-later, job hold                  A      25 B       0
+dear not Core        objective-now in the move, job not hold    A       4 B       5
+B ((1, 'L0102', '1'), 'Gors (Ring of Doom)', 1, 'charge #12139 Primal Warherd', 'MOVE SPLIT: go at #12139 Primal Warherd without marching (its wizards cast) (its wheel and the way cost more than the straight line: it ends 1.8" short of that spot; WORTH is for where it ends) [TAKEN]: worth +29.2 = later +54.9, cover -29.7, max-cut -1.4, cast +1.4, cast-next +1.4, support +2.6 (Herdstone in 2 more turns) - ris')
+B ((1, 'L0102', '1'), 'Tuskgor Chariot 1', 1, 'charge #12139 Primal Warherd', 'MOVE SPLIT: close in on #12139 Primal Warherd from its flank (outside its front arc: its charge cannot reach you there, and yours hits its flank): next turn its charge reach 100%, win first round 11% (its wheel and the way cost more than the straight line: it ends 3.4" short of that spot; WORTH is for where it ends) [TAKEN]: wor')
+B ((1, 'L0102', '1'), 'Gors (Ring of Doom)', 2, 'charge #12139 Primal Warherd', 'MOVE SPLIT: go at #12139 Primal Warherd as far as it can [TAKEN]: worth +60.9 = later +54.9, cover -1.4, max-cut -0.7, cast +1.4, cast-next +0.7, support +6.1 (Herdstone in 2 more turns) - risk 0.0 | move next to Mine\'s baggage train (29.2" away, held by the enemy (Ungors 1); a unit within 6" of its edge counts) (its wheel and t')
+A ((96, 'L3234', '1'), 'Glade Riders 1', 1, 'charge #12133 Chaos Lord (General)', 'MOVE SPLIT: advance on #12133 Chaos Lord (General), 4.5" keeping its facing (the furthest legal spot toward it: a full wheel to face it is blocked) [TAKEN]: worth -10.0 = later +67.5, shots +9.2, support +0.6 (The special feature in 1 more turn) - risk 87.3 (destroyed 0.98 x 107.0 = 104.4; quarter 0.02 x 54.0 = 1.0; lost-charge ')

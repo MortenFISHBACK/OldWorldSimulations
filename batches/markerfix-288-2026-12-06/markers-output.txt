@@ -1,0 +1,3 @@
+marker slots (markers x 12 turn ends) 7584 held by nobody 3998
+A {'HOLDERS BY POINTS': 1788, 'HOLDERS BY POINTS CHANGED': 1209, 'dear_holders': 117, 'dear_holders_gave_up': 23, 'dear_holders_vp_given_up': 7038, 'marker_hold_points': 75140, 'marker_holds': 1807, 'vp_objectives': 174840}
+B {'dear_holders': 118, 'dear_holders_gave_up': 26, 'dear_holders_vp_given_up': 7659, 'marker_hold_points': 72540, 'marker_holds': 1816, 'vp_objectives': 165760}
