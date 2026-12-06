@@ -1,0 +1,12 @@
+wood                         A   311  B     0
+wood CHANGED                 A   311  B     0
+nap                          A   208  B   368
+nap terrain                  A    28  B   187
+again                        A   223  B   343
+again still short            A    47  B   188
+again still short terrain    A    22  B   167
+kills 731 749 -18
+objectives 569 572 -3
+leaders 42 44 -2
+A thinking s per computer turn: median 8.25 90th 17.97
+B thinking s per computer turn: median 8.36 90th 18.2
