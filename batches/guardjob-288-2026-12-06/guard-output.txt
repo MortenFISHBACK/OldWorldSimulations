@@ -1,0 +1,35 @@
+games 288
+('A', 'GUARD JOB CHANGED') 59
+('A', 'GUARD JOB move lines') 54
+('A', 'GUARD JOB rows') 59
+('A', 'NOT AS PRICED') 538
+('A', 'NOT AS PRICED on a GUARD JOB') 10
+('A', 'own train lost, no GUARD JOB row by owner in that or the 2 turns before') 31
+('A', 'own train lost, owner had a GUARD JOB row in that or the 2 turns before') 14
+('A', 'trains destroyed (by this side)') 40
+('B', 'NOT AS PRICED') 551
+('B', 'own train lost, no GUARD JOB row by owner in that or the 2 turns before') 40
+('B', 'trains destroyed (by this side)') 45
+kills 736 747 -11
+objectives 580 586 -6
+leaders 41 41 0
+A thinking s per computer turn: median 7.98 90th 16.39
+A VP kept off per guard row: median 145.8
+B thinking s per computer turn: median 7.95 90th 16.75
+distinct unit names on guard job: A 43 B 0
+unit A Jade Lancers (Ruby Ring of Ruin) 4
+unit A Daemonsmith Sorcerer 1 3
+unit A Archmage 3
+unit A Primal Warherd 2
+unit A Gyrocopter 2
+unit A Shugengan General 2
+unit A Tuskgor Chariot 2 2
+unit A Empire Engineer 1 2
+unit A Skin Wolves 2
+unit A Thundertusk (Renegade 2.0) 2
+unit A Sky Lantern 2
+unit A Chaos Warriors 2
+EX GUARD JOB: +170.8 VP: GUARD JOB: Deepwood Scouts can touch your baggage train in 1 turn (70%) and destroy it for 250 VP at its next Start of Turn unless it is charged first; from here this unit charges it there 100% (nobody else can): ~175 VP kept; it gives up ~4.2 VP elsewhere (the move it would ma
+EX GUARD JOB: +175.0 VP: GUARD JOB: Orc Warboss can touch your baggage train in 1 turn (70%) and destroy it for 250 VP at its next Start of Turn unless it is charged first; from here this unit charges it there 100% (nobody else can): ~175 VP kept; it gives up nothing elsewhere: worth ~175 VP; Iron Daem
+EX GUARD JOB: +82.5 VP: GUARD JOB: Shugengan Lord (Meteor Hammer, General) can touch your baggage train in 1 turn (95%) and destroy it for 250 VP at its next Start of Turn unless it is charged first; from here this unit charges it there 35% (nobody else can): ~82.5 VP kept; it gives up nothing elsewher
+EX GUARD JOB: +149.9 VP: GUARD JOB: Shugengan Lord (Meteor Hammer, General) can touch your baggage train in 1 turn (95%) and destroy it for 250 VP at its next Start of Turn unless it is charged first; from here this unit charges it there 83% (nobody else can): ~197.9 VP kept; it gives up ~48.1 VP elsew
