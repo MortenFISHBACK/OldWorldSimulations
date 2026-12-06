@@ -36,3 +36,4 @@
 | asprice-288-2026-12-03 | 2026-12-06 | 3d856ca6 | 288 | 60 | batches/asprice-288-2026-12-03/report.md |
 | movekinds-288-2026-12-06 | 2026-12-06 | 490a70f1 | 288 | 60 | batches/movekinds-288-2026-12-06/report.md |
 | markerfix-288-2026-12-06 | 2026-12-06 | b9a2b756 | 287 | 61 | batches/markerfix-288-2026-12-06/report.md |
+| jobmoveagain-288-2026-12-06 | 2026-12-06 | aceb27ab | 288 | 61 | batches/jobmoveagain-288-2026-12-06/report.md |

@@ -1,0 +1,16 @@
+JOB MOVE AGAIN rows by side, job priced, chose instead:
+  ('A', 'HUNT', 'it stays') 20
+  ('A', 'HUNT', 'its HUNT to') 240
+  ('A', 'HUNT', 'its SET UP to') 7
+  ('A', 'HUNT', "the old list's move") 55
+  ('A', 'SET UP', 'it stays') 3
+  ('A', 'SET UP', 'its HUNT to') 1
+  ('A', 'SET UP', 'its SET UP to') 11
+  ('A', 'SET UP', "the old list's move") 2
+rows a game (games with N rows): {0: 110, 1: 84, 2: 52, 3: 25, 4: 10, 5: 6, 6: 1}
+NOT AS PRICED: A 392 B 547 | A after a JOB MOVE AGAIN of that unit that turn 194
+kills 735 721 13
+objectives 579 584 -6
+leaders 43 40 3
+A thinking s per computer turn: median 8.51 90th 17.93 turns 2016
+B thinking s per computer turn: median 8.34 90th 17.49 turns 2016
