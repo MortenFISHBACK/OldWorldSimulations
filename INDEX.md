@@ -40,3 +40,4 @@
 | wood-288-2026-12-06 | 2026-12-06 | ba938957 | 288 | 61 | batches/wood-288-2026-12-06/report.md |
 | escape-288-2026-12-06 | 2026-12-06 | 7f8ef70c | 288 | 61 | batches/escape-288-2026-12-06/report.md |
 | guardjob-288-2026-12-06 | 2026-12-06 | 565fdec8 | 288 | 62 | batches/guardjob-288-2026-12-06/report.md |
+| bestmove-288-2026-12-06 | 2026-12-06 | d0899638 | 288 | 62 | batches/bestmove-288-2026-12-06/report.md |

@@ -1,0 +1,18 @@
+games (ended) 286
+('A', 'BEST PRICED MOVE', 'CHANGED') 2605
+('A', 'BEST PRICED MOVE', 'rows') 2605
+('A', 'NOT AS PRICED') 508
+('A', 'ONE OBJECTIVE LATER', 'CHANGED') 190
+('A', 'ONE OBJECTIVE LATER', 'rows') 190
+('B', 'NOT AS PRICED') 569
+kills 732 716 16
+objectives 590 573 17
+leaders 41 38 3
+A thinking s per computer turn: median 8.03 90th 16.4
+B thinking s per computer turn: median 7.95 90th 15.99
+EX BEST PRICED MOVE: +21.1 VP: move to (26.1, 30.1) | CHANGED: +40.9 VP v +19.8 VP instead of its job's first move
+EX BEST PRICED MOVE: +67.5 VP: move to (36.7, 44.5) | CHANGED: +67.5 VP v +0.0 VP instead of its job's first move
+EX BEST PRICED MOVE: +23.9 VP: move to (47.3, 23.6) | CHANGED: +23.9 VP v +0.0 VP instead of its job's first move
+EX ONE OBJECTIVE LATER: -60.0 VP: move to (36.8, 42.1): The special feature in 1 more turn (ONE OBJECTIVE LATER: ~67.5 VP less the ~60 VP of the objective it stands on, given up) | CHANGED: +7.5 VP v +67.5 VP instead of the walk counted in full
+EX ONE OBJECTIVE LATER: -30.0 VP: move to (44.4, 32.3): The special feature in 1 more turn (ONE OBJECTIVE LATER: ~195 VP less the ~30 VP of the objective it stands on, given up) | CHANGED: +165.0 VP v +195.0 VP instead of the walk counted in full
+EX ONE OBJECTIVE LATER: -60.0 VP: move to (54.4, 27.5): The special feature in 1 more turn (ONE OBJECTIVE LATER: ~110 VP less the ~60 VP of the objective it stands on, given up) | CHANGED: +50.0 VP v +110.0 VP instead of the walk counted in full
