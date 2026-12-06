@@ -33,3 +33,4 @@
 | bestchargers-288-2026-12-03 | 2026-12-03 | 8e68d7a9 | 288 | 57 | batches/bestchargers-288-2026-12-03/report.md |
 | bestchargers-main-288-2026-12-03 | 2026-12-03 | 8fee9c33 | 288 | 59 | batches/bestchargers-main-288-2026-12-03/report.md |
 | block-288-2026-12-03 | 2026-12-03 | 102e5ca0 | 288 | 57 | batches/block-288-2026-12-03/report.md |
+| asprice-288-2026-12-03 | 2026-12-06 | 3d856ca6 | 288 | 60 | batches/asprice-288-2026-12-03/report.md |

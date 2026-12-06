@@ -1,0 +1,7 @@
+MOVE SHORT WHY causes (a row may name two)
+difficult terrain              A   199  B   243
+no march / march test failed   A    43  B    41
+skirmisher model by model      A    47  B    45
+something in its way           A   288  B   406
+unknown                        A   128  B    98
+wheel cost over budget         A    49  B   294

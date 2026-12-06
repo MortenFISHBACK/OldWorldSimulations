@@ -1,0 +1,17 @@
+job     move as priced             A priced A not made B priced B not made
+HUNT    straight ahead                  745        171      735        179
+HUNT    wheel                           667        146      693        189
+HUNT    turn then move to a side        344         76      379        238
+HUNT    step back                       153         22      148        113
+HUNT    behind, facing changed          108         21      105         43
+HUNT    start not found                  41          9       45         17
+HUNT    stays                            20          0       24          0
+SET UP  straight ahead                  112         18      108         14
+SET UP  wheel                            51         11       48         11
+SET UP  step back                        21          9       20         11
+SET UP  turn then move to a side         18          2       17          7
+SET UP  stays                            16          0       14          0
+SET UP  behind, facing changed            7          1        5          0
+SET UP  start not found                   2          1        4          2
+A priced 2305 not made 487
+B priced 2345 not made 824

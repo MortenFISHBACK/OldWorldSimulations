@@ -1,0 +1,3 @@
+rounds passed 96 of 96
+manoeuvres made by hunt/set-up: side A 151 side B 0
+rounds with side B manoeuvres: none
