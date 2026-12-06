@@ -1,0 +1,14 @@
+('A', 'CHANGED') 11
+('A', 'instead of hold') 11
+('A', 'rows') 756
+kills 726 736 -10
+objectives 583 597 -15
+leaders 40 42 -2
+A thinking s per computer turn: median 7.96 90th 16.61
+B thinking s per computer turn: median 8.01 90th 16.87
+EX ESCAPE BOTH WAYS: +11.3 VP: flees: a break that gets away counted lost ~6% of its points on hold as on flee; holding loses ~78.9 VP, fleeing ~67.5 VP (without it ~64.7 and ~67.5) | CHANGED: -67.5 VP v -78.9 VP instead of hold
+EX ESCAPE BOTH WAYS: +0.7 VP: flees: a break that gets away counted lost ~31% of its points on hold as on flee; holding loses ~67.6 VP, fleeing ~66.9 VP (without it ~65.2 and ~66.9) | CHANGED: -66.9 VP v -67.6 VP instead of hold
+EX ESCAPE BOTH WAYS: +5.6 VP: flees: a break that gets away counted lost ~24% of its points on hold as on flee; holding loses ~44.5 VP, fleeing ~38.9 VP (without it ~24.4 and ~38.9) | CHANGED: -38.9 VP v -44.5 VP instead of hold
+EX ESCAPE BOTH WAYS: +2.2 VP: flees: a break that gets away counted lost ~21% of its points on hold as on flee; holding loses ~131.2 VP, fleeing ~129 VP (without it ~128.7 and ~129) | CHANGED: -129.0 VP v -131.2 VP instead of hold
+EX ESCAPE BOTH WAYS: +0.9 VP: flees: a break that gets away counted lost ~12% of its points on hold as on flee; holding loses ~121.8 VP, fleeing ~121 VP (without it ~118.8 and ~121) | CHANGED: -121.0 VP v -121.8 VP instead of hold
+EX ESCAPE BOTH WAYS: +11.4 VP: flees: a break that gets away counted lost ~21% of its points on hold as on flee; holding loses ~86.8 VP, fleeing ~75.4 VP (without it ~50.1 and ~75.4) | CHANGED: -75.4 VP v -86.8 VP instead of hold

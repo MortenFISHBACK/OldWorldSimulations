@@ -38,3 +38,4 @@
 | markerfix-288-2026-12-06 | 2026-12-06 | b9a2b756 | 287 | 61 | batches/markerfix-288-2026-12-06/report.md |
 | jobmoveagain-288-2026-12-06 | 2026-12-06 | aceb27ab | 288 | 61 | batches/jobmoveagain-288-2026-12-06/report.md |
 | wood-288-2026-12-06 | 2026-12-06 | ba938957 | 288 | 61 | batches/wood-288-2026-12-06/report.md |
+| escape-288-2026-12-06 | 2026-12-06 | 7f8ef70c | 288 | 61 | batches/escape-288-2026-12-06/report.md |
