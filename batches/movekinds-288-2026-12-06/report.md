@@ -77,5 +77,5 @@ All NOT AS PRICED lines, any move: A 535, B 550.
 ## Where things are
 
 - **Folder:** /mnt/project-files/movekinds-288-2026-12-06/. It holds merge-output.txt, extra-output.txt, check-rounds-output.txt, movekinds-output.txt, movekinds-not-as-priced-output.txt, trial.md, start-message.txt and scripts/.
-- **Replays:** branch claude/project-thread-jn1klg (mv-* folders), commit to follow.
-- **Archive:** OldWorldSimulations, the same branch, commit to follow.
+- **Replays:** branch claude/project-thread-jn1klg commit e6b398449e (mv-* folders, now the batch on the site list).
+- **Archive:** OldWorldSimulations, the same branch, commit fc4f2e0.

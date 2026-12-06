@@ -9,7 +9,7 @@
 
 ## Set-up
 
-- **Build:** aceb27ab (branch claude/project-thread-gcd6pa), on main f474be06. Suite: 18,386 passed, 1 flaky failure that passes alone (build thread). This build does not have the move-made-as-priced fix (9mi26b), so neither side has it.
+- **Build:** aceb27ab (branch claude/project-thread-gcd6pa), on main f474be06. Suite: 18,386 passed, 1 flaky failure that passes alone (build thread). Both sides have the move-made-as-priced fix (9mi26b landing c26432cc is in this build).
 - **Both sides:** the new turn, simple pricing (the 64-name list).
 - **Side B:** job-move-again off. This is the only difference between the sides.
 - **Rules off:** 130 a round: 129 for both sides plus JOB MOVE AGAIN for side B only (@Opponent in rounds 1-48, @Mine in rounds 49-96).
@@ -70,12 +70,12 @@ Games by number of rows: 0 rows in 110 games, 1 in 84, 2 in 52, 3 in 25, 4 in 10
 
 ## What is not checked
 
-- **Why 194 second plans also end short.** The build thread named one cause: a lake inch the move list does not price, which the move-made-as-priced fix covers and which is not on this build. The others were not opened.
+- **Why 194 second plans also end short.** The build thread found 152 of the 194 were difficult terrain: the move list prices a move through a wood or lake at its whole Movement (SPOTS COUNT THE WOOD is built for it).
 - **Side A made 40 fewer contacts** with 20 fewer charges declared. Why was not looked at.
 - **The sim findings were not read.**
 
 ## Where things are
 
 - **Folder:** /mnt/project-files/jobmoveagain-288-2026-12-06/. It holds merge-output.txt, extra-output.txt, check-rounds-output.txt, jobmoveagain-output.txt, trial.md, start-message.txt and scripts/.
-- **Replays:** branch claude/project-thread-jn1klg (ja-* folders), commit to follow.
-- **Archive:** OldWorldSimulations, the same branch, commit to follow.
+- **Replays:** branch claude/project-thread-jn1klg commit ad1a3aae9e (ja-* folders, now the batch on the site list).
+- **Archive:** OldWorldSimulations, the same branch, commit 36ff924.
