@@ -1,0 +1,13 @@
+games (ended) 288
+('A', 'HUNT AFTER HIS STEP', 'CHANGED') 1296
+('A', 'HUNT AFTER HIS STEP', 'rows') 1613
+('A', 'NOT AS PRICED') 343
+('B', 'NOT AS PRICED') 555
+kills 739 691 48
+objectives 579 557 22
+leaders 45 38 7
+A thinking s per computer turn: median 8.06 90th 16.24
+B thinking s per computer turn: median 7.72 90th 16.1
+EX HUNT AFTER HIS STEP: -2.2 VP: HUNT AFTER HIS STEP: Ungors 1: no hunt or set-up: the old list's move; with the target taken to stand it would hunt Razorgor 3 (31%, ~2.2 VP; priced spot (34.3, 34.4) facing 270); from that spot Razorgor 3's own best step (steps back) leaves 0% | CHANGED: +0.0 VP v +2.2 VP instead of hunt Razorgor 3 with the target tak
+EX HUNT AFTER HIS STEP: -6.2 VP: HUNT AFTER HIS STEP: Harpies: no hunt or set-up: the old list's move; with the target taken to stand it would set up for Sabretusks 2 (94%, ~6.2 VP; priced spot (7.5, 16.2) facing 90); from that spot Sabretusks 2's own best step (turns and moves off to a side) leaves 0% | CHANGED: +0.0 VP v +6.2 VP instead of set up fo
+EX HUNT AFTER HIS STEP: -34.3 VP: HUNT AFTER HIS STEP: Primal Warherd: no hunt or set-up: the old list's move; with the target taken to stand it would hunt Thundertusk (Renegade 2.0) (97%, ~34.3 VP; priced spot (50.1, 11.4) facing 180); from that spot Thundertusk (Renegade 2.0)'s own best step (turns and moves off to a side) leaves 0% | CHANGED: +0.0 
