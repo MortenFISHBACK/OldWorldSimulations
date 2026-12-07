@@ -1,0 +1,20 @@
+games (ended) 288
+('A', 'APPROACH UNDER FIRE', 'CHANGED') 1354
+('A', 'APPROACH UNDER FIRE', 'rows') 9923
+('A', 'HUNT AFTER HIS STEP', 'CHANGED') 1287
+('A', 'HUNT AFTER HIS STEP', 'rows') 1581
+('A', 'NOT AS PRICED') 588
+('B', 'HUNT AFTER HIS STEP', 'CHANGED') 1297
+('B', 'HUNT AFTER HIS STEP', 'rows') 1615
+('B', 'NOT AS PRICED') 354
+kills 719 709 10
+objectives 568 575 -7
+leaders 43 41 2
+A thinking s per computer turn: median 8.66 90th 18.87
+B thinking s per computer turn: median 8.28 90th 16.94
+EX APPROACH UNDER FIRE: +73.9 VP: APPROACH UNDER FIRE: marches off ahead, then wheels and marches off to charge Gors (Ring of Doom) the turn after next (97%): the fight adds ~75.4 VP, worth ~74.7 VP from there after ~0.7 VP of shots at that stop; shots at the first stop ~0.7 VP (shots there ~0.7 VP over his best other targets (Gors (Ring of Doom) (Doo
+EX APPROACH UNDER FIRE: +26.5 VP: APPROACH UNDER FIRE: marches off, then marches off to charge Razorgor 3 the turn after next (75%): the fight adds ~26.5 VP, worth ~26.5 VP from there; out of his shots at the first stop: worth ~26.5 VP; priced spot (42.8, 30.6) facing 270 | CHANGED: +26.5 VP v +0.0 VP instead of wait (stays, ~-0 VP) and the old list's
+EX APPROACH UNDER FIRE: -12.0 VP: APPROACH UNDER FIRE: Gors (Monster Hunter's Tapestry): no hunt or set-up (its approach is priced as a line); without the shots counted it would hunt Gnoblar Fighters 1 (31%, ~12 VP; priced spot (51.0, 21.0) facing 90) | CHANGED: +0.0 VP v +12.0 VP instead of hunt Gnoblar Fighters 1 without the shots counted
+EX HUNT AFTER HIS STEP: -22.1 VP: HUNT AFTER HIS STEP: Razorgor 1: no hunt or set-up: the old list's move; with the target taken to stand it would hunt Harpies (58%, ~22.1 VP; priced spot (35.0, 11.0) facing 90); from that spot Harpies's own best step (moves off) leaves 0% | CHANGED: +0.0 VP v +22.1 VP instead of hunt Harpies with the target taken to 
+EX HUNT AFTER HIS STEP: -10.4 VP: HUNT AFTER HIS STEP: Razorgor 2: no hunt or set-up: the old list's move; with the target taken to stand it would hunt Primal Warherd (94%, ~10.4 VP; priced spot (46.6, 14.0) facing 45); from that spot Primal Warherd's own best step (moves off to a side) leaves 0% | CHANGED: +0.0 VP v +10.4 VP instead of hunt Primal Wa
+EX HUNT AFTER HIS STEP: -22.6 VP: HUNT AFTER HIS STEP: Tuskgor Chariot 1: no hunt or set-up: the old list's move; with the target taken to stand it would hunt Ungors 2 (56%, ~22.6 VP; priced spot (48.0, 23.5) facing 90); from that spot Ungors 2's own best step (moves off) leaves 0% | CHANGED: +0.0 VP v +22.6 VP instead of hunt Ungors 2 with the target
