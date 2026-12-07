@@ -47,3 +47,4 @@
 | groupcharge-output.txt | 2026-12-07 | b91debf4 | 288 | 61 | batches/groupcharge-output.txt/report.md |
 | lanes-output.txt | 2026-12-07 | 5c99c4f9 | 288 | 63 | batches/lanes-output.txt/report.md |
 | approach-output.txt | 2026-12-07 | fbf55242 | 288 | 62 | batches/approach-output.txt/report.md |
+| baggage2-output.txt | 2026-12-07 | 35c178c3 | 288 | 62 | batches/baggage2-output.txt/report.md |

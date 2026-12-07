@@ -1,0 +1,13 @@
+games (ended) 288
+('A', 'BAGGAGE IN TWO TURNS', 'CHANGED') 9
+('A', 'BAGGAGE IN TWO TURNS', 'rows') 330
+('A', 'NOT AS PRICED') 545
+('B', 'NOT AS PRICED') 548
+kills 732 737 -5
+objectives 565 595 -29
+leaders 41 42 -1
+A thinking s per computer turn: median 8.41 90th 17.41
+B thinking s per computer turn: median 8.38 90th 17.71
+EX BAGGAGE IN TWO TURNS: -15.5 VP: move to (50.7, 31.0): BAGGAGE IN TWO TURNS: walking to Opponent's baggage train not counted (~30.7 VP): it needs 4 of its turns, more than 2 | CHANGED: +17.2 VP v +4.7 VP instead of move next to Opponent's baggage train (55" away, held by the enemy (Zombies 1); a unit within 6" of its edge counts) (moved 12.6" from t
+EX BAGGAGE IN TWO TURNS: -25.0 VP: move to (33.5, 28.4): BAGGAGE IN TWO TURNS: walking to Opponent's baggage train not counted (~37.7 VP): it needs 7 of its turns, more than 2 | CHANGED: +68.9 VP v +60.4 VP instead of move next to Opponent's baggage train (39.4" away, nobody; a unit within 6" of its edge counts) (its wheel and the way cost more than t
+EX BAGGAGE IN TWO TURNS: -23.2 VP: move to (14.4, 31.6): BAGGAGE IN TWO TURNS: walking to Opponent's baggage train not counted (~30.7 VP): it needs 4 of its turns, more than 2 | CHANGED: +8.1 VP v +0.7 VP instead of move to where it can shoot #12154 Gigantic Spawn Of Chaos 2 next turn (its weapons reach 12"; it has no shot from where it stands) (moved
