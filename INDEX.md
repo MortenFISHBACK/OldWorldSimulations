@@ -50,3 +50,4 @@
 | baggage2-output.txt | 2026-12-07 | 35c178c3 | 288 | 62 | batches/baggage2-output.txt/report.md |
 | duel-output.txt | 2026-12-07 | d12cb81c | 288 | 62 | batches/duel-output.txt/report.md |
 | shootreserve-output.txt | 2026-12-07 | 7b417dd0 | 288 | 62 | batches/shootreserve-output.txt/report.md |
+| herdstone-output.txt | 2026-12-07 | 9f3bc9d9 | 288 | 62 | batches/herdstone-output.txt/report.md |

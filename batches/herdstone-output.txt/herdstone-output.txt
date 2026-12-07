@@ -1,0 +1,13 @@
+games (ended) 288
+('A', 'HERDSTONE HOLD ODDS', 'CHANGED') 19
+('A', 'HERDSTONE HOLD ODDS', 'rows') 61
+('A', 'NOT AS PRICED') 538
+('B', 'NOT AS PRICED') 536
+kills 734 734 0
+objectives 589 590 -1
+leaders 42 42 0
+A thinking s per computer turn: median 8.74 90th 17.84
+B thinking s per computer turn: median 8.79 90th 18.08
+EX HERDSTONE HOLD ODDS: -71.1 VP: hold or contest Herdstone | CHANGED: +53.4 VP v +124.5 VP instead of its share x (1 - half the chance of a winning charge)
+EX HERDSTONE HOLD ODDS: -1.5 VP: hold or contest Herdstone | CHANGED: +164.8 VP v +166.2 VP instead of its share x (1 - half the chance of a winning charge)
+EX HERDSTONE HOLD ODDS: -86.9 VP: hold or contest Herdstone | CHANGED: +79.4 VP v +166.2 VP instead of its share x (1 - half the chance of a winning charge)
