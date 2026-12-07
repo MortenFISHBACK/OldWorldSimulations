@@ -1,0 +1,13 @@
+games (ended) 288
+('A', 'BLOWS PAST THE DUEL', 'CHANGED') 5
+('A', 'BLOWS PAST THE DUEL', 'rows') 53
+('A', 'NOT AS PRICED') 557
+('B', 'NOT AS PRICED') 539
+kills 739 735 4
+objectives 583 582 1
+leaders 40 42 -3
+A thinking s per computer turn: median 8.71 90th 18.22
+B thinking s per computer turn: median 8.67 90th 17.93
+EX BLOWS PAST THE DUEL: +129.3 VP: the fight ~109.3 VP with the blows past the duel, ~-20 VP split as before | CHANGED: +109.3 VP v -20.0 VP instead of charge Hounds of Orion with the enemy's blows split as if nobody duelled
+EX BLOWS PAST THE DUEL: +131.2 VP: the fight ~85 VP with the blows past the duel, ~-46.3 VP split as before | CHANGED: +70.7 VP v -60.5 VP instead of charge Jade Lancers with the enemy's blows split as if nobody duelled
+EX BLOWS PAST THE DUEL: +270.9 VP: the fight ~89.6 VP with the blows past the duel, ~-181.3 VP split as before | CHANGED: +38.6 VP v -232.3 VP instead of charge Gors (Obsidian Lodestone) with the enemy's blows split as if nobody duelled
