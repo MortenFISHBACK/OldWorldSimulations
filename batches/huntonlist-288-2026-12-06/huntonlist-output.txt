@@ -1,0 +1,20 @@
+games (ended) 287
+('A', 'BEST PRICED MOVE', 'CHANGED') 2768
+('A', 'BEST PRICED MOVE', 'rows') 2768
+('A', 'HUNT ON THE LIST', 'CHANGED') 1687
+('A', 'HUNT ON THE LIST', 'rows') 2555
+('A', 'NOT AS PRICED') 191
+('B', 'BEST PRICED MOVE', 'CHANGED') 2710
+('B', 'BEST PRICED MOVE', 'rows') 2710
+('B', 'NOT AS PRICED') 587
+kills 695 722 -27
+objectives 537 607 -70
+leaders 39 40 -1
+A thinking s per computer turn: median 7.79 90th 16.34
+B thinking s per computer turn: median 7.73 90th 16.57
+EX BEST PRICED MOVE: +21.1 VP: move to (26.1, 30.1) | CHANGED: +40.9 VP v +19.8 VP instead of its job's first move
+EX BEST PRICED MOVE: +67.5 VP: move to (36.7, 44.5) | CHANGED: +67.5 VP v +0.0 VP instead of its job's first move
+EX BEST PRICED MOVE: +23.9 VP: move to (47.3, 23.6) | CHANGED: +23.9 VP v +0.0 VP instead of its job's first move
+EX HUNT ON THE LIST: +22.0 VP: HUNT ON THE LIST: +23.9 VP for the list's move v +1.9 VP for the set-up's spot by the same price: the set-up is not made | CHANGED: +23.9 VP v +1.9 VP instead of set-up Chaos Warhounds
+EX HUNT ON THE LIST: +24.6 VP: HUNT ON THE LIST: +106.6 VP for the list's move v +82.1 VP for the hunt's spot by the same price: the hunt is not made | CHANGED: +106.6 VP v +82.1 VP instead of hunt Razorgor 3
+EX HUNT ON THE LIST: +38.8 VP: HUNT ON THE LIST: +87.2 VP for the list's move v +48.4 VP for the hunt's spot by the same price: the hunt is not made | CHANGED: +87.2 VP v +48.4 VP instead of hunt Tuskgor Chariot 1

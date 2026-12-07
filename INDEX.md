@@ -42,3 +42,4 @@
 | guardjob-288-2026-12-06 | 2026-12-06 | 565fdec8 | 288 | 62 | batches/guardjob-288-2026-12-06/report.md |
 | bestmove-288-2026-12-06 | 2026-12-06 | d0899638 | 288 | 62 | batches/bestmove-288-2026-12-06/report.md |
 | hunt-after-step-288-2026-12-06 | 2026-12-06 | d96dfd73 | 288 | 62 | batches/hunt-after-step-288-2026-12-06/report.md |
+| huntonlist-288-2026-12-06 | 2026-12-07 | d0899638 | 288 | 62 | batches/huntonlist-288-2026-12-06/report.md |
