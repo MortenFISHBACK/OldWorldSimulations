@@ -1,0 +1,2 @@
+# Trial game (5c99c4f9, L0102 seed 1, OWWT_NEW_TURN=both, hunt-on-the-list both, lane-to-the-dearer-move@opponent)
+Played 2026-12-07 about 01:11 UTC as batch ln-trial-5c99. Ended, saved. rules-off names HUNT ON THE LIST and LANE TO THE DEARER MOVE@Opponent; BEST PRICED MOVE rows from both sides (12 Mine, 15 Opponent). No LANE TO THE DEARER MOVE row in this game (written only when two moves want the same lane); the first rounds are checked for rows early.

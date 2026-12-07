@@ -45,3 +45,4 @@
 | huntonlist-288-2026-12-06 | 2026-12-07 | d0899638 | 288 | 62 | batches/huntonlist-288-2026-12-06/report.md |
 | deploy-288-2026-12-06 | 2026-12-07 | ce587664 | 288 | 62 | batches/deploy-288-2026-12-06/report.md |
 | groupcharge-output.txt | 2026-12-07 | b91debf4 | 288 | 61 | batches/groupcharge-output.txt/report.md |
+| lanes-output.txt | 2026-12-07 | 5c99c4f9 | 288 | 63 | batches/lanes-output.txt/report.md |

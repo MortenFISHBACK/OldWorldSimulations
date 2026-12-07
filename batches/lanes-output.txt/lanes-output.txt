@@ -1,0 +1,20 @@
+games (ended) 288
+('A', 'BEST PRICED MOVE', 'CHANGED') 3852
+('A', 'BEST PRICED MOVE', 'rows') 3852
+('A', 'LANE TO THE DEARER MOVE', 'CHANGED') 1248
+('A', 'LANE TO THE DEARER MOVE', 'rows') 1248
+('A', 'NOT AS PRICED') 553
+('B', 'BEST PRICED MOVE', 'CHANGED') 2719
+('B', 'BEST PRICED MOVE', 'rows') 2719
+('B', 'NOT AS PRICED') 534
+kills 728 715 13
+objectives 561 573 -12
+leaders 40 41 -1
+A thinking s per computer turn: median 7.72 90th 16.03
+B thinking s per computer turn: median 8.13 90th 15.85
+EX BEST PRICED MOVE: +21.1 VP: move to (26.1, 30.1) | CHANGED: +40.9 VP v +19.8 VP instead of its job's first move
+EX BEST PRICED MOVE: +67.5 VP: move to (36.7, 44.5) | CHANGED: +67.5 VP v +0.0 VP instead of its job's first move
+EX BEST PRICED MOVE: +67.5 VP: move to (49.0, 36.9) | CHANGED: +142.5 VP v +75.0 VP instead of its job's first move
+EX LANE TO THE DEARER MOVE: +2.1 VP: move to (35.0, 2.8):  (LANE TO THE DEARER MOVE: #12140 Ungors 1 gives way: this move ~63.8 VP, ~20.7 VP more than its best clear of that friend; #12140 Ungors 1 gives up ~18.6 VP) | CHANGED: +63.8 VP v +43.1 VP instead of Ungors 1's lane
+EX LANE TO THE DEARER MOVE: +17.0 VP: move to (58.0, 11.5):  (LANE TO THE DEARER MOVE: #12139 Primal Warherd gives way: this move ~96.2 VP, ~101.6 VP more than its best clear of that friend; #12139 Primal Warherd gives up ~84.6 VP) | CHANGED: +96.2 VP v -5.4 VP instead of Primal Warherd's lane
+EX LANE TO THE DEARER MOVE: +59.2 VP: move to (43.8, 11.6):  (LANE TO THE DEARER MOVE: #12140 Ungors 1 gives way: this move ~147.9 VP, ~111.2 VP more than its best clear of that friend; #12140 Ungors 1 gives up ~52 VP) | CHANGED: +147.9 VP v +36.7 VP instead of Ungors 1's lane
