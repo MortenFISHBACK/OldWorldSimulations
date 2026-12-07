@@ -1,0 +1,2 @@
+# Trial game (7b417dd0, L1021 seed 1 - a pair with a Sky Lantern on Mine, OWWT_NEW_TURN=both, hunt-on-the-list both, shoot-then-reserve-move@opponent)
+Played 2026-12-07 about 07:40 UTC as batch sr-trial-7b41. Ended, saved. rules-off names HUNT ON THE LIST and SHOOT THEN RESERVE MOVE@Opponent; BEST PRICED MOVE rows from both sides (14 Mine, 9 Opponent). No SHOOT THEN RESERVE MOVE row: the Sky Lantern took other moves (close in to charge). The first rounds are checked for rows early.

@@ -1,0 +1,20 @@
+games (ended) 288
+('A', 'BEST PRICED MOVE', 'CHANGED') 2704
+('A', 'BEST PRICED MOVE', 'rows') 2704
+('A', 'NOT AS PRICED') 552
+('A', 'SHOOT THEN RESERVE MOVE', 'CHANGED') 24
+('A', 'SHOOT THEN RESERVE MOVE', 'rows') 24
+('B', 'BEST PRICED MOVE', 'CHANGED') 2671
+('B', 'BEST PRICED MOVE', 'rows') 2671
+('B', 'NOT AS PRICED') 572
+kills 707 721 -14
+objectives 563 558 6
+leaders 39 41 -2
+A thinking s per computer turn: median 8.7 90th 18.55
+B thinking s per computer turn: median 8.78 90th 18.91
+EX BEST PRICED MOVE: +21.1 VP: move to (26.1, 30.1) | CHANGED: +40.9 VP v +19.8 VP instead of its job's first move
+EX BEST PRICED MOVE: +67.5 VP: move to (36.7, 44.5) | CHANGED: +67.5 VP v +0.0 VP instead of its job's first move
+EX BEST PRICED MOVE: +23.9 VP: move to (47.3, 23.6) | CHANGED: +23.9 VP v +0.0 VP instead of its job's first move
+EX SHOOT THEN RESERVE MOVE: +3.7 VP: SHOOT THEN RESERVE MOVE: it stands and shoots first, ~7.4 VP from where it stands v ~3.7 VP from the move's end, then makes this move as its Reserve Move | CHANGED: +7.4 VP v +3.7 VP instead of move first, then shoot
+EX SHOOT THEN RESERVE MOVE: +2.0 VP: SHOOT THEN RESERVE MOVE: it stands and shoots first, ~6.1 VP from where it stands v ~4.1 VP from the move's end, then makes this move as its Reserve Move | CHANGED: +6.1 VP v +4.1 VP instead of move first, then shoot
+EX SHOOT THEN RESERVE MOVE: +2.2 VP: SHOOT THEN RESERVE MOVE: it stands and shoots first, ~8.7 VP from where it stands v ~6.5 VP from the move's end, then makes this move as its Reserve Move | CHANGED: +8.7 VP v +6.5 VP instead of move first, then shoot
