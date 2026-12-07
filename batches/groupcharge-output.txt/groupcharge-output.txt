@@ -1,0 +1,13 @@
+games (ended) 287
+('A', 'GROUP CHARGE PRICE', 'CHANGED') 379
+('A', 'GROUP CHARGE PRICE', 'rows') 1516
+('A', 'NOT AS PRICED') 534
+('B', 'NOT AS PRICED') 535
+kills 735 724 11
+objectives 570 588 -17
+leaders 43 40 2
+A thinking s per computer turn: median 7.88 90th 16.44
+B thinking s per computer turn: median 7.58 90th 16.02
+EX GROUP CHARGE PRICE: +28.3 VP: close in to charge #12152 Ironguts next turn | CHANGED: -3.9 VP v -17.4 VP instead of advance on #12144 Razorgor 1
+EX GROUP CHARGE PRICE: +0.0 VP: advance on #12138 Wargor (Mantle of Drifting Shadow) | CHANGED: -15.7 VP v +115.6 VP instead of close in to charge #12152 Ironguts next turn
+EX GROUP CHARGE PRICE: +0.0 VP: close in to charge #12157 Gnoblar Fighters 3 next turn | CHANGED: -40.2 VP v +83.8 VP instead of close in to charge #12152 Ironguts next turn
