@@ -43,3 +43,4 @@
 | bestmove-288-2026-12-06 | 2026-12-06 | d0899638 | 288 | 62 | batches/bestmove-288-2026-12-06/report.md |
 | hunt-after-step-288-2026-12-06 | 2026-12-06 | d96dfd73 | 288 | 62 | batches/hunt-after-step-288-2026-12-06/report.md |
 | huntonlist-288-2026-12-06 | 2026-12-07 | d0899638 | 288 | 62 | batches/huntonlist-288-2026-12-06/report.md |
+| deploy-288-2026-12-06 | 2026-12-07 | ce587664 | 288 | 62 | batches/deploy-288-2026-12-06/report.md |

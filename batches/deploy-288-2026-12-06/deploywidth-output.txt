@@ -1,0 +1,14 @@
+A fighters width (inches, outermost centres): armies 249 median 20.9 mean 21.8 quartiles [10.4, 20.9, 31.7]
+B fighters width (inches, outermost centres): armies 251 median 20.6 mean 22.2 quartiles [10.7, 20.6, 32.4]
+('A', 'lords') 588
+('A', 'lords joined to a fighter') 154
+('A', 'lords placed within 6in of a fighter') 145
+('B', 'lords') 595
+('B', 'lords joined to a fighter') 145
+('B', 'lords placed within 6in of a fighter') 146
+('A', 'armies where every lord starts with the fighters') 80
+('A', 'armies with lords and fighters') 268
+('B', 'armies where every lord starts with the fighters') 73
+('B', 'armies with lords and fighters') 269
+deployment rows not matched to a unit {'B': 23, 'A': 24}
+unmatched names, top [('Hounds of Orion', 14), ('Peasant Levies', 14), ('Jade Warriors', 1), ('Sky Lantern', 1), ('Jade Lancers (Ring of Jet)', 1), ('Cathayan Grand Cannon 1', 1), ('Cathayan Grand Cannon 2', 1), ('Jade Lancers (Ruby Ring of Ruin)', 1), ('Shugengan General', 1), ("Shugengan Lord (The Monkey King's Wisdom)", 1), ('Shugengan Lord (The Sword of Reason, General)', 1), ('Giant Rats', 1)]

@@ -1,0 +1,33 @@
+games (ended) 287
+('A', 'FAST LANE', 'CHANGED') 116
+('A', 'FAST LANE', 'rows') 116
+('A', 'FIGHTERS TOGETHER', 'CHANGED') 519
+('A', 'FIGHTERS TOGETHER', 'rows') 850
+('A', 'MARKER WAY', 'CHANGED') 6
+('A', 'MARKER WAY', 'rows') 12
+('A', 'NOT AS PRICED') 556
+('A', 'RISK BY REACH', 'CHANGED') 253
+('A', 'RISK BY REACH', 'rows') 1191
+('A', 'WAR MACHINE SIGHT', 'CHANGED') 30
+('A', 'WAR MACHINE SIGHT', 'rows') 246
+('B', 'NOT AS PRICED') 559
+kills 702 728 -26
+objectives 592 565 27
+leaders 46 41 5
+A thinking s per computer turn: median 7.8 90th 16.15
+B thinking s per computer turn: median 8.01 90th 15.57
+EX FIGHTERS TOGETHER: +125.7 VP: deploys, 10 wide | CHANGED: +140.0 VP v +34.4 VP instead of the right end of your main body
+EX FIGHTERS TOGETHER: +98.3 VP: deploys, 10 wide | CHANGED: +108.3 VP v +29.3 VP instead of its place in your main body (centre, front line)
+EX FIGHTERS TOGETHER: +78.8 VP: deploys, 10 wide | CHANGED: +82.3 VP v +24.3 VP instead of its place in your main body (left flank, front line)
+EX FAST LANE: +0.0 VP: deploys | CHANGED: +0.0 VP v +0.0 VP instead of the first free place there, Herdstone 1.7" in front
+EX FAST LANE: +0.0 VP: deploys | CHANGED: +0.0 VP v +0.0 VP instead of the first free place there, Herdstone 1.5" in front
+EX FAST LANE: +0.0 VP: deploys | CHANGED: +0.0 VP v +0.0 VP instead of the first free place there, Razorgor 2 3" in front
+EX RISK BY REACH: +28.5 VP: deploys | CHANGED: +13.7 VP v +1.1 VP instead of the other flank (right flank)
+EX RISK BY REACH: +82.7 VP: deploys | CHANGED: +94.4 VP v +43.0 VP instead of where it sees 55% of the enemy's lines (centre) - apart from your main body
+EX RISK BY REACH: +95.4 VP: deploys | CHANGED: +100.2 VP v +59.4 VP instead of where it sees 55% of the enemy's lines (centre) - apart from your main body
+EX WAR MACHINE SIGHT: +35.7 VP: deploys | CHANGED: +33.8 VP v -0.7 VP instead of where it sees 0% of the enemy's lines (centre)
+EX WAR MACHINE SIGHT: +13.0 VP: deploys | CHANGED: +10.8 VP v -0.7 VP instead of where it sees 0% of the enemy's lines (centre)
+EX WAR MACHINE SIGHT: +125.0 VP: deploys | CHANGED: +122.6 VP v +99.3 VP instead of where it sees 79% of the enemy's lines (right flank) - apart from your main body
+EX MARKER WAY: +0.0 VP: deploys | CHANGED: +0.0 VP v +0.0 VP instead of the first free place by Marker 3 (bottom), the special feature 10.5" in front
+EX MARKER WAY: +0.0 VP: deploys | CHANGED: +0.0 VP v +0.0 VP instead of the first free place by Marker 1 (top), Dragon Princes 1 3.6" in front
+EX MARKER WAY: +0.0 VP: deploys in Skirmish formation | CHANGED: +0.0 VP v +0.0 VP instead of the first free place by Marker 1 (top), impassable terrain 7.6" in front
