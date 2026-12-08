@@ -1,0 +1,13 @@
+games (ended) 288
+('A', 'NOT AS PRICED') 108
+('A', 'WAY AS THE LIST', 'CHANGED') 84
+('A', 'WAY AS THE LIST', 'rows') 84
+('B', 'NOT AS PRICED') 125
+kills 729 725 4
+objectives 591 589 2
+leaders 41 45 -4
+A thinking s per computer turn: median 8.01 90th 16.78
+B thinking s per computer turn: median 8.06 90th 17.02
+EX WAY AS THE LIST: +0.8 VP: WAY AS THE LIST: Infernal Ironsworns reaches River Trolls past Infernal Castellan (Renegade 2.0) (General), as the Declare Charges list lets it (the reach search had counted them in its way) | CHANGED: +0.8 VP v +0.0 VP instead of no charge (no route in its figures)
+EX WAY AS THE LIST: +3.1 VP: WAY AS THE LIST: Infernal Ironsworns reaches River Trolls past Infernal Castellan (Renegade 2.0) (General), as the Declare Charges list lets it (the reach search had counted them in its way) | CHANGED: +3.1 VP v +0.0 VP instead of no charge (no route in its figures)
+EX WAY AS THE LIST: +41.6 VP: WAY AS THE LIST: Infernal Ironsworns reaches River Trolls past Infernal Castellan (Renegade 2.0) (General), as the Declare Charges list lets it (the reach search had counted them in its way) | CHANGED: +41.6 VP v +0.0 VP instead of no charge (no route in its figures)

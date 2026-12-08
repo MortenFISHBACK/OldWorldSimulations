@@ -1,0 +1,7 @@
+games (ended) 288
+('A', 'charges') 2916 a game 10.12
+('A', 'no charge it can price') 365 a game 1.27
+('A', 'rows') 84 a game 0.29
+('A', 'way lines') 513 a game 1.78
+('B', 'charges') 2835 a game 9.84
+('B', 'no charge it can price') 528 a game 1.83

@@ -1,0 +1,1 @@
+Trial wl-trial-c310 (L0102 seed 1, side A as Mine, way-as-the-list@opponent): 1 game ended 00:09 UTC 12-08, rules-off.txt 130 names, WAY AS THE LIST line seen ("Primal Warherd reaches Gors (Ring of Doom) past Great Bray-Shaman").
