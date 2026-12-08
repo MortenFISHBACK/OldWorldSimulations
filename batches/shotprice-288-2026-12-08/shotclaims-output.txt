@@ -1,0 +1,3 @@
+games (ended) 285
+A list-move rows 9206 | with a shot claim (0.5+) 1919 | lost models outside fights 548 | claimed 101 VP a game, came 121 VP a game | came without points 60
+B list-move rows 9145 | with a shot claim (0.5+) 1080 | lost models outside fights 560 | claimed 146 VP a game, came 107 VP a game | came without points 72

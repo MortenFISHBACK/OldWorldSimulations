@@ -52,3 +52,4 @@
 | shootreserve-288-2026-12-07 | 2026-12-07 | 7b417dd0 | 288 | 62 | batches/shootreserve-288-2026-12-07/report.md |
 | herdstone-288-2026-12-07 | 2026-12-07 | 9f3bc9d9 | 288 | 62 | batches/herdstone-288-2026-12-07/report.md |
 | way-as-the-list-288-2026-12-07 | 2026-12-08 | c310f7d7 | 288 | 61 | batches/way-as-the-list-288-2026-12-07/report.md |
+| shotprice-288-2026-12-08 | 2026-12-09 | a16be737 | 288 | 67 | batches/shotprice-288-2026-12-08/report.md |

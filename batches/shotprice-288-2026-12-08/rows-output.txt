@@ -1,0 +1,13 @@
+games (ended) 285
+('A', 'NOT AS PRICED') 143
+('A', 'SHOTS SHARED BY POINTS', 'CHANGED') 305
+('A', 'SHOTS SHARED BY POINTS', 'rows') 3931
+('B', 'NOT AS PRICED') 112
+kills 757 770 -13
+objectives 612 589 23
+leaders 49 46 2
+A thinking s per computer turn: median 8.87 90th 18.29
+B thinking s per computer turn: median 8.68 90th 18.01
+EX SHOTS SHARED BY POINTS: -4.2 VP: stays: SHOTS SHARED BY POINTS: shots there ~4.2 VP (Thundertusk (Renegade 2.0) ~3 of ~8.3, shared with our other units ~14.6; Gnoblar Fighters 1 ~1.1 of ~4.2, shared with our other units ~11), in the risk | CHANGED: +90.8 VP v +90.6 VP instead of close in on #12151 Gnoblar Fighters 1 stepping to the side, where it c
+EX SHOTS SHARED BY POINTS: -3.7 VP: move to (52.5, 18.7): SHOTS SHARED BY POINTS: shots there ~3.7 VP (Deepwood Scouts ~1.7 of ~8, shared with our other units ~30.3; Glade Guards ~0.9 of ~6.4, shared with our other units ~39.9; Glade Riders 1 ~0.4 of ~3.2, shared with our other units ~21.1; Glade Lord (General) ~0.4 of ~1.6, shared with our other unit
+EX SHOTS SHARED BY POINTS: +74.8 VP: stays: SHOTS SHARED BY POINTS: shots there ~8.5 VP (Ironblaster 2 ~8.5 of ~39.4, shared with our other units ~143.8), in place of ~83.2 VP for being shot dead alone, in the risk | CHANGED: -4.5 VP v -9.2 VP instead of move beside #12139 Gors (Obsidian Lodestone) (a lone character in the open is shot and charged on 
