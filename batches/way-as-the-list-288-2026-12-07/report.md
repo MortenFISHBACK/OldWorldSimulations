@@ -50,3 +50,6 @@ Most part threads' runs died twice (their turns ended with the run in the backgr
 finished. Parts 46, 47 and 48 played in the owner's container. Go 00:16 UTC, last round 01:58 UTC.
 
 Files: merge-output.txt, check-rounds-output.txt, extra-output.txt, waylist-output.txt (scripts/waylist.py), rows-output.txt.
+
+- **Replays:** branch claude/project-thread-jn1klg commit aca9e8bda6 (wl-* folders, all 288 games, now the batch on the site list).
+- **Archive:** OldWorldSimulations, the same branch, commit 6a04e39.
