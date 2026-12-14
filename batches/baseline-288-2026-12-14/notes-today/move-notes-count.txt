@@ -1,0 +1,2 @@
+5 of 41 pick his move where he named another move than the computer's (CHARGE 1 of 4, DEPLOY 0 of 6, MISSILE 0 of 2, MOVE 3 of 26, REACTION 0 of 2, SPELL 1 of 1)
+37 of 58 still make the move he agreed with (CHARGE 8 of 10, DEPLOY 4 of 11, MISSILE 6 of 11, MOVE 8 of 14, REACTION 5 of 5, SHOT 5 of 6, SPELL 1 of 1)

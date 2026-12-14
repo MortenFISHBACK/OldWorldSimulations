@@ -1,0 +1,58 @@
+position 0 (game 516, Turn, turn 5 Opponent): game 516 round 5
+ruling: 
+finding: screen at the end: Turn 6 Mine Strategy; buttons: [Fix a mistake | Menu ▾ | Report a bug | Units 6 v 2 ▸ | Bray-Shaman 1 | Gors 10 | Primal Warherd 21↩ | Razorgor 2 1 | Razorgor Chariot 1 | Tuskgor Chariot 3 1 | Dragon Princes 2 3 | Prince (General) 1 | − | + | Confirm Strategy Phase & Continue]; computer: computer side Opponent, loop False, acting False, clicks 0, held for a call-out False, reactions 0, stalled: no, idle: no, waits on: nothing
+  [9439] Opponent Computer: Sets one objective for each of its 3 units this turn
+  [9440] Opponent Computer: Plan: Prince (General)'s primary is Gors
+  [9441] Opponent Computer: Plan: Silver Helms 1's primary is Primal Warherd (needs support: Dragon Princes 2)
+  [9442] Opponent Computer: Plan: Ellyrian Reavers 1's primary is Bray-Shaman
+  [9443] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12218 Gors this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9444] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12220 Ungors this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9445] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12224 Razorgor 2 this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9446] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12230 Tuskgor Chariot 3 this turn: its way or its sight to it is blocked (the estimate alone said reach 86%) - LEGAL CHARGES ONLY
+  [9447] Opponent Computer: Prince (General) does not charge #12219 Primal Warherd (worth ~-1.4 VP): no charge below zero
+  [9448] Opponent Computer: Objective for Prince (General): close in to charge #12218 Gors next turn: its best option, worth ~-161.5 VP
+  [9449] Opponent Computer: Silver Helms 1 does not charge #12220 Ungors (worth ~-40.4 VP) or #12224 Razorgor 2 (worth ~-139.4 VP): no charge below zero
+  [9450] Opponent Computer: Objective for Silver Helms 1: advance on #12219 Primal Warherd: its best option, worth ~-36.1 VP
+  [9451] Opponent Computer: Silver Helms 1 does not join Prince (General)'s JOINT CHARGE PLAN on Gors: advance on #12219 Primal Warherd is worth more
+  [9452] Opponent Computer: Objective for Dragon Princes 2: hold or contest Herdstone: its best option, worth ~156.8 VP
+  [9453] Opponent Computer: Dragon Princes 2 does not join Prince (General)'s JOINT CHARGE PLAN on Gors: hold or contest Herdstone is worth more
+  [9455] Opponent Computer: Ends its Strategy phase
+  [9463] Opponent Computer: Prince (General) charges Primal Warherd: CHARGE NOW JOB: charges Primal Warherd: the fight is worth ~82 VP by the odds over 3 rounds (FIGHT BY SCORING STEPS: what the rules score at its end; ~58 VP paid per wound)
+  [9464] Opponent Charge: Prince (General) declares a charge against Primal Warherd - in its flank
+  [9466] Opponent Computer: Prince (General) rolls its charge with Swiftstride
+  [9467] Opponent ChaseFullRange: Prince (General) does not catch the fleeing Primal Warherd - it moves 17.1" after it, its full charge range (the target ran away, not a failed charge)
+  [9468] Opponent Computer: Silver Helms 1 charges Ungors: CHARGE NOW JOB: charges Ungors: the fight is worth ~31.4 VP by the odds over 3 rounds (FIGHT BY SCORING STEPS: what the rules score at its end; ~24.5 VP paid per wound)
+  [9469] Opponent Charge: Silver Helms 1 declares a charge against Ungors - in its flank
+  [9470] Mine Shooting: Ungors fires Shortbow at Silver Helms 1: 7 shots, 2 hits, 0 wound(s)
+  [9472] Opponent Computer: Silver Helms 1 rolls its charge with Swiftstride
+  [9473] Opponent Charge: Silver Helms 1 charges Ungors: made contact, aligned - in its flank - 12.4" moved to contact (12 full inches for the Initiative bonus)
+  [9480] Opponent PriceParts: PRICE PARTS: {"u":12238,"name":"Dragon Princes 2","how":"list","plan":"Stay","march":false,"from":[43.01,30.46,98.58],"to":[43.01,30.46,98.58],"chaff":false,"total":156.79,"ranked":156.79,"parts":{"now":174.98,"risk":-18.19},"what":{"now":"Herdstone ~175","risk":"destroyed 0.13 x 143.0 = 18.2; quarter 0.00 x 72.0 = 0.0; lost-charge 0.0; charges d0.00 [#12222 front 94% d0% q0%]; shots d0.13 (charged 0.00), risk-once --0.0; whole d0.00 ~1.8 r2 [#12222 front 94% d0% -1.9 (r1 1.8\u002B0.0 r2 0.1\u002B0.0)]"},"later_target":null,"later_reach":0,"stay":{"total":156.79,"risk":18.19,"parts":{"now":174.98,"risk":-18.19}},"reason":"the first move that serves its objective: it stays (its objective: hold or contest Herdstone)","job":"list","when":"plan"}
+  [9482] Opponent Computer: Dragon Princes 2 stays where it is: the first move that serves its objective: it stays (its objective: hold or contest Herdstone)
+  [9484] Opponent Computer: Ends its Movement phase
+  [9488] Opponent Computer: Ends its Shooting phase
+  [9490] Opponent Computer: Fights the combat: Silver Helms 1 against Ungors
+  [9492] Opponent Computer: Silver Helms 1 casts Hammerhand on Ungors: by the figures: it adds ~1.1 wounds to the combat result, cast and not dispelled, worth ~5.6 VP, with no Miscast risk (Hammerhand on Ungors +1.1 wounds, ~5.6 VP)
+  [9493] Opponent CombatAttack: Silver Helms 1 attacks Ungors: 5 hits, 4 wounded, 0 saved, 4 wound(s)
+  [9494] Opponent SpellCast: Silver Helms 1 uses Ring of Fury to attempt Hammerhand as a Bound Spell (2+5 +1 Power Level 1 (Ring of Fury, Bound spell) = 8 vs 7+) on Ungors: cast successfully
+  [9495] Opponent SpellEffect: Hammerhand resolves: 5 wounds caused to Ungors
+  [9496] Opponent ShrinkingUnits: Silver Helms 1 moves up 0.9" back into base contact with Ungors (Shrinking Units: the casualties opened a gap; facing unchanged)
+  [9497] Opponent CombatAttack: Silver Helms 1 attacks Ungors: 2 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9498] Mine CombatResult: Combat result: Mine 0 vs Opponent 9 - Opponent wins
+  [9499] Mine BreakTest: Ungors break test: dice 1+2 = 3, +9 for losing by 9 = 12 is over Ld5: failed, but the dice alone (3) are within Ld5 - would fall back in good order, but the winners outnumber them more than 2 to 1, so it breaks and flees (Ld 5: its own Leadership) - awaiting the winner's Restrain/Follow Up/Pursue decision before moving
+  [9502] Opponent Computer: Silver Helms 1 pursues Ungors: pursues #12220 Ungors (catch 85%, ~50.9 VP) -> ~50.9 VP, against ~50.9 VP to pursue ungors
+  [9503] Mine BreakTestMove: Ungors breaks and flees (4+1=5" moved) - flees off the table, destroyed
+  [9504] Opponent DangerousTerrain: Silver Helms 1 takes a Dangerous Terrain test: rolls 1, re-rolls 3 (Ithilmar Barding) - passed
+  [9505] Opponent Pursuit: Silver Helms 1 pursues 7"+2 Swiftstride rolled, 9" moved - off the table; it returns in its next Compulsory Moves
+  [9506] Opponent Computer: Fights the combat: Ellyrian Reavers 1 against Razorgor 2
+  [9508] Opponent Computer: Ellyrian Reavers 1 casts Hammerhand on Razorgor 2: by the figures: it adds ~0.6 wounds to the combat result, cast and not dispelled, worth ~26.5 VP, with no Miscast risk (Hammerhand on Razorgor 2 +0.6 wounds, ~26.5 VP)
+  [9509] Opponent SpellCast: Ellyrian Reavers 1 uses Ring of Fury to attempt Hammerhand as a Bound Spell (4+6 +1 Power Level 1 (Ring of Fury, Bound spell) = 11 vs 7+) on Razorgor 2: cast successfully
+  [9510] Opponent SpellEffect: Hammerhand resolves: 1 wound caused to Razorgor 2
+  [9511] Opponent CombatAttack: Ellyrian Reavers 1 attacks Razorgor 2: 1 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9512] Opponent CombatAttack: Ellyrian Reavers 1 attacks Razorgor 2: 1 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9513] Mine CombatAttack: Razorgor 2 attacks Ellyrian Reavers 1: 1 hits, 1 wounded, 0 saved, 1 wound(s) - destroyed
+  [9514] Mine CombatResult: Ellyrian Reavers 1 wiped out - Mine wins the combat automatically
+  [9515] Mine DangerousTerrain: Razorgor 2 takes a Dangerous Terrain test (woods are dangerous for cavalry and monsters): rolls 4 - passed
+  [9516] Mine Overrun: Razorgor 2 overruns 9" rolled, 9" moved, then reform test 3+1 vs Ld6: reforms
+  [9517] Mine FreeReform: Razorgor 2 reforms 1 wide
+  [9521] Mine RallyTest: Primal Warherd attempts to rally (3+2 vs Ld 7: Ld 6, +1 Musician (Steadying Rhythm)): rallies
+  [9522] Opponent Computer: Ends its Combat phase

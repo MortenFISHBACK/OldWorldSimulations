@@ -1,0 +1,92 @@
+position 0 (game 516, Turn, turn 4 Opponent): game 516 round 4
+ruling: 
+note: the Opponent baggage train (destroyed at the start of turn 5, after this moment) put back where the record keeps it, (36.0, 4.2)
+finding: screen at the end: Turn 5 Mine Strategy; buttons: [Fix a mistake | Menu ▾ | Report a bug | Units 8 v 4 ▸ | Bray-Shaman 1 | Gors 9⚔ | Primal Warherd 21 | Razorgor 2 1 | Razorgor 3 1↩ | Razorgor Chariot 1 | Tuskgor Chariot 3 1 | Ungors 12 | Dragon Princes 2 3⚔ | Ellyrian Reavers 1 1 | Prince (General) 1 | Silver Helms 1 5 | − | + | Confirm Strategy Phase & Continue]; computer: computer side Opponent, loop False, acting False, clicks 0, held for a call-out False, reactions 0, stalled: no, idle: no, waits on: nothing
+  [9441] Opponent Computer: Sets one objective for each of its 2 units this turn
+  [9442] Opponent Computer: Plan: Prince (General)'s primary is Gors
+  [9443] Opponent Computer: Plan: Silver Helms 1's primary is Primal Warherd
+  [9444] Opponent Computer: Plan: Dragon Princes 2's primary is Razorgor Chariot
+  [9445] Opponent Computer: Plan: Ellyrian Reavers 1's primary is Bray-Shaman
+  [9446] Opponent Computer: Prince (General) is offered no charge on #12224 Razorgor 2 this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9447] Opponent Computer: Prince (General) is offered no charge on #12227 Tuskgor Chariot 2 this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9448] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12218 Gors this turn: its way or its sight to it is blocked (the estimate alone said reach 25%) - LEGAL CHARGES ONLY
+  [9449] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12220 Ungors this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9450] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12224 Razorgor 2 this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9451] Opponent Computer: Ellyrian Reavers 1 is offered no charge on #12227 Tuskgor Chariot 2 this turn: its way or its sight to it is blocked (the estimate alone said reach 100%) - LEGAL CHARGES ONLY
+  [9452] Opponent Computer: Silver Helms 1 does not charge #12227 Tuskgor Chariot 2 (worth ~-123.6 VP): no charge below zero
+  [9453] Opponent Computer: Objective for Silver Helms 1: hold or contest Marker 1 (left): its best option, worth ~53.2 VP
+  [9454] Opponent Computer: Dragon Princes 2 does not charge #12222 Bray-Shaman (worth ~-29.1 VP): no charge below zero
+  [9455] Opponent Computer: Objective for Dragon Princes 2: charge #12218 Gors: its best option, worth ~83.6 VP; win first round 65%
+  [9457] Opponent Computer: Ends its Strategy phase
+  [9466] Opponent Computer: Silver Helms 1 does not charge: CHARGE NOW JOB: no charge - its best charge, on Tuskgor Chariot 2, is worth ~-139.2 VP and his best answer next turn: Tuskgor Chariot 3 charges Silver Helms 1 in the flank (99%), ~151 VP to him here, nothing better to charge: counted in full: ~151 VP
+  [9467] Opponent Computer: Dragon Princes 2 charges Gors: CHARGE NOW JOB: charges Gors: the fight is worth ~175.1 VP by the odds over 3 rounds (FIGHT BY SCORING STEPS: what the rules score at its end; ~219.8 VP paid per wound); HIS ANSWER: his best answer next turn: Bray-Shaman charges Dragon Princes 2 in the front (100%), ~50.1 VP to him here, nothing better to charge: counted in full: ~50.1 VP, taken off
+  [9468] Opponent Charge: Dragon Princes 2 declares a charge against Gors - in its front
+  [9470] Opponent Computer: Dragon Princes 2 rolls its charge with Swiftstride
+  [9471] Opponent Charge: Dragon Princes 2 charges Gors: made contact, aligned - in its front - 14.8" moved to contact (14 full inches for the Initiative bonus)
+  [9472] Mine SkirmisherFormUp: Gors forms up into a fighting rank - Bray-Shaman (Ruby Ring of Ruin) takes a place in the fighting rank (characters lead from the front) and the model standing there steps behind it - Great Bray-Shaman takes a place in the fighting rank (characters lead from the front) and the model standing there steps behind it
+  [9482] Opponent PriceParts: PRICE PARTS: {"u":12233,"name":"Silver Helms 1","how":"off-list","plan":"Move","march":true,"from":[19.93,14.15,68.99],"to":[16.11,26.92,113.99],"chaff":false,"total":189.27,"ranked":null,"parts":{"now":77.22,"later":163.25,"support":3.72,"risk":-54.91,"risk_once":2.96},"what":{"now":"Marker 1 (left) ~77.2","later":"Herdstone in 2 more turns","support":"SUPPORTS #12231 Prince (General): #12224 Razorgor 2 charges it 38%, you counter-charge 100% into its flank ~39.2 VP (25% for the wait, SUPPORT NARROWED)","risk":"destroyed 0.11 x 151.0 = 16.8; quarter 0.17 x 76.0 = 13.1; lost-charge 25.0; charges d0.11 [#12220 front 94% d0% q0%, #12224 flank 91% d5% q8%]; shots d0.03 (charged 0.99), risk-once -3.0; whole d0.33 ~107.9 r4 [#12220 front 94% d0% -22.9 (r1 18.4\u002B0.4 r2 3.7\u002B0.0 r3 0.3\u002B0.0 r4 0.0\u002B0.0), #12224 flank 91% d27% -94.4 (r1 54.6\u002B4.3 r2 20.9\u002B1.8 r3 9.2\u002B0.6 r4 2.8\u002B0.2)] {#12220\u002B#12224 85% d37% -118.1}"},"later_target":null,"later_reach":0,"stay":{"total":4.86,"risk":4.68,"parts":{"later":22.12,"max_cut":-2.77,"support":2.77,"idle":-12.58,"risk":-4.68}},"reason":"HUNT: moves to charge Ungors next turn (92%): the fight adds ~52.9 VP by the odds (FIGHT BY SCORING STEPS: what the rules score at its end; ~44.4 VP paid per wound): worth ~52.9 VP; priced spot (16.1, 26.9) facing 114","job":"hunt","when":"plan","priced_spot":[16.11,26.92,113.99],"job_figures":{"target":12220,"target_name":"Ungors","worth":52.89,"fight":52.89,"reach":0.917,"gives_up":0,"p_struck":0,"his":0,"his_by":"","march":true,"baggage":false,"shots":0,"shots_instead":0,"instead_spot":null,"shots_full":0,"shots_p_charged":0}}
+  [9484] Opponent Computer: Silver Helms 1 tries to march
+  [9485] Opponent MarchTest: Silver Helms 1 tests to march with an enemy within 8": 6+6 = 12 vs Ld10 (Ld8; the General's Ld10 (Prince (General)) - Inspiring Presence, 18" Command range (Large Target)): failed - cannot march this turn, and counts as having marched (no shooting, no Reserve move)
+  [9487] Opponent PriceParts: PRICE PARTS: {"u":12233,"name":"Silver Helms 1","how":"off-list","plan":"Move","march":false,"from":[19.93,14.15,68.99],"to":[19.4,16.83,101.09],"chaff":false,"total":252.2,"ranked":null,"parts":{"now":90,"later":163.25,"support":3.63,"risk":-4.68},"what":{"now":"Marker 1 (left) ~90","later":"Herdstone in 2 more turns","support":"SUPPORTS #12231 Prince (General): #12224 Razorgor 2 charges it 38%, you counter-charge 98% into its flank ~39.2 VP (25% for the wait, SUPPORT NARROWED)","risk":"destroyed 0.03 x 151.0 = 4.7; quarter 0.00 x 76.0 = 0.0; lost-charge 0.0; charges d0.00 []; shots d0.03 (charged 0.00), risk-once -0.0; whole d0.00 ~0.0 r0 []"},"later_target":null,"later_reach":0,"stay":{"total":4.86,"risk":4.68,"parts":{"later":22.12,"max_cut":-2.77,"support":2.77,"idle":-12.58,"risk":-4.68}},"reason":"a second look once the units in its way had moved: the first move that serves its objective: move onto Marker 1 (left) (6.9\u0022 away, nobody; a unit within 6\u0022 counts) (its whee..., stopping 1\u0022 short of where it ends (STOPS SHORT OF THE FLANK: its job\u0027s move cut short, where a flank or rear charge reach","job":"other","when":"second look","other_job":"a second look once the units in its way had moved"}
+  [9489] Opponent Computer: THE DICE, NOT A FAULT: Silver Helms 1's march test failed, so it does not make the march its HUNT priced to (16.1, 26.9): the HUNT priced its march by the test's chance
+  [9490] Opponent DangerousTerrain: Silver Helms 1 takes a Dangerous Terrain test (woods are dangerous for cavalry and monsters): rolls 5 - passed
+  [9491] Opponent RemainingMove: Silver Helms 1 moves 2.7"
+  [9492] Opponent Computer: Silver Helms 1 moves 2.7" towards Tuskgor Chariot 2: its march test failed, so it looks again without a march: the first move that serves its objective: move onto Marker 1 (left) (6.9" away, nobody; a unit within 6" counts) (its whee..., stopping 1" short of where it ends (STOPS SHORT OF THE FLANK: its job's move cut short, where a flank or rear charge reaches it less, is worth more by the figures) (its objective: hold or contest Marker 1 (left))
+  [9494] Opponent Computer: Ends its Movement phase
+  [9498] Opponent Computer: Ends its Shooting phase
+  [9502] Opponent Computer: Issues no challenge: by the figures, the round is best without a challenge: win 73%, lose 11% - the round worth ~132.2 VP; Dragon Princes 2 (Champion) ~125.5 VP
+  [9503] Opponent ChallengeDeclined: Opponent declines to issue a challenge
+  [9504] Mine ChallengeDeclined: Mine declines to issue a challenge
+  [9505] Opponent Computer: Fights the combat: Dragon Princes 2 against Bray-Shaman (Ruby Ring of Ruin) and Great Bray-Shaman and Gors
+  [9507] Opponent Computer: Dragon Princes 2: every attack on Bray-Shaman (Ruby Ring of Ruin): by the figures: strikes Bray-Shaman (Ruby Ring of Ruin): ~0.9 wounds, ~141.8 VP (Great Bray-Shaman: ~0.5 wounds, ~123.2 VP; Gors: ~0.9 wounds, ~125.7 VP)
+  [9510] Opponent Computer: Dragon Princes 2: every attack on Gors: by the figures: strikes Gors: ~0.9 wounds, ~125.7 VP (Great Bray-Shaman: ~0.5 wounds, ~123.2 VP; 1 attack on Great Bray-Shaman, 2 on Gors: ~0.8 wounds, ~123.8 VP; 2 attacks on Great Bray-Shaman, 1 on Gors: ~0.6 wounds, ~122.8 VP)
+  [9512] Opponent Computer: Dragon Princes 2 casts Hammerhand on Gors: by the figures: it adds ~0.6 wounds to the combat result, cast and not dispelled, worth ~3.9 VP, with no Miscast risk (Hammerhand on Gors +0.6 wounds, ~3.9 VP)
+  [9514] Opponent Computer: Dragon Princes 2 — Barded Elven Steed: every attack on Gors: by the figures: strikes Gors: ~0.9 wounds, ~125.7 VP (Great Bray-Shaman: ~0.5 wounds, ~123.2 VP)
+  [9516] Opponent Computer: Dragon Princes 2 — Barded Elven Steed: every attack on Bray-Shaman (Ruby Ring of Ruin): by the figures: strikes Bray-Shaman (Ruby Ring of Ruin): ~0.9 wounds, ~141.8 VP (Great Bray-Shaman: ~0.5 wounds, ~123.2 VP; Gors: ~0.9 wounds, ~125.7 VP)
+  [9517] Opponent CombatAttack: Dragon Princes 2 attacks Bray-Shaman (Ruby Ring of Ruin): 2 hits, 2 wounded, 2 saved, 0 wound(s)
+  [9518] Opponent CombatAttack: Dragon Princes 2 attacks Gors: 1 hits, 1 wounded, 0 saved, 1 wound(s)
+  [9519] Opponent SpellCast: Dragon Princes 2 uses Ring of Fury to attempt Hammerhand as a Bound Spell (2+3 +1 Power Level 1 (Ring of Fury, Bound spell) -1 Magic Resistance (Herdstone - A Tingle in the Air) = 5 vs 7+) on Gors: failed to cast
+  [9520] Opponent CombatAttack: Dragon Princes 2 attacks Bray-Shaman (Ruby Ring of Ruin): 1 hits, 1 wounded, 0 saved, 1 wound(s)
+  [9521] Opponent CombatAttack: Dragon Princes 2 attacks Gors: 0 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9522] Mine CombatAttack: Gors attacks Dragon Princes 2: 0 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9523] Mine CombatAttack: Gors attacks Dragon Princes 2: 1 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9524] Mine CombatAttack: Bray-Shaman (Ruby Ring of Ruin) attacks Dragon Princes 2: 0 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9525] Mine CombatAttack: Great Bray-Shaman attacks Dragon Princes 2: 0 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9526] Mine CombatResult: Combat result: Mine 1 vs Opponent 2 - Opponent wins
+  [9527] Mine BreakTest: Gors break test: dice 1+2 = 3, +1 for losing by 1 = 4 is within Ld8: passed - gives ground (Ld 8 (Ld6; Great Bray-Shaman's Ld8 - joined character)) - awaiting the winner's Restrain/Follow Up/Pursue decision before moving
+  [9530] Opponent Computer: Dragon Princes 2 follows up Gors: follows up #12218 Gors: wins the next round 65%, slain or flees then 18%, else falls within 6 rounds 100% of its 430 VP, FOLLOW UP IN FULL: counted in full ~292.5 VP (not 80%) -> ~292.5 VP, against ~292.5 VP to follow up gors
+  [9531] Mine BreakTestMove: Gors gives ground
+  [9532] Opponent FollowUp: Dragon Princes 2 follows up
+  [9534] Opponent Computer: Fights the combat: Ellyrian Reavers 1 against Razorgor 2
+  [9536] Opponent Computer: Ellyrian Reavers 1 casts Hammerhand on Razorgor 2: by the figures: it adds ~0.6 wounds to the combat result, cast and not dispelled, worth ~23 VP, with no Miscast risk (Hammerhand on Razorgor 2 +0.6 wounds, ~23 VP)
+  [9537] Opponent SpellCast: Ellyrian Reavers 1 uses Ring of Fury to attempt Hammerhand as a Bound Spell (5+4 +1 Power Level 1 (Ring of Fury, Bound spell) = 10 vs 7+) on Razorgor 2: cast successfully
+  [9538] Opponent SpellEffect: Hammerhand resolves: 1 wound caused to Razorgor 2
+  [9539] Opponent CombatAttack: Ellyrian Reavers 1 attacks Razorgor 2: 2 hits, 1 wounded, 0 saved, 1 wound(s)
+  [9540] Opponent CombatAttack: Ellyrian Reavers 1 attacks Razorgor 2: 0 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9541] Opponent ChampionSlain: Ellyrian Reavers 1's champion is slain by Razorgor 2 (Champions in Combat) - the unit has no champion any more
+  [9542] Opponent ChampionSlain: Ellyrian Reavers 1's duellist (Champions of Chrace) is slain in the challenge by Razorgor 2
+  [9543] Mine CombatAttack: Razorgor 2 attacks Ellyrian Reavers 1: 2 hits, 1 wounded, 0 saved, 1 wound(s)
+  [9544] Mine CombatResult: Combat result: Mine 1 vs Opponent 2 - Opponent wins
+  [9545] Mine BreakTest: Razorgor 2 break test: dice 4+2 = 6, +1 for losing by 1 = 7 is over Ld6: failed, but the dice alone (6) are within Ld6 - falls back in good order (Ld 6: its own Leadership) - awaiting the winner's Restrain/Follow Up/Pursue decision before moving
+  [9547] Opponent Computer: Ellyrian Reavers 1 pursues Razorgor 2: pursues #12224 Razorgor 2, which fell back in good order (catch 55%, then the fight goes on: wins the next round 36%, slain or flees then 59%, else falls within 6 rounds 100% of its 52 VP, ~16.8 VP) -> ~16.8 VP, against ~16.8 VP to pursue razorgor 2
+  [9548] Mine DangerousTerrain: Razorgor 2 takes a Dangerous Terrain test (woods are dangerous for cavalry and monsters): rolls 6 - passed
+  [9549] Mine BreakTestMove: Razorgor 2 falls back in good order (4+3, highest 4+4 Swiftstride=8" moved)
+  [9550] Opponent PursuitDeclared: Ellyrian Reavers 1 will pursue Razorgor 2 once it has reformed
+  [9551] Mine FreeReform: Razorgor 2 rallies after falling back and keeps its formation
+  [9552] Opponent DangerousTerrain: Ellyrian Reavers 1 takes a Dangerous Terrain test (woods are dangerous for cavalry and monsters): rolls 6 - passed
+  [9553] Opponent Pursuit: Ellyrian Reavers 1 pursues 2"+3 Swiftstride rolled, 5" moved
+  [9556] Opponent Computer: Prince (General) fights with Great Weapon: by the figures: Great Weapon wins the round 100%, loses 0%, worth ~68 VP; Hand Weapon wins the round 100%, loses 0%, worth ~67 VP
+  [9557] Opponent Computer: Fights the combat: Prince (General) against Tuskgor Chariot 2
+  [9558] Mine FearTest: Tuskgor Chariot 2 tests for Fear of Prince (General): 2+5 vs Ld7 - passed
+  [9559] Opponent CombatAttack: Prince (General) attacks Tuskgor Chariot 2: 4 hits, 3 wounded, 0 saved, 3 wound(s)
+  [9560] Mine CombatAttack: Tuskgor Chariot 2 attacks Prince (General): 0 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9561] Opponent CombatAttack: Prince (General) attacks Tuskgor Chariot 2: 3 hits, 3 wounded, 0 saved, 1 wound(s) - destroyed (2 more had no Wound left to take - only the Wounds a model has left count for the combat result)
+  [9562] Mine CombatAttack: Tuskgor Chariot 2 attacks Prince (General): 1 hits, 0 wounded, 0 saved, 0 wound(s)
+  [9563] Mine CombatResult: Tuskgor Chariot 2 wiped out - Opponent wins the combat automatically
+  [9565] Opponent Computer: Prince (General) tries to restrain and reform: restrains (passes 92%) and reforms toward #12218 Gors (430 pts) for next turn's charge (reach 100%, win first round 85%, ~221 VP), risk of being charged there ~44.6 VP -> ~158 VP, against ~-13.7 VP to overrun
+  [9566] Opponent RestrainAndReform: Prince (General) attempts to restrain and reform (1+4 vs Ld10, no Warband bonus): stays and reforms
+  [9569] Opponent Computer: Prince (General) reforms to face Gors for next turn's charge: by the figures: facing Gors leaves less flank and rear to the enemy's charges (risk 0.4 against 4 now)
+  [9570] Opponent FreeReform: Prince (General) reforms 1 wide
+  [9574] Opponent One objective at a time: Marker 2 (centre): Gors holds the Herdstone instead (a unit holds one objective at a time) - Marker 2 (centre) scores for nobody.
+  [9575] Mine RallyTest: Razorgor 3 attempts to rally (3+1 vs Ld 6): rallies
+  [9576] Opponent Computer: Ends its Combat phase

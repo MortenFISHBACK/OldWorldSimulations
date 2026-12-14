@@ -1,0 +1,13 @@
+games (ended) 286
+('A', 'NOT AS PRICED') 27
+('A', 'SHOTS SHARED BY POINTS', 'CHANGED') 335
+('A', 'SHOTS SHARED BY POINTS', 'rows') 5036
+('B', 'NOT AS PRICED') 721
+kills 723 702 21
+objectives 576 560 16
+leaders 37 38 -1
+A thinking s per computer turn: median 11.12 90th 22.25
+B thinking s per computer turn: median 9.18 90th 18.83
+EX SHOTS SHARED BY POINTS: +30.5 VP: stays: SHOTS SHARED BY POINTS: shots there ~0 VP, in place of ~30.5 VP for being shot dead alone, in the risk | CHANGED: +0.0 VP v +0.0 VP instead of step back 3.5" (straight back at half rate, keeping its front)
+EX SHOTS SHARED BY POINTS: +30.2 VP: stays: SHOTS SHARED BY POINTS: shots there ~0.3 VP (Hunter (Renegade 2.0) ~0.3 of ~3.9, shared with our other units ~41), in place of ~30.5 VP for being shot dead alone, in the risk | CHANGED: -0.3 VP v -0.3 VP instead of step back 3.5" (straight back at half rate, keeping its front)
+EX SHOTS SHARED BY POINTS: +10.8 VP: stays: SHOTS SHARED BY POINTS: shots there ~24.6 VP (Slaughtermaster (Renegade 2.0) (General) (Fireball) ~12.4 of ~21.6, shared with our other units ~15.9; Ironblaster 2 ~10.5 of ~28.9, shared with our other units ~50.4; Hunter (Renegade 2.0) ~1.6 of ~7.7, shared with our other units ~28.7), in place of ~35.4 VP fo
