@@ -1,0 +1,14 @@
+not ended, left out 3 L0508
+not ended, left out 28 L0533
+not ended, left out 35 L2433
+not ended, left out 39 L0520
+games 284
+pairs 140 margin new-old -563 ± 45 (1 SE)
+new side games won/same/lost by margin sign 85 0 199
+pairs better/worse/same 20 120 0
+plan median: new median 2.0 v old 1.9  (mean 2.1 v 2.0)
+slowest plan: new median 4.5 v old 4.4  (mean 4.6 v 4.6)
+plan seconds a game: new median 14.1 v old 13.3  (mean 14.3 v 13.9)
+minutes a game median 4.1
+new {'declared': 1044, 'flank': 370, 'contact': 684, 'front': 622, 'fell short': 149, 'rear': 52}
+old {'declared': 1572, 'flank': 664, 'front': 734, 'contact': 1138, 'rear': 174, 'fell short': 145}

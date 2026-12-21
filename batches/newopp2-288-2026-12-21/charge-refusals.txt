@@ -1,0 +1,11 @@
+  159  an item re-roll pool
+  109  hits the read does not hold
+   65  Stomp Attacks from several models
+   51  a unit choice the read does not answer
+   28  no fight found after the charge
+   23  other
+    8  Stomp Attacks (other)
+    7  the game refused the read
+
+other | Gyrobomber does not charge: no charge wins more than it loses (best: Chaos Knights, worked out on the game's rules: wins 0 VP, loses 99 VP on average (not read: the next round; the charge roll's chance (read as landing); follow up not read; #12148 Gyrocopter's
+hits the read does not hold | Wizard Lord does not charge: the calculation could not read the charge on Skink Cohorts (hits the read does not hold: CombatAttack (Kroxigor (Renegade 2.0) 1))

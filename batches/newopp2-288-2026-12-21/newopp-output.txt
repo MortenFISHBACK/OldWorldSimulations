@@ -1,0 +1,54 @@
+games 288
+FALL BACKS on side A by kind (Computer lines):
+    1450 spell
+     474 reaction
+     440 charge (could not read)
+     392 shot (could not read)
+     269 shot
+     141 war machine/breath (could not read)
+      13 war machine/breath
+       6 move (could not read)
+       4 move
+       4 reaction (could not read)
+  top reasons:
+     728 spell: a spell aimed by the page
+     306 spell: a Conveyance
+     295 reaction: the calculation could not read holding
+     261 spell: a Enchantment
+     154 spell: a Hex
+     140 shot: a Vortex
+      71 reaction: a redirected charge is not read
+      60 reaction: Fire & Flee on offer is not read
+      43 shot: a spell aimed by the page
+      32 charge (could not read): the charge on Hell Pit Abomination (Renegade N.N) (the round asks what the read 
+      23 reaction: a forced flee
+      21 reaction: Counter Charge on offer is not read
+      19 charge (could not read): the charge on Hell Pit Abomination (Renegade N.N) N (the round asks what the rea
+      16 charge (could not read): the charge on River Trolls (hits the read does not hold: TrollVomit (River Troll
+      12 shot (could not read): the cast: Prince (General) (the wound step on a unit under it is not walked (an 
+      12 shot: the calculation could not read a shot: Vampire Lord (Renegade N) (Ge
+      11 charge (could not read): the charge on Dragon Ogres N (Dragon Ogres N — Stomp Attacks: Stomp Attacks from
+      11 charge (could not read): the charge on Saurus Oldblood (Renegade N.N) (Armour of Destiny, General) (hits 
+      10 war machine/breath (could not read): a shot: Vampire Lord (Renegade N.N) (General) (no roll To Hit), Black Knights (n
+       9 charge (could not read): the charge on Tree Kin N (Tree Kin N — Stomp Attacks: Stomp Attacks from several
+       9 charge (could not read): the charge on Skink Cohorts (hits the read does not hold: CombatAttack (Kroxigor
+       9 charge (could not read): the charge on Crypt Horrors (Crypt Horrors — Stomp Attacks: Stomp Attacks from s
+       9 charge (could not read): the charge on Primal Warherd (Wargor (BSB): an item re-roll pool)
+       7 charge (could not read): the charge on Saurus Oldblood (Renegade N.N) (Blade of Revered Tzunki) (hits the
+       7 war machine/breath: a Vortex
+       7 charge (could not read): the charge on Nuln Veteran State Troops (Master Mage: an item re-roll pool)
+       6 war machine/breath (could not read): a shot: Glade Lord (General) (no roll To Hit), Glade Riders N (no roll To Hit), 
+       6 charge (could not read): the charge on Chaos Warhounds (no fight found after the charge)
+       6 war machine/breath (could not read): a shot: Vampire Lord (Renegade N.N) (General) (too many ways the dice fall (more
+       6 charge (could not read): the charge on Prince (General) (Prince (General): an item re-roll pool)
+side A CANDIDATES rows by kind (rows / with a not-read or could-not-read option):
+  JOB         12713 / 0
+  SHOT         7299 / 0
+  CHARGE       2477 / 557
+  DEPLOY       2365 / 0
+  MISSILE      1210 / 0
+  REACTION     1105 / 0
+  SPELL         830 / 0
+moves by the calculation 10909
+thinking per game round, side A: n 2003 mean 15.3 s median 12.3 s slowest 839.8 s over 5 s 1432 over 15 s 843
+thinking per game round, side B: n 2001 mean 10.4 s median 9.5 s slowest 53.6 s over 5 s 1460 over 15 s 496

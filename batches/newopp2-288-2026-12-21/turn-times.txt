@@ -1,0 +1,11 @@
+side A (new opponent), ended games: game rounds 1988, average 14.8 s, median 12.3 s, slowest 128.0 s, over 5 s 1422, over 15 s 836, over 30 s 239
+side B (Baseline), ended games: game rounds 1988, average 10.4 s, median 9.5 s, slowest 53.6 s, over 5 s 1452, over 15 s 493, over 30 s 34
+new opponent, largest parts:
+  moves                    4547 rows    11817 s  2.60 s a row
+  charges                  1257 rows     7329 s  5.83 s a row
+  turn plan                1704 rows     4066 s  2.39 s a row
+  magic                    2209 rows     1144 s  0.52 s a row
+  pick                     4768 rows     1133 s  0.24 s a row
+  charge reaction          1307 rows      952 s  0.73 s a row
+  shooting                 2904 rows      806 s  0.28 s a row
+  question                 2548 rows      483 s  0.19 s a row

@@ -1,0 +1,6 @@
+rounds passed 91 of 96
+FAILED (3, ['game-L0508-4-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (50, ['game-L0319-1-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (74, ['game-L0311-5-1.log.jsonl no Baseline new-turn rows from side B', 'game-L0327-3-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (77, ['game-L0831-3-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (82, ['game-L2033-5-1.log.jsonl no Baseline new-turn rows from side B'])
