@@ -60,4 +60,23 @@ out-of-memory stops are not traced yet.
 | --- | ---: | ---: |
 | Picks priced above twice the unit's points | 156 | 441 |
 | Units set up twice running without charging | 412 | 258 |
-- **Replays:** WarhammerOldWorldSimulator, branch claude/project-thread-jn1klg, commit 2aaa1868ab (96 rounds).
+- **Replays:** WarhammerOldWorldSimulator, branch claude/project-thread-jn1klg, commit 2aaa1868ab (96 rounds; on the replay page after the next push to main).
+- **Archive:** OldWorldSimulations, the same branch, commit da27419.
+
+## Stopped games played again on 9584f95c (the fix head; replay-9584f95c/, played in the owner's container, not part of the margin above)
+
+The 29 games that stopped on the new opponent's side were played again (same pairs, sides and settings):
+- **All 26 duplicate-key games now end.** The new opponent won 4 of them; its average margin in them was -973 VP, which is in line with the batch.
+- **The 3 out-of-memory games stop again**, in the same place (its own Shooting: L0508 t2, L0533 t1, L0520 t3; S-2fc37d, S-d58e32, S-382d9c). Still not traced.
+
+**Turn times on 9584f95c** (now that its own decisions write THINKING TIME rows; 26 ended games, 182 game rounds, the new opponent's side):
+
+| | New opponent |
+| --- | ---: |
+| Thinking per game round, average / median | 13.9 s / 11.2 s |
+| Slowest game round | 62.5 s |
+| Game rounds over 5 s / over 15 s / over 30 s | 137 / 65 / 16 of 182 |
+| Largest parts (all 29 games) | moves 1,071 s (482 rows, 2.2 s each), shooting 1,072 s (334 rows, 3.2 s each), charges 456 s (125 rows, 3.7 s each), turn plan 390 s |
+
+A game round covers its own player turn plus its reactions in his turn. For comparison, the Baseline side in the main batch: 10.6 s
+average, 9.6 s median. These are the stopped games only (26 of them), not a sample of all pairs.

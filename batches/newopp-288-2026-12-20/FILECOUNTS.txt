@@ -1,3 +1,34 @@
      18 .
+     42 ./replay-9584f95c/rp-mine-9584
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0122-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0218-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0307-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0315-1
+      3 ./replay-9584f95c/rp-mine-9584/parts/L0508-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0512-1
+      3 ./replay-9584f95c/rp-mine-9584/parts/L0520-1
+      3 ./replay-9584f95c/rp-mine-9584/parts/L0533-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0624-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0717-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0827-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L0913-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L1126-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L1723-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L1823-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L2131-1
+      5 ./replay-9584f95c/rp-mine-9584/parts/L2531-1
+     32 ./replay-9584f95c/rp-opp-9584
+      5 ./replay-9584f95c/rp-opp-9584/parts/L0122-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L0405-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L0421-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L0425-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L0721-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L0733-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L1030-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L1220-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L1535-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L2327-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L2535-1
+      5 ./replay-9584f95c/rp-opp-9584/parts/L3033-1
      96 ./rounds
       7 ./scripts

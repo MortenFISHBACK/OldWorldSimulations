@@ -1,0 +1,8 @@
+=== pair L0218, King of the Hill, seed 1902 (game 513) ===
+   Quick Test Game
+Game 513: pair L0218, King of the Hill, seed 1902; scenario KingOfTheHill, markers 0, domination False, baggage True, end FixedTurnLimit
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Opponent (Ogre Kingdoms) wins - Crushing Victory | Mine (Beastmen Brayherds) 0 VP – 2,626 VP Opponent (Ogre Kingdoms)
+   Mine: 0 VP = 
+   Opponent: 2626 VP = Wargor (Mantle of Drifting Shadow) destroyed (100% of its points) 85; Gors fled off the battlefield (100% of its points) 81; Ungors fled off the battlefield (100% of its points) 84; Gigantic Spawn Of Chaos destroyed (100% of its points) 170; Chaos Warhounds fled off the battlefield (100% of its points) 30; Razorgor 1 fled off the battlefield (100% of its points) 52; Razorgor 2 destroyed (100% of its points) 52; Razorgor 3 destroyed (100% of its points) 52; Tuskgor Chariot 1 destroyed (100% of its points) 85; Tuskgor Chariot 2 destroyed (100% of its points) 85; Mine's baggage train Baggage Trains: destroyed by Maneaters at the start of round 5 250; The Hill King of the Hill: held at the end of 11 player turns (100 VP each) 1100; Opponent's baggage train Baggage Trains: controlled at the end of the battle by Gnoblar Fighters 2 100; The special feature Special Features: controlled at the end of the battle by Gnoblar Fighters 3 200; Herdstone Special Features: the Herdstone controlled at the end of the battle by Maneaters 200
+   last turn row: 6 Opponent Combat; objective rows 13; kills: Mine Wargor (Mantle of Drifting Shadow), Mine Gigantic Spawn Of Chaos, Mine Razorgor 2, Mine Razorgor 3, Mine Tuskgor Chariot 1, Mine Tuskgor Chariot 2

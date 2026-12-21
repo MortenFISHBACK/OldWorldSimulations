@@ -1,0 +1,8 @@
+=== pair L0425, A Chance Encounter, seed 1888 (game 513) ===
+   Quick Test Game
+Game 513: pair L0425, A Chance Encounter, seed 1888; scenario AChanceEncounter, markers 0, domination True, baggage True, end FixedTurnLimit
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Mine (Chaos Dwarfs) wins - Resounding Victory | Mine (Chaos Dwarfs) 1,411 VP – 100 VP Opponent (Vampire Counts)
+   Mine: 1411 VP = Necromantic Acolyte (Renegade 2.0) destroyed (100% of its points) 85; Corpse Cart (Renegade 2.0) destroyed (100% of its points) 75; Cairn Wraith destroyed (100% of its points) 50; Zombies 1 destroyed (100% of its points) 68; Zombies 2 reduced to a quarter of its strength or less (50% of its points) 34; Fell Bats destroyed (100% of its points) 45; Hexwraiths destroyed (100% of its points) 254; Top-left quarter Domination: controlled at the end of the battle, Unit Strength 19 to 0, the enemy has no models there (+100) 200; Top-right quarter Domination: controlled at the end of the battle, Unit Strength 43 to 0, the enemy has no models there (+100) 200; Bottom-right quarter Domination: controlled at the end of the battle, Unit Strength 5 to 0, the enemy has no models there (+100) 200; The special feature Special Features: controlled at the end of the battle by Chaos Dwarf Warriors 200
+   Opponent: 100 VP = Bottom-left quarter Domination: controlled at the end of the battle, Unit Strength 47 to 26 100
+   last turn row: 6 Mine Combat; objective rows 0; kills: Opponent Necromantic Acolyte (Renegade 2.0), Opponent Corpse Cart (Renegade 2.0), Opponent Cairn Wraith, Opponent Zombies 1, Opponent Fell Bats, Opponent Hexwraiths

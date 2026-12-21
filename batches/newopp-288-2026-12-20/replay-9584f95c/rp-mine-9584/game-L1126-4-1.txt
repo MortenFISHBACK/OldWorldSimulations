@@ -1,0 +1,8 @@
+=== pair L1126, Close Quarters, seed 1868 (game 513) ===
+   Quick Test Game
+Game 513: pair L1126, Close Quarters, seed 1868; scenario CloseQuarters, markers 2, domination True, baggage False, end FixedTurnLimit
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Opponent (Vampire Counts) wins - Resounding Victory | Mine (Grand Cathay) 655 VP – 1,573 VP Opponent (Vampire Counts)
+   Mine: 655 VP = Dire Wolves destroyed (100% of its points) 40; Fell Bats destroyed (100% of its points) 45; Varghulf (Renegade 2.0) destroyed (100% of its points) 110; Strategic locations Strategic Locations: held at the end of Marker 1 (top) 12 player turns (30 VP each) 360; Top-left quarter Domination: controlled at the end of the battle, Unit Strength 27 to 20 100
+   Opponent: 1573 VP = Shugengan General destroyed (100% of its points) 233; Cathayan Grand Cannon 1 fled off the battlefield (100% of its points) 165; Cathayan Grand Cannon 2 destroyed (100% of its points) 165; Sky Lantern fled off the battlefield (100% of its points) 150; Strategic locations Strategic Locations: held at the end of Marker 2 (bottom) 12 player turns (30 VP each) 360; Top-right quarter Domination: controlled at the end of the battle, Unit Strength 32 to 31 100; Bottom-left quarter Domination: controlled at the end of the battle, Unit Strength 8 to 0, the enemy has no models there (+100) 200; Bottom-right quarter Domination: controlled at the end of the battle, Unit Strength 37 to 0, the enemy has no models there (+100) 200
+   last turn row: 6 Opponent Combat; objective rows 24; kills: Mine Shugengan General, Mine Cathayan Grand Cannon 2, Opponent Dire Wolves, Opponent Fell Bats, Opponent Varghulf (Renegade 2.0)

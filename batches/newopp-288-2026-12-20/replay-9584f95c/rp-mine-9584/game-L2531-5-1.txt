@@ -1,0 +1,8 @@
+=== pair L2531, A Chance Encounter, seed 1641 (game 513) ===
+   Quick Test Game
+Game 513: pair L2531, A Chance Encounter, seed 1641; scenario AChanceEncounter, markers 0, domination True, baggage True, end FixedTurnLimit
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Opponent (Warriors of Chaos) wins - Marginal Victory | Mine (Vampire Counts) 351 VP – 881 VP Opponent (Warriors of Chaos)
+   Mine: 351 VP = Marauder Horsemen reduced to a quarter of its strength or less (50% of its points) 101; Top-right quarter Domination: controlled at the end of the battle, Unit Strength 69 to 9, more than twice the enemy's (+50) 150; Mine's baggage train Baggage Trains: controlled at the end of the battle by Black Knights 100; The special feature Special Features: nobody controlled it at the end of the battle (no Core unit of Unit Strength 10 or more within 6″ that is not fleeing or stupefied), so its 200 VP go to no one 0
+   Opponent: 881 VP = Necromantic Acolyte (Renegade 2.0) destroyed (100% of its points) 85; Fell Bats destroyed (100% of its points) 45; Spirit Hosts destroyed (100% of its points) 147; Hexwraiths destroyed (100% of its points) 254; Bottom-left quarter Domination: controlled at the end of the battle, Unit Strength 34 to 0, the enemy has no models there (+100) 200; Bottom-right quarter Domination: controlled at the end of the battle, Unit Strength 26 to 1, more than twice the enemy's (+50) 150
+   last turn row: 6 Mine Combat; objective rows 0; kills: Mine Necromantic Acolyte (Renegade 2.0), Mine Fell Bats, Mine Spirit Hosts, Mine Hexwraiths

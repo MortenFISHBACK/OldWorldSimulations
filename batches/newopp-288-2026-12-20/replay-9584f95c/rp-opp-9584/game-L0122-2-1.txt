@@ -1,0 +1,8 @@
+=== pair L0122, King of the Hill, seed 1963 (game 513) ===
+   Quick Test Game
+Game 513: pair L0122, King of the Hill, seed 1963; scenario KingOfTheHill, markers 0, domination False, baggage True, end FixedTurnLimit
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Opponent (Tomb Kings of Khemri) wins - Resounding Victory | Mine (Beastmen Brayherds) 278 VP – 1,045 VP Opponent (Tomb Kings of Khemri)
+   Mine: 278 VP = Tomb King (Armour of Meteoric Iron, General) reduced to a quarter of its strength or less (50% of its points) 206; Skeleton Chariot destroyed (100% of its points) 72
+   Opponent: 1045 VP = Bray-Shaman (Ruby Ring of Ruin) destroyed (100% of its points) 130; Ungors 2 destroyed (100% of its points) 65; Bray-Shaman 1 destroyed (100% of its points) 95; Harpies destroyed (100% of its points) 55; The Hill King of the Hill: held at the end of 2 player turns (100 VP each) 200; Opponent's baggage train Baggage Trains: controlled at the end of the battle by Skeleton Skirmishers 1 100; The special feature Special Features: controlled at the end of the battle by Skeleton Skirmishers 4 200; Herdstone Special Features: the Herdstone controlled at the end of the battle by Skeleton Horse Archers 2 200
+   last turn row: 6 Opponent Combat; objective rows 12; kills: Mine Bray-Shaman (Ruby Ring of Ruin), Mine Ungors 2, Mine Bray-Shaman 1, Mine Harpies, Opponent Skeleton Chariot

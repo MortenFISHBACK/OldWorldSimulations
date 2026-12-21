@@ -1,0 +1,8 @@
+=== pair L0512, King of the Hill, seed 1788 (game 513) ===
+   Quick Test Game
+Game 513: pair L0512, King of the Hill, seed 1788; scenario KingOfTheHill, markers 0, domination False, baggage True, end FixedTurnLimit
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Opponent (Grand Cathay) wins - Resounding Victory | Mine (Dwarfen Mountain Holds) 109 VP – 1,420 VP Opponent (Grand Cathay)
+   Mine: 109 VP = Captain Of The Empire fleeing at the end of the battle (50% of its points) 109
+   Opponent: 1420 VP = Engineer destroyed (100% of its points) 73; Engineer Sapper destroyed (100% of its points) 113; Runesmith destroyed (100% of its points) 117; Thane (Master Rune of Bursting Flame) destroyed (100% of its points) 138; Dwarf Cart destroyed (100% of its points) 65; Thunderers 1 destroyed (100% of its points) 239; Cannon 1 destroyed (100% of its points) 95; Cannon 2 destroyed (100% of its points) 95; Cannon 3 destroyed (100% of its points) 95; Grudge Thrower 1 destroyed (100% of its points) 95; Grudge Thrower 2 destroyed (100% of its points) 95; Doomseeker Doomseeker: slain, so worth no Victory Points 0; The special feature Special Features: controlled at the end of the battle by Jade Warriors 200
+   last turn row: 6 Opponent Combat; objective rows 12; kills: Mine Engineer, Mine Engineer Sapper, Mine Runesmith, Mine Thane (Master Rune of Bursting Flame), Mine Dwarf Cart, Mine Thunderers 1, Mine Cannon 1, Mine Cannon 2, Mine Cannon 3, Mine Grudge Thrower 1, Mine Grudge Thrower 2, Mine Doomseeker

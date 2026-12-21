@@ -1,0 +1,9 @@
+=== pair L2535, Drawn Battlelines, seed 1625 (game 513) ===
+   Quick Test Game
+Game 513: pair L2535, Drawn Battlelines, seed 1625; scenario DrawnBattlelines, markers 3, domination True, baggage True, end FixedTurnLimit
+   reserves: none
+End: ended=True round=6 reason=Six rounds have been played - the fixed turn limit.; player turns played 0, actions 1
+   result: Mine (Vampire Counts) wins - Crushing Victory | Mine (Vampire Counts) 2,216 VP – 809 VP Opponent (Wood Elf Realms)
+   Mine: 2216 VP = Glade Lord (General) destroyed (100% of its points) 499; Glade Lord (General) The King is Dead: the enemy General slain, fled or fleeing 100; Spellweaver destroyed (100% of its points) 274; Deepwood Scouts fled off the battlefield (100% of its points) 140; Glade Riders 1 destroyed (100% of its points) 158; Wardancers 3 fled off the battlefield (100% of its points) 125; Strategic locations Strategic Locations: held at the end of Marker 1 (left) 12 player turns, Marker 2 (centre) 7 player turns (30 VP each) 570; Bottom-left quarter Domination: controlled at the end of the battle, Unit Strength 47 to 6, more than twice the enemy's (+50) 150; Bottom-right quarter Domination: controlled at the end of the battle, Unit Strength 16 to 0, the enemy has no models there (+100) 200
+   Opponent: 809 VP = Fell Bats destroyed (100% of its points) 45; Hexwraiths destroyed (100% of its points) 254; Strategic locations Strategic Locations: held at the end of Marker 2 (centre) 1 player turn, Marker 3 (right) 6 player turns (30 VP each) 210; Top-left quarter Domination: controlled at the end of the battle, Unit Strength 14 to 2, more than twice the enemy's (+50) 150; Top-right quarter Domination: controlled at the end of the battle, Unit Strength 19 to 9, more than twice the enemy's (+50) 150
+   last turn row: 6 Opponent Combat; objective rows 36; kills: Mine Fell Bats, Mine Hexwraiths, Opponent Glade Lord (General), Opponent Spellweaver, Opponent Glade Riders 1
