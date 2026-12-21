@@ -1,0 +1,30 @@
+round 2	L0218	S-653a78	turn 6 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 3	L0508	S-2fc37d	turn 2 Shooting	A (new)	Exception of type 'System.OutOfMemoryException' was thrown.
+round 5	L0717	S-faae66	turn 6 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 6	L0913	S-35f7d4	turn 3 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 9	L1723	S-20bfcf	turn 2 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 10	L1823	S-c491a6	turn 3 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 12	L2531	S-a5ab47	turn 5 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 13	L0122	S-1206f5	turn 4 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 14	L0307	S-08850c	turn 6 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 15	L0512	S-7475a0	turn 6 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 17	L0827	S-ebbcb9	turn 5 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 23	L2131	S-b76ed2	turn 6 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 28	L0533	S-d58e32	turn 1 Shooting	A (new)	Exception of type 'System.OutOfMemoryException' was thrown.
+round 35	L2433	S-cdce70	turn 5 Shooting	B (Baseline)	Sequence contains no elements.
+round 38	L0315	S-1ec934	turn 2 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 39	L0520	S-382d9c	turn 3 Shooting	A (new)	Exception of type 'System.OutOfMemoryException' was thrown.
+round 40	L0624	S-245367	turn 6 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 43	L1126	S-56433d	turn 4 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 51	L0405	S-1f624e	turn 4 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 51	L0421	S-041e73	turn 5 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 53	L0733	S-3cfdc9	turn 2 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 61	L0122	S-ccee94	turn 5 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 63	L0425	S-52d359	turn 4 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 65	L0721	S-5b103b	turn 4 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 72	L2535	S-b0c304	turn 3 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 72	L3033	S-5904e6	turn 5 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 78	L1030	S-146701	turn 2 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 81	L1535	S-f14270	turn 2 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 83	L2327	S-d5c728	turn 4 Movement	A (new)	An item with the same key has already been added. Key: 0
+round 91	L1220	S-7b7fb2	turn 2 Movement	A (new)	An item with the same key has already been added. Key: 0

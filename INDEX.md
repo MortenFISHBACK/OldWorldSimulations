@@ -54,3 +54,4 @@
 | way-as-the-list-288-2026-12-07 | 2026-12-08 | c310f7d7 | 288 | 61 | batches/way-as-the-list-288-2026-12-07/report.md |
 | shotprice-288-2026-12-08 | 2026-12-09 | a16be737 | 288 | 67 | batches/shotprice-288-2026-12-08/report.md |
 | baseline-288-2026-12-14 | 2026-12-14 | 521a0b21 | 286 | 69 | batches/baseline-288-2026-12-14/report.md |
+| newopp-288-2026-12-20 | 2026-12-21 | 7d31e0b1 | 258 | 20 | batches/newopp-288-2026-12-20/report.md |

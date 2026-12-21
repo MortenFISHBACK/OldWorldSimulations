@@ -1,0 +1,54 @@
+games 288
+FALL BACKS on side A by kind (Computer lines):
+    1407 spell
+    1190 charge (could not read)
+     739 reaction
+     399 shot (could not read)
+     235 shot
+     135 war machine/breath (could not read)
+      22 move (could not read)
+      16 war machine/breath
+       6 move
+       3 reaction (could not read)
+  top reasons:
+     703 spell: a spell aimed by the page
+     576 reaction: the calculation could not read holding
+     304 spell: a Conveyance
+     247 spell: a Enchantment
+     153 spell: a Hex
+     126 shot: a Vortex
+      60 reaction: Fire & Flee on offer is not read
+      57 reaction: a redirected charge is not read
+      38 charge (could not read): the charge on Hell Pit Abomination (Renegade N.N) (the round asks what the read 
+      35 charge (could not read): the charge on Glade Lord (General) (Glade Lord (General) — Stomp Attacks: where 
+      35 shot: a spell aimed by the page
+      33 charge (could not read): the charge on Gigantic Spawn Of Chaos N (Gigantic Spawn Of Chaos N — Stomp Attac
+      32 charge (could not read): the charge on Vampire Lord (Renegade N.N) (General) (Vampire Lord (Renegade N.N)
+      29 charge (could not read): the charge on Necrosphinx N (Necrosphinx N — Stomp Attacks: where its attacks go
+      24 charge (could not read): the charge on Tomb King (Flail of Skulls, General) (Tomb King (Flail of Skulls, 
+      24 charge (could not read): the charge on Orc Warboss (Orc Warboss — Stomp Attacks: where its attacks go onc
+      23 charge (could not read): the charge on Prince (General) (Prince (General) — Stomp Attacks: where its atta
+      22 reaction: a forced flee
+      19 reaction: Counter Charge on offer is not read
+      19 charge (could not read): the charge on Tree Kin N (the game refused: Every model with Tree Whack must say
+      18 charge (could not read): the charge on Chaos Lord (General) (Chaos Lord (General) — Stomp Attacks: where 
+      18 charge (could not read): the charge on Exalted Champion (Exalted Champion — Stomp Attacks: where its atta
+      16 charge (could not read): the charge on Tomb King (Armour of Meteoric Iron, General) (Tomb King (Armour of
+      16 charge (could not read): the charge on Hell Pit Abomination (Renegade N.N) N (the round asks what the rea
+      15 charge (could not read): the charge on Gigantic Spawn Of Chaos (Gigantic Spawn Of Chaos — Stomp Attacks: 
+      15 charge (could not read): the charge on Tomb King (Armour of Destiny) (Tomb King (Armour of Destiny) — Sto
+      14 charge (could not read): the charge on Skink Cohorts (hits the read does not hold: CombatAttack (Kroxigor
+      14 charge (could not read): the charge on Saurus Oldblood (Renegade N.N) (Armour of Destiny, General) (hits 
+      13 charge (could not read): the charge on Daemon Prince (General) (Daemon Prince (General) — Stomp Attacks: 
+      13 charge (could not read): the charge on Skink Chief (Renegade N.N) (hits the read does not hold: CombatAtt
+side A CANDIDATES rows by kind (rows / with a not-read or could-not-read option):
+  JOB         12324 / 0
+  SHOT         7334 / 0
+  CHARGE       2427 / 1386
+  DEPLOY       2365 / 0
+  MISSILE      1189 / 0
+  REACTION      907 / 0
+  SPELL         810 / 0
+moves by the calculation 9639
+thinking per game round, side A: n 1953 mean 4.1 s median 3.4 s slowest 24.9 s over 5 s 627 over 15 s 17
+thinking per game round, side B: n 1940 mean 10.6 s median 9.6 s slowest 50.4 s over 5 s 1429 over 15 s 503

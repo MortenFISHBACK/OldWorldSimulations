@@ -1,0 +1,40 @@
+not ended, left out 2 L0218
+not ended, left out 3 L0508
+not ended, left out 5 L0717
+not ended, left out 6 L0913
+not ended, left out 9 L1723
+not ended, left out 10 L1823
+not ended, left out 12 L2531
+not ended, left out 13 L0122
+not ended, left out 14 L0307
+not ended, left out 15 L0512
+not ended, left out 17 L0827
+not ended, left out 23 L2131
+not ended, left out 28 L0533
+not ended, left out 35 L2433
+not ended, left out 38 L0315
+not ended, left out 39 L0520
+not ended, left out 40 L0624
+not ended, left out 43 L1126
+not ended, left out 51 L0405
+not ended, left out 51 L0421
+not ended, left out 53 L0733
+not ended, left out 61 L0122
+not ended, left out 63 L0425
+not ended, left out 65 L0721
+not ended, left out 72 L2535
+not ended, left out 72 L3033
+not ended, left out 78 L1030
+not ended, left out 81 L1535
+not ended, left out 83 L2327
+not ended, left out 91 L1220
+games 258
+pairs 115 margin new-old -718 ± 54 (1 SE)
+new side games won/same/lost by margin sign 69 0 189
+pairs better/worse/same 13 102 0
+plan median: new median 1.9 v old 1.9  (mean 2.1 v 2.1)
+slowest plan: new median 4.5 v old 4.5  (mean 4.7 v 4.6)
+plan seconds a game: new median 13.8 v old 13.6  (mean 14.5 v 14.3)
+minutes a game median 3.8
+new {'declared': 767, 'flank': 277, 'contact': 489, 'front': 456, 'fell short': 126, 'rear': 34}
+old {'declared': 1528, 'flank': 603, 'front': 764, 'contact': 1133, 'rear': 161, 'fell short': 114}

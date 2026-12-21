@@ -1,0 +1,37 @@
+  1073  charge: could not read
+  9639  move by the calculation
+   745  reaction: not by the calculation
+   251  shot/war machine: not by the calculation
+   482  shot: could not read
+  1407  spell: not by the calculation
+    52  war machine/breath: could not read
+== spell
+     703 a spell aimed by the page
+     304 a Conveyance
+     247 a Enchantment
+     153 a Hex
+== charge
+     568 Stomp Attacks: where its attacks go once N fell was not read)
+      71 no charge makes contact)
+      52 the round asks what the read does not answer: a unit choice)
+      44 the game refused: Every model with Tree Whack must say whether it make
+      31 Stomp Attacks: Stomp Attacks from several models)
+      28 General): an item re-roll pool)
+      21 BSB): an item re-roll pool)
+      20 Flail of Wrecks): an item re-roll pool)
+== reaction
+     576 the calculation could not read holding
+      60 Fire & Flee on offer is not read
+      57 a redirected charge is not read
+      25 Counter Charge on offer is not read
+      22 a forced flee
+       5 the calculation could not read holding: by the figures: turning to fac
+== shot/war machine
+     136 a Vortex
+      35 a spell aimed by the page
+      11 the calculation could not read a shot: Vampire Lord (Renegade N.N) (Ge
+       6 the calculation could not read a shot: Empire Knights (Witch Hunter's 
+       5 the calculation could not read a shot: Goblin Wolf Riders N (a re-roll
+       4 the calculation could not read a shot: Orc Warboss (Slow Reload), Orcs
+       3 the calculation could not read a shot: Goblin Wolf Riders N (Daemonsmi
+       3 the calculation could not read a shot: Orc Warboss (Daemonsmith Sorcer

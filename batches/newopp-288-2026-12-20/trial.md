@@ -1,0 +1,1 @@
+Trial no-trial-7d31 (L0102 seed 1, new opponent on Mine): 1 game ended in 3.6 min, 6 rounds; new opponent rows on Mine only (charges, shots, missiles, reactions, moves 'worked out on the game's rules'); 47 'not by the calculation' lines (spells: Enchantment 26, Conveyance 12, Hex 9), 3 charges 'could not read' (Stomp Attacks).
