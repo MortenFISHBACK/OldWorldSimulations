@@ -1,0 +1,9 @@
+   69  other
+   56  an item re-roll pool
+   15  Stomp Attacks (other)
+    6  the game refused the read
+    4  hits the read does not hold
+    1  no fight found after the charge
+
+other | Harpies does not charge: the calculation could not read the charge on Gors (Obsidian Lodestone) (not read: the turn's time for charges ran out), Gigantic Spawn Of Chaos (not read: the turn's time for charges ran out)
+hits the read does not hold | Empire Engineer does not charge: the calculation could not read the charge on Noble (BSB) (hits the read does not hold: Noble (BSB) — Impact Hits (its count was not handed over))

@@ -56,3 +56,4 @@
 | baseline-288-2026-12-14 | 2026-12-14 | 521a0b21 | 286 | 69 | batches/baseline-288-2026-12-14/report.md |
 | newopp-288-2026-12-20 | 2026-12-21 | 7d31e0b1 | 258 | 20 | batches/newopp-288-2026-12-20/report.md |
 | newopp2-288-2026-12-21 | 2026-12-21 | ca728363 | 284 | 21 | batches/newopp2-288-2026-12-21/report.md |
+| newopp3-288-2026-12-22 | 2026-12-22 | 00a8f649 | 287 | 60 | batches/newopp3-288-2026-12-22/report.md |

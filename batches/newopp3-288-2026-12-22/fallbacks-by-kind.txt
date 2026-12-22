@@ -1,0 +1,50 @@
+   147  charge: could not read
+    93  charge: said as failed (cannot reach)
+  1213  charges declared
+ 11490  move by the calculation
+   312  reaction: not by the calculation
+   267  shot/war machine: not by the calculation
+   480  shot: could not read
+  1447  spell: not by the calculation
+    45  war machine/breath: could not read
+== spell
+     733 a spell aimed by the page
+     309 a Conveyance
+     257 a Enchantment
+     148 a Hex
+== charge: could not read
+      18 Troll Vomit: where its attacks go once N fell was not read)
+      16 not read: the turn's time for charges ran out)
+      13 General) (Prince (General): an item re-roll pool on a blow whose wound
+       8 Stomp Attacks: hits shared between enemies)
+       8 result not read: the result step rolls a die)
+       8 Master Mage: an item re-roll pool on a blow whose wound step changes o
+       4 Impact Hits (its count was not handed over))
+       4 Empire Archers N: an item re-roll pool on a blow whose wound step chan
+       3 Grand Banner of Superiority (Renegade N.N)) (result not read: the resu
+       3 Warhawk Riders: an item re-roll pool on a blow whose wound step change
+       3 the game refused: a fight read would write: PanicTestLog Added xN, Dep
+       3 Impact Hits: an item re-roll pool on a blow whose wound step changes o
+== reaction
+     154 the calculation could not read holding
+      61 a redirected charge is not read
+      52 Fire & Flee on offer is not read
+      21 a forced flee
+      20 Counter Charge on offer is not read
+       1 a redirected charge is not read: by the figures: turning to face Marau
+       1 a forced flee: by the figures: turning to face Skeleton Horse Archers 
+       1 the calculation could not read holding: by the figures: turning to fac
+       1 Fire & Flee on offer is not read: by the figures: turning to face Gorg
+== shot/war machine
+     136 a Vortex
+      45 a spell aimed by the page
+      13 the calculation could not read a shot: Vampire Lord (Renegade N.N) (Ge
+       6 the calculation could not read a shot: Tomb King (Flail of Skulls, Gen
+       5 the calculation could not read a shot: Goblin Wolf Riders N (a re-roll
+       5 the calculation could not read a shot: Empire Knights (Witch Hunter's 
+       4 the calculation could not read a shot: Dragon Princes (Daemonsmith Sor
+       3 the calculation could not read a shot: Necrosphinx N (a re-roll the sh
+       3 the calculation could not read a shot: Jade Lancers (Daemonsmith Sorce
+       3 the calculation could not read a shot: Exalted Champion (Daemonsmith S
+       3 the calculation could not read a shot: Gigantic Spawn Of Chaos N (Daem
+       2 the calculation could not read a shot: Goblin Wolf Riders N (Daemonsmi

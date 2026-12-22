@@ -1,0 +1,53 @@
+games 288
+FALL BACKS on side A by kind (Computer lines):
+    1450 spell
+     378 shot (could not read)
+     304 reaction
+     252 shot
+     147 charge (could not read)
+     147 war machine/breath (could not read)
+      15 war machine/breath
+       5 move
+       4 move (could not read)
+  top reasons:
+     733 spell: a spell aimed by the page
+     309 spell: a Conveyance
+     257 spell: a Enchantment
+     151 reaction: the calculation could not read holding
+     148 spell: a Hex
+     127 shot: a Vortex
+      61 reaction: a redirected charge is not read
+      52 reaction: Fire & Flee on offer is not read
+      45 shot: a spell aimed by the page
+      21 reaction: a forced flee
+      16 shot (could not read): the cast: Prince (General) (the wound step on a unit under it is not walked (an 
+      15 reaction: Counter Charge on offer is not read
+      13 charge (could not read): the charge on Prince (General) (Prince (General): an item re-roll pool on a blow
+      12 shot: the calculation could not read a shot: Vampire Lord (Renegade N) (Ge
+      10 charge (could not read): the charge on River Trolls (River Trolls — Troll Vomit: where its attacks go onc
+       9 shot (could not read): a shot: Hexwraiths N (wounds not resolved as one batch)
+       9 war machine/breath: a Vortex
+       8 war machine/breath (could not read): a shot: Vampire Lord (Renegade N.N) (General) (no roll To Hit), Black Knights (n
+       8 charge (could not read): the charge on Nuln Veteran State Troops (Master Mage: an item re-roll pool on a 
+       6 shot: the calculation could not read a shot: Tomb King (Flail of Skulls, Gen
+       6 shot (could not read): the cast: Glade Lord (Flail of Wrecks) (the wound step on a unit under it is not
+       6 war machine/breath (could not read): a shot: Vampire Lord (Renegade N.N) (General) (too many ways the dice fall (more
+       6 war machine/breath (could not read): a shot: Great Cannon N (no roll To Hit)
+       5 shot: the calculation could not read a shot: Goblin Wolf Riders N (a re-roll
+       5 shot (could not read): a shot: Tomb King (Flail of Skulls, General) (a die rolled while the shot was wo
+       5 move: Counter Charge on offer is not read
+       5 shot: the calculation could not read a shot: Empire Knights (Witch Hunter's 
+       5 war machine/breath (could not read): a shot: The Green Knight (no roll To Hit), Baron (Armour of Destiny, General) (n
+       5 war machine/breath (could not read): a shot: Tomb King (Flail of Skulls, General) (no roll To Hit), Tomb King (Armour
+       5 shot (could not read): a shot: The Green Knight (wounds not resolved as one batch)
+side A CANDIDATES rows by kind (rows / with a not-read or could-not-read option):
+  JOB         12783 / 0
+  SHOT         7263 / 0
+  CHARGE       2509 / 180
+  DEPLOY       2365 / 0
+  MISSILE      1291 / 0
+  REACTION     1155 / 0
+  SPELL         782 / 0
+moves by the calculation 11490
+thinking per game round, side A: n 2015 mean 16.6 s median 14.1 s slowest 140.2 s over 5 s 1489 over 15 s 953
+thinking per game round, side B: n 2016 mean 11.5 s median 10.2 s slowest 59.6 s over 5 s 1509 over 15 s 600

@@ -1,0 +1,1 @@
+Trial n3-trial-00a8 (L0508, L0533, L0520 seed 1, new opponent on Mine: the 3 out-of-memory games of newopp2): all 3 ended, no findings. (A first start on fec6f30f was stopped at 23:22 CET when the coordinator moved the batch to 00a8f649; its rounds are in old-fec6f30f/, not counted.)

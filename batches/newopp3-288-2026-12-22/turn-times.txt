@@ -1,0 +1,26 @@
+side A (new opponent), ended games: game rounds 2009, average 16.6 s, median 14.1 s, slowest 140.2 s, over 5 s 1485, over 15 s 950, over 30 s 342
+side B (Baseline), ended games: game rounds 2009, average 11.5 s, median 10.2 s, slowest 59.6 s, over 5 s 1505, over 15 s 597, over 30 s 61
+new opponent, largest parts:
+  moves | parts: charge way, ask   3204 rows     11369 s   3.55 s a row
+  charges | parts: charge way, a    757 rows      7886 s  10.42 s a row
+  turn plan | parts: TURN: board   1101 rows      2601 s   2.36 s a row
+  turn plan | parts: TURN: holde    621 rows      1908 s   3.07 s a row
+  moves | parts: sight (game) N.   1103 rows      1546 s   1.40 s a row
+  pick | parts: asks pick N.N s    5009 rows      1275 s   0.25 s a row
+  magic | parts: asks magic N.N    1523 rows      1021 s   0.67 s a row
+  shooting | parts: sight (game)   2344 rows       748 s   0.32 s a row
+  charge reaction                   841 rows       702 s   0.83 s a row
+  charges | parts: sight (game)      75 rows       494 s   6.58 s a row
+  charges                           461 rows       420 s   0.91 s a row
+  reserve moves | parts: tables     366 rows       379 s   1.04 s a row
+new opponent, by decision kind:
+  moves                  4574 rows     12943 s   2.83 s a row
+  charges                1293 rows      8799 s   6.81 s a row
+  turn plan              1722 rows      4509 s   2.62 s a row
+  pick                   5141 rows      1347 s   0.26 s a row
+  magic                  2213 rows      1225 s   0.55 s a row
+  charge reaction        1284 rows      1105 s   0.86 s a row
+  shooting               2908 rows       903 s   0.31 s a row
+  question               2738 rows       604 s   0.22 s a row
+  reserve moves           437 rows       388 s   0.89 s a row
+  reform                 1017 rows       310 s   0.30 s a row
