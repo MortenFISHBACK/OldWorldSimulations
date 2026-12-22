@@ -82,3 +82,6 @@ full. Moves 12,943 s (2.8 s a unit), turn plan 4,509 s. 15 charge refusals are t
 | --- | ---: | ---: |
 | Picks priced above twice the unit's points | 173 | 435 |
 | Units set up twice running without charging | 391 | 273 |
+
+- **Replays:** WarhammerOldWorldSimulator, branch claude/project-thread-jn1klg, commit c476ade4b6 (96 rounds; on the replay page after the next push to main).
+- **Archive:** OldWorldSimulations, the same branch, commit 7c3cd97.
