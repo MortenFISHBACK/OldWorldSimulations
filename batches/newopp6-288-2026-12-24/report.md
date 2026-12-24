@@ -124,4 +124,4 @@ and charges (1,339 s). A game took 3.6 minutes (median).
 | Units set up twice running without charging | 45 | 256 |
 
 - **Replays:** WarhammerOldWorldSimulator, branch claude/project-thread-jn1klg, commit ebc69243f3 (96 rounds; on the replay page after the next push to main).
-- **Archive:** OldWorldSimulations, the same branch, commit ARCHIVE.
+- **Archive:** OldWorldSimulations, the same branch, commit eaab8cb.
