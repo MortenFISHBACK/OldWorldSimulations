@@ -1,0 +1,34 @@
+round	game	turn	turnSide	phase	logId	depth	unit	other	mover	moverSide	moveType	moveLogId
+5	game-L0717-3-1.log.jsonl	4	Mine	Strategy	6553	0.10	Demigryph Knights 2	inside Skink Skirmishers 2	Skink Skirmishers 2	Opponent	BreakTestMove	6467
+9	game-L1527-3-1.log.jsonl	6	Opponent	Combat	7216	4.08	Vampire Lord (Renegade 2.0) (General)	inside Black Knights	Black Knights	Opponent	FollowUp	7213
+11	game-L2231-5-1.log.jsonl	6	Mine	Movement	7226	0.02	Skeleton Horse Archers 1	off the table	Skeleton Horse Archers 1	Mine	RemainingMove	7212
+12	game-L2934-6-1.log.jsonl	1	Opponent	Movement	5661	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	RemainingMove	5646
+13	game-L0122-2-1.log.jsonl	6	Opponent	Combat	7731	0.39	Skeleton Skirmishers 2	inside Skeleton Skirmishers 3	Skeleton Skirmishers 3	Opponent	Pursuit	7729
+15	game-L0425-5-1.log.jsonl	3	Mine	Movement	6012	0.02	Hobgoblin Wolf Riders	off the table	Hobgoblin Wolf Riders	Mine	RemainingMove	5997
+24	game-L2735-5-1.log.jsonl	4	Mine	Movement	6386	0.02	Fell Bats	off the table	Fell Bats	Mine	RemainingMove	6384
+27	game-L0413-5-1.log.jsonl	5	Mine	Shooting	6867	0.02	Hobgoblin Wolf Riders	off the table	Hobgoblin Wolf Riders	Mine	ReserveMove	6865
+35	game-L2223-3-1.log.jsonl	4	Mine	Shooting	7025	0.02	Skeleton Skirmishers 1	off the table	Skeleton Skirmishers 1	Mine	ReserveMove	7021
+37	game-L0114-6-1.log.jsonl	1	Mine	Movement	5438	0.02	Harpies	off the table	Harpies	Mine	RemainingMove	5420
+39	game-L0520-4-1.log.jsonl	6	Mine	Combat	7076	0.11	Runesmith	inside Clanrats 1	Clanrats 1	Opponent	Overrun	7069
+44	game-L1427-5-1.log.jsonl	2	Mine	Movement	5649	0.01	Ellyrian Reavers 1	off the table	Ellyrian Reavers 1	Mine	RemainingMove	5634
+50	game-L0235-1-1.log.jsonl	6	Opponent	Shooting	7720	0.38	Glade Riders 2	inside impassable terrain (Herdstone)	Glade Riders 2	Opponent	March	6526
+53	game-L0823-1-1.log.jsonl	2	Mine	Movement	5848	6.46	Outriders 1	off the table	Outriders 1	Mine	Overrun	5582
+56	game-L1431-3-1.log.jsonl	2	Mine	Movement	5965	0.02	Ellyrian Reavers 1	off the table	Ellyrian Reavers 1	Mine	RemainingMove	5958
+57	game-L1723-1-1.log.jsonl	3	Opponent	Shooting	6817	0.02	Skeleton Horse Archers 1	off the table	Skeleton Horse Archers 1	Opponent	ReserveMove	6814
+59	game-L2335-1-1.log.jsonl	1	Opponent	Movement	5430	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	March	5402
+60	game-L2934-6-1.log.jsonl	1	Opponent	Shooting	5609	0.01	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5607
+61	game-L0106-4-1.log.jsonl	5	Mine	Movement	6679	1.53	Primal Warherd	inside Organ Gun 1	Primal Warherd	Mine	Charge	6652
+61	game-L0122-2-1.log.jsonl	1	Opponent	Shooting	5674	0.89	Skeleton Skirmishers 2	inside Skeleton Skirmishers 4	Skeleton Skirmishers 4	Opponent	ChariotRunners	5667
+61	game-L0122-2-1.log.jsonl	4	Opponent	Movement	6756	0.02	Skeleton Skirmishers 1	off the table	Skeleton Skirmishers 1	Opponent	RemainingMove	6738
+62	game-L0323-5-1.log.jsonl	5	Opponent	Movement	7216	0.03	Skeleton Horse Archers 1	off the table	Skeleton Horse Archers 1	Opponent	RemainingMove	7207
+68	game-L1435-1-1.log.jsonl	6	Mine	Movement	7586	0.10	Archmage	inside Wardancers 2	Wardancers 2	Opponent	March	7578
+70	game-L1827-3-1.log.jsonl	2	Mine	Combat	6226	0.96	Hunter (Renegade 2.0)	inside Ironguts	Hunter (Renegade 2.0)	Mine	FollowUp	6187
+70	game-L1927-1-1.log.jsonl	4	Opponent	Movement	6255	1.35	Corpse Cart (Renegade 2.0)	inside Cairn Wraith 1	Corpse Cart (Renegade 2.0)	Opponent	TargetTurnsToAlign	6215
+71	game-L2235-3-1.log.jsonl	1	Opponent	Shooting	5838	0.03	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5836
+78	game-L0922-4-1.log.jsonl	1	Opponent	Shooting	5485	0.29	Skeleton Skirmishers 2	inside Skeleton Skirmishers 4	Skeleton Skirmishers 2	Opponent	ChariotRunners	5475
+81	game-L1535-5-1.log.jsonl	5	Opponent	Shooting	7298	0.02	Glade Riders 1	off the table	Glade Riders 1	Opponent	ReserveMove	7294
+83	game-L2223-3-1.log.jsonl	3	Mine	Combat	6620	0.28	Tomb King (Armour of Destiny)	inside Necrosphinx 2	Tomb King (Armour of Destiny)	Mine	FollowUp	6618
+89	game-L0835-1-1.log.jsonl	5	Opponent	Shooting	6949	1.43	Glade Riders 1	inside impassable terrain (Opponent's baggage train)	Glade Riders 1	Opponent	RemainingMove	6899
+94	game-L1835-5-1.log.jsonl	3	Opponent	Movement	6398	0.02	Glade Riders 1	off the table	Glade Riders 1	Opponent	RemainingMove	6376
+94	game-L2123-5-1.log.jsonl	4	Opponent	Movement	6222	0.02	Skeleton Skirmishers 3	off the table	Skeleton Skirmishers 3	Opponent	RemainingMove	6205
+96	game-L2634-6-1.log.jsonl	1	Opponent	Shooting	5626	0.02	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5623

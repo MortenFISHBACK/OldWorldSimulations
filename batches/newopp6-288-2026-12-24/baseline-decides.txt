@@ -1,0 +1,43 @@
+games 288
+by type and phase:
+     518 ('Computer', 'Strategy')  (1.80 a game)
+     154 ('Computer', 'Movement')  (0.53 a game)
+     118 ('Computer', 'Shooting')  (0.41 a game)
+      57 ('SpellHeldBack', 'Strategy')  (0.20 a game)
+      57 ('SpellNotCast', 'Strategy')  (0.20 a game)
+       9 ('SpellHeldBack', 'Shooting')  (0.03 a game)
+       9 ('SpellNotCast', 'Shooting')  (0.03 a game)
+by reason:
+     154 ('Computer', 'Movement', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+     141 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+     139 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     122 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell still in play')
+      87 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      63 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+      41 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      41 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      34 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+      29 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+      21 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+      11 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+      11 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+       9 ('SpellHeldBack', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+       9 ('SpellNotCast', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+       5 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+       5 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+examples:
+   Tries to dispel Steed of Shadows with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Great Bray-Shaman (Elementalism, General) does not cast Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 58% it stands - miscast 
+   SPELL HELD BACK: Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 58% it stands - miscast ~1.7 = ~-1.7 VP); NEW OPPONENT NOT BUIL
+   SPELL NOT CAST: HELD BACK: Hex: Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 58% it stands - miscast ~1.7 = ~-1.7 VP); NEW OP
+   Tries to dispel Curse of Arrow Attraction with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Sorcerer-Prophet (General) casts Vortex of Chaos: NEW OPPONENT NOT BUILT: a Vortex
+   Runesmith tries to dispel Column of Crystal: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Runesmith tries to dispel Column of Crystal: NEW OPPONENT NOT BUILT: a spell still in play
+   Archmage casts Drain Magic: NEW OPPONENT NOT BUILT: a spell aimed by the page
+   SPELL HELD BACK: 'Ere We Go!: 'Ere We Go! lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPONENT NOT BUILT: a spell aimed by the p
+   SPELL NOT CAST: HELD BACK: Enchantment: 'Ere We Go!: 'Ere We Go! lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPONENT NOT BUILT:
+   Damsel does not cast The Ladys Gift: The Ladys Gift is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 72% it stands - miscast ~1.2 = ~-1.2 VP); NEW OPPONENT NOT 
+   SPELL HELD BACK: The Ladys Gift: The Ladys Gift is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 72% it stands - miscast ~1.2 = ~-1.2 VP); NEW OPPONENT NOT BUIL
+   SPELL NOT CAST: HELD BACK: Enchantment: The Ladys Gift: The Ladys Gift is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 72% it stands - miscast ~1.2 = ~-1.2 VP)
+   SPELL HELD BACK: Summon Elemental Spirit: Summon Elemental Spirit is not worth a cast: the game takes none of its spots (on the table, clear of every base); NEW OPPONENT NOT BUILT: a Vortex

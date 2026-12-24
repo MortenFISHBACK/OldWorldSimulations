@@ -1,0 +1,1 @@
+No trial: same setup as newopp5; head e2c7686e from the build thread (suite 21,624/1 known budget row, stress 8/8, old-v-old games same as main b7f7dd45). Round 48 in my container is the first check. Go 13:50 UTC.

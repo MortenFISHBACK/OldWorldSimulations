@@ -1,0 +1,270 @@
+===== a1
+objective VP a game by round (NEW, BASE):
+1 55 40
+2 59 41
+3 55 42
+4 54 43
+5 39 50
+6 37 41
+7 0 0
+BaggageTrainDestroyed 16 28
+Hill 69 33
+StrategicLocation 214 196
+('BASE', 'Shooting') 11.66
+('BASE', 'Shooting wounds') 4.69
+('BASE', 'WarMachineShot') 3.6
+('BASE', 'WarMachineShot wounds') 2.96
+('BASE', 'cast fail') 3.21
+('BASE', 'cast fail wounds') 0.0
+('BASE', 'cast ok') 5.8
+('BASE', 'cast ok wounds') 0.0
+('NEW', 'Shooting') 9.36
+('NEW', 'Shooting wounds') 3.56
+('NEW', 'WarMachineShot') 2.86
+('NEW', 'WarMachineShot wounds') 3.21
+('NEW', 'cast fail') 1.79
+('NEW', 'cast fail wounds') 0.0
+('NEW', 'cast ok') 3.34
+('NEW', 'cast ok wounds') 0.0
+charger gone by next round     NEW     0.47  BASE     0.57
+charger gone same turn         NEW     0.14  BASE     0.19
+charger pts                    NEW   631.63  BASE   728.41
+cheaper charger                NEW     0.67  BASE     0.99
+contact                        NEW     3.15  BASE     3.78
+contact flank                  NEW     1.08  BASE     1.66
+contact front                  NEW     1.88  BASE     1.65
+contact rear                   NEW     0.19  BASE     0.48
+dearer charger                 NEW     1.36  BASE     1.43
+decl flank                     NEW     1.60  BASE     2.35
+decl front                     NEW     2.73  BASE     2.53
+decl rear                      NEW     0.37  BASE     0.73
+declared                       NEW     4.69  BASE     5.61
+declared round 1               NEW     0.35  BASE     0.13
+declared round 2               NEW     1.18  BASE     1.32
+declared round 3               NEW     0.96  BASE     1.15
+declared round 4               NEW     0.95  BASE     1.11
+declared round 5               NEW     0.66  BASE     1.00
+declared round 6               NEW     0.59  BASE     0.90
+known                          NEW     2.03  BASE     2.42
+lost pts by next round         NEW   113.28  BASE   117.79
+lost pts same turn             NEW    28.46  BASE    34.70
+pts unknown                    NEW     1.12  BASE     1.36
+target gone by next round      NEW     1.28  BASE     1.34
+target gone same turn          NEW     0.87  BASE     0.83
+target pts                     NEW   464.49  BASE   621.06
+won pts by next round          NEW   238.64  BASE   288.72
+won pts same turn              NEW   139.33  BASE   176.27
+('BASE', 'active loses') 1.37
+('BASE', 'active wins') 3.54
+('BASE', 'draw') 0.35
+('NEW', 'active loses') 1.96
+('NEW', 'active wins') 2.83
+('NEW', 'draw') 0.34
+===== a2
+...and that price is not 0                                       408    1.42
+charge taken                                                    1246    4.34
+declined <=0 target pts                                       524369 1827.07
+declined >0 target pts                                         24669   85.95
+declined not read target pts                                    7368   25.67
+declined option priced 0 or below                               1575    5.49
+declined option priced above 0 (lost to its best move)           131    0.46
+declined option: not read                                         13    0.05
+declined with NEGATIVE wins figure                               133    0.46
+no charge taken                                                 1415    4.93
+rows                                                            2661    9.27
+rows where no-charge carries a best move price                  1337    4.66
+rows with a charge option                                       2661    9.27
+rows: every read charge priced <=0                              1287    4.48
+declined<=0 median -28.4 quartiles [-67.7, -28.4, -7.0]
+2. -42.8 VP: charge #12148 Ironguts: wins -16.0, loses 26.8
+2. -53.3 VP: charge #12146 Glade Lord (General): wins 0.0, loses 53.3
+3. -46.9 VP: charge #12146 Glade Lord (General): wins 0.0, loses 46.9
+2. -19.6 VP: charge #12148 Tomb King (Armour of Destiny): wins 0.0, loses 19.6
+2. -77.7 VP: charge #12147 Tomb King (Flail of Skulls, General): wins 0.0, loses 77.7
+2. -20.4 VP: charge #12145 Tomb King (Flail of Skulls, General): wins 0.0, loses 20.4
+claims 1239 4.317073170731708 wins/game 333.4912891986063 loses/game -2.3344947735191637 neg wins 2 neg loses 121
+===== a3
+1239
+all                                n 1239 (4.32/game) landed  66% | claimed wins   77.2 loses   -0.5 | came same turn: won   56.1 lost    8.4 | by next round: won   95.6 lost   34.1 | target  205 charger  201 pts
+loses figure below 0               n  121 (0.42/game) landed  72% | claimed wins  106.0 loses  -54.8 | came same turn: won   42.4 lost    7.1 | by next round: won   86.8 lost   30.4 | target  206 charger  226 pts
+loses figure 0 or above            n 1118 (3.90/game) landed  66% | claimed wins   74.1 loses    5.3 | came same turn: won   57.6 lost    8.6 | by next round: won   96.6 lost   34.5 | target  205 charger  198 pts
+value (wins-loses) > 200           n  105 (0.37/game) landed  78% | claimed wins  273.2 loses  -24.9 | came same turn: won  166.1 lost   11.4 | by next round: won  261.4 lost   44.8 | target  423 charger  286 pts
+value 50..200                      n  527 (1.84/game) landed  70% | claimed wins   99.9 loses   -0.2 | came same turn: won   70.7 lost   11.8 | by next round: won  110.0 lost   42.7 | target  198 charger  247 pts
+value <=50                         n  607 (2.11/game) landed  61% | claimed wins   23.7 loses    3.4 | came same turn: won   24.3 lost    5.0 | by next round: won   54.5 lost   24.9 | target  173 charger  146 pts
+charger cheaper than half target   n  530 (1.85/game) landed  67% | claimed wins   74.7 loses    1.1 | came same turn: won   55.5 lost    1.7 | by next round: won   97.4 lost    9.0 | target  255 charger   28 pts
+wins fig > target pts              n   70 (0.24/game) landed  78% | claimed wins  169.5 loses  -29.6 | came same turn: won   70.3 lost   29.1 | by next round: won   85.7 lost   58.9 | target  113 charger  244 pts
+L0815 ('Prince (General)', 'Outriders 1', 6) wins 494.0 loses -241.0 target 304.0 charger 0 target gone False charger gone False
+L0725 ('Vampire Lord (Renegade 2.0) (General)', 'Empire Archers 2', 6) wins -55.0 loses -203.0 target 77.0 charger 0 target gone True charger gone False
+L0222 ('Necrosphinx 1', 'Chaos Warhounds', 6) wins 228.0 loses -200.0 target 30.0 charger 195 target gone False charger gone False
+L1823 ('Gorger (Renegade 2.0)', 'Skeleton Skirmishers 1', 6) wins 1.0 loses -196.0 target 60.0 charger 0 target gone False charger gone False
+L2531 ('Marauder Horsemen (Icon of Darkness)', 'Zombies 2', 6) wins 359.0 loses -175.0 target 68.0 charger 788 target gone True charger gone False
+L2832 ('Chaos Lord (General)', 'Marauder Horsemen', 6) wins 86.0 loses -172.0 target 111.0 charger 499 target gone False charger gone False
+L2634 ('Glade Lord (Flail of Wrecks)', 'Grave Guards', 6) wins 224.0 loses -170.0 target 357.0 charger 500 target gone False charger gone False
+L1422 ('Silver Helms 1', 'Skeleton Skirmishers 2', 6) wins 4.0 loses -163.0 target 55.0 charger 151 target gone False charger gone True
+L2235 ('Glade Lord (General)', 'Necrosphinx 2', 6) wins 231.0 loses -143.0 target 195.0 charger 599.0 target gone False charger gone True
+L2327 ('Tomb King (Flail of Skulls, General)', 'Black Knights', 6) wins -111.0 loses -137.0 target 380.0 charger 540.0 target gone False charger gone False
+L1633 ('The Green Knight', 'Glade Guards', 6) wins 154.0 loses -135.0 target 208.0 charger 275 target gone True charger gone True
+L0721 ("Empire Knights (Witch Hunter's Ward)", 'Giant Rats', 6) wins 120.0 loses -130.0 target 41.0 charger 0 target gone False charger gone False
+===== a4
+points of units lost a game, by how             NEW     BASE      gap
+it was charged (in flank/rear)                127.1    121.2      5.9   n 0.59 0.65
+it was charged (in front)                      93.7    148.4    -54.7   n 0.51 0.89
+its own charge round later                     28.0     61.1    -33.1   n 0.12 0.26
+its own charge round same                      44.4     64.9    -20.5   n 0.19 0.37
+no fight: Combat                               39.4     58.4    -19.0   n 0.29 0.41
+no fight: Deployment                            3.9     17.5    -13.6   n 0.02 0.07
+no fight: Movement                             35.3     63.3    -28.1   n 0.28 0.42
+no fight: Shooting                             89.7     95.5     -5.8   n 0.60 0.76
+no fight: Strategy                              0.8      1.4     -0.5   n 0.01 0.02
+unknown unit                                    0.0      0.0      0.0   n 0.00 0.00
+{'NEW': 462.1533101045296, 'BASE': 631.5689895470383}
+===== a5
+March                                                   NEW    7.91 BASE    7.13
+March inches                                            NEW   75.86 BASE   76.24
+MissileNotTried: CHARGED                                NEW    0.27 BASE    0.27
+MissileNotTried: FLEEING                                NEW    0.02 BASE    0.07
+MissileNotTried: GONE                                   NEW    0.39 BASE    0.55
+MissileNotTried: HELD BACK                              NEW    0.10 BASE    0.00
+MissileNotTried: IN COMBAT                              NEW    0.90 BASE    1.11
+MissileNotTried: MARCHED                                NEW    1.07 BASE    0.71
+MissileNotTried: NO TARGET                              NEW    2.34 BASE    1.91
+MissileNotTried: NOT OFFERED                            NEW    0.01 BASE    0.02
+MissileNotTried: OFF THE TABLE                          NEW    0.23 BASE    0.18
+MissileNotTried: OTHER BAR                              NEW    0.03 BASE    0.07
+MissileNotTried: REAR RANK                              NEW    0.20 BASE    0.34
+MissileNotTried: STUPIDITY                              NEW    0.10 BASE    0.04
+RemainingMove                                           NEW   13.76 BASE   11.33
+RemainingMove inches                                    NEW   37.50 BASE   40.01
+ShotNotTaken: CHARGED                                   NEW    1.60 BASE    1.70
+ShotNotTaken: FLEEING                                   NEW    0.16 BASE    0.10
+ShotNotTaken: HELD FIRE                                 NEW    0.43 BASE    0.00
+ShotNotTaken: IN COMBAT                                 NEW    0.98 BASE    0.79
+ShotNotTaken: MARCHED                                   NEW    2.00 BASE    1.67
+ShotNotTaken: MOVED                                     NEW    1.26 BASE    0.01
+ShotNotTaken: NO LINE OF SIGHT                          NEW    1.60 BASE    1.33
+ShotNotTaken: NO TARGET IN RANGE                        NEW    2.34 BASE    2.28
+ShotNotTaken: ONLY IN COMBAT                            NEW    0.53 BASE    0.52
+ShotNotTaken: OTHER BAR                                 NEW    0.15 BASE    0.28
+ShotNotTaken: SHELTERED                                 NEW    0.14 BASE    0.27
+ShotNotTaken: STUPIDITY                                 NEW    0.02 BASE    0.02
+cast                                                    NEW    5.13 BASE    9.01
+holds fire: could not read                              NEW    0.39 BASE    0.00
+holds fire: other                                       NEW    0.14 BASE    0.28
+===== a6
+Baseline plan: charge                                           136   0.47
+  new opponent declared the same charge                          75   0.26
+new opponent charges declared                                  1346   4.69
+  ...that the Baseline plan did not have as a charge           1245   4.34
+  priced 0 or below by the new opponent                          26   0.09
+    target pts                                                 9271  32.30
+  target not among its charges on offer                           3   0.01
+  new opponent charged another target                            26   0.09
+  ...Baseline plan had another target                            26   0.09
+  priced above 0 but its move was worth more                      4   0.01
+  not read                                                        1   0.00
+  cannot reach                                                    1   0.00
+declined: new price median -30.65 Baseline worth median 39.75
+('L0135', 4, 'Tree Kin 2', 'wins 0.0, loses 46.9', 'new', -46.9, 'baseline plan', 157.7, 'target pts', 599.0)
+('L1030', 4, 'Exalted Champion (Armour of Meteoric Iron)', 'wins 0.3, loses 24.0', 'new', -23.7, 'baseline plan', 85.8, 'target pts', 479.0)
+('L1335', 2, 'Glade Lord (General)', 'wins 0.1, loses 8.1', 'new', -7.9, 'baseline plan', 12.8, 'target pts', 297.0)
+('L1723', 3, 'Necrosphinx 1', 'wins 0.0, loses 32.8', 'new', -32.8, 'baseline plan', 117.2, 'target pts', 405.0)
+('L1723', 6, 'Necrosphinx 1', 'wins 23.6, loses 160.9', 'new', -137.3, 'baseline plan', 6.4, 'target pts', 499.0)
+('L1723', 6, 'Necrosphinx 1', 'wins -142.3, loses 149.8', 'new', -292.1, 'baseline plan', 57.1, 'target pts', 499.0)
+('L1723', 6, 'Necrosphinx 1', 'wins -48.8, loses 64.4', 'new', -113.3, 'baseline plan', 248.4, 'target pts', 499.0)
+('L1723', 6, 'Necrosphinx 1', 'wins 0.0, loses 27.8', 'new', -27.8, 'baseline plan', 107.1, 'target pts', 499.0)
+===== a7
+('BASE', 'job1: advance') 15.51
+('BASE', 'job1: charge') 4.51
+('BASE', 'job1: close') 5.81
+('BASE', 'job1: hold') 7.67
+('BASE', 'job1: join') 0.79
+('BASE', 'job1: shoot') 9.52
+('BASE', 'job1: support') 0.39
+('BASE', 'plan: charge') 4.51
+('BASE', 'plan: close in to charge') 5.81
+('NEW', 'job1: advance') 1.74
+('NEW', 'job1: charge') 0.5
+('NEW', 'job1: close') 0.95
+('NEW', 'job1: hold') 1.13
+('NEW', 'job1: join') 0.01
+('NEW', 'job1: shoot') 1.02
+('NEW', 'job1: support') 0.07
+('NEW', 'plan: charge') 0.5
+('NEW', 'plan: close in to charge') 0.95
+('BASE', 'not in the Baseline plan')          n/game 2.79 landed 64% flank/rear 52% target 136 charger 310 | a charge: won  37.3 lost  45.0 | a game: won 104.2 lost 125.6
+('BASE', 'planned by the Baseline plan too')  n/game 2.82 landed 70% flank/rear 57% target 167 charger 309 | a charge: won  65.5 lost  36.3 | a game: won 184.5 lost 102.2
+('NEW', 'not in the Baseline plan')           n/game 4.41 landed 67% flank/rear 41% target 206 charger 193 | a charge: won  71.4 lost  33.8 | a game: won 315.1 lost 149.4
+('NEW', 'planned by the Baseline plan too')   n/game 0.28 landed 65% flank/rear 46% target 240 charger 320 | a charge: won  99.0 lost  51.6 | a game: won  27.3 lost  14.2
+===== net
+NEW won 269 lost 96 net +173
+BASE won 211 lost 155 net +56
+===== moves
+287
+act:marches                                      2273    7.9
+act:moves                                        7159   24.9
+act:stays                                        5117   17.8
+left-out lines                                     33    0.1
+left-out spots                                    128    0.4
+marches/most VP                                   214    0.7
+marches/tie-break                                2059    7.2
+moves by calc                                   14549   50.7
+moves/most VP                                     403    1.4
+moves/other                                      3087   10.8
+moves/tie-break                                  3669   12.8
+objective VP this turn in pick                    641    2.2
+picked spot where his charge wins him            1773    6.2
+spots read                                     191924  668.7
+stays/most VP                                    2076    7.2
+stays/tie-break                                  3041   10.6
+tb:its own shot does the most wounds              802    2.8
+tb:nearer to an objective                        7786   27.1
+tb:stay                                           181    0.6
+why:most VP                                      2693    9.4
+why:other                                        3087   10.8
+why:tie-break                                    8769   30.6
+[('our answer to his charge (read as the charge read takes it', 11443), ('the next round; follow up not read; pursuit of a unit fallin', 1199), ('the next round; follow up not read; his reaction (read as ho', 211), ("the next round; the charge roll's chance (read as landing", 128), ('the next round; follow up not read', 106), ("next turn's charge from the spot", 56), ('casting re-rolls and roll-time items', 56), ('items the page leaves unticked', 56), ('a second Miscast roll', 56), ("Dark Coven's other Wizards", 56), ('an Earthing Rod', 56), ('a Staff of Solidity', 56)]
+Bray-Shaman (Ruby Ring of Ruin) does not cast Steed of Shadows: worked out on the game's rules: no target whose move with the spell wins more than its own move, less the Miscast
+Great Bray-Shaman (Elementalism, General) does not cast Travel Mystical Pathway: worked out on the game's rules: no target whose move with the spell wins more than its own move, less the Miscast
+Great Bray-Shaman (Daemonology) does not cast Steed of Shadows: worked out on the game's rules: no target whose move with the spell wins more than its own move, less the Miscast
+Bray-Shaman 2 does not cast Steed of Shadows: worked out on the game's rules: no target whose move with the spell wins more than its own move, less the Miscast
+Bray-Shaman (Ruby Ring of Ruin) does not cast Steed of Shadows: worked out on the game's rules: no target whose move with the spell wins more than its own move, less the Miscast
+===== units
+games 287
+cause:Combat                                 353.9     287.0
+cause:FledOff                                114.2     121.9
+cause:Magic                                   57.7      31.1
+cause:Misfire                                  7.5       5.7
+cause:Other                                   10.6      14.0
+cause:RunDown                                 75.5      59.7
+cause:Shooting                                68.7      28.1
+cause:WarMachine                              47.9      41.2
+cause:alive(half/flee)                        52.8      40.8
+chCont                                         3.3       4.0
+chDecl                                         4.9       5.9
+chRecv                                         5.9       4.9
+drawn                                          0.8       0.8
+gone                                           5.0       4.1
+gonePts                                      697.4     555.4
+lost                                           6.4       5.1
+n:Combat                                       2.2       1.9
+n:FledOff                                      0.8       0.9
+n:Magic                                        0.4       0.3
+n:Misfire                                      0.1       0.0
+n:Other                                        0.1       0.1
+n:RunDown                                      0.5       0.4
+n:Shooting                                     0.5       0.3
+n:WarMachine                                   0.3       0.3
+neverFoughtPts                               913.3     850.9
+pts                                         1992.7    1992.7
+round:1                                       24.5      25.1
+round:2                                      113.3      93.1
+round:3                                      148.9     135.6
+round:4                                      150.6     121.7
+round:5                                      149.7     105.8
+round:6                                      149.0     107.2
+units                                         12.1      12.1
+vpEarned                                     531.3     672.3
+vpGivenUp                                    788.8     629.4
+wDealt                                        27.6      35.1
+wTaken                                        31.4      24.1
+won                                            6.4       8.2

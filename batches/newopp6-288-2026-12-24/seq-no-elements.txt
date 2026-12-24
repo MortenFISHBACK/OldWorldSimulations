@@ -1,0 +1,4 @@
+games with it 0
+in game reports (side, phase, where):
+in log lines (side, phase, type):
+examples:
