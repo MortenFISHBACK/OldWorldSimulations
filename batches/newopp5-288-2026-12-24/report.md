@@ -121,4 +121,4 @@ the fight reads), picks (2,031 s) and charges (1,287 s, 0.99 s a row, was 1.55).
 Failed pushes to simulation-data in some parts did no harm: every round's games were packed into the batch folder from the part's own copy.
 
 - **Replays:** WarhammerOldWorldSimulator, branch claude/project-thread-jn1klg, commit acc8854a92 (96 rounds; on the replay page after the next push to main).
-- **Archive:** OldWorldSimulations, the same branch, commit ARCHIVE.
+- **Archive:** OldWorldSimulations, the same branch, commit 3e312b6.
