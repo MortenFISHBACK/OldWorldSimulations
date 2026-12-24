@@ -1,0 +1,51 @@
+games 288
+by type and phase:
+    1621 ('Computer', 'Strategy')  (5.63 a game)
+     411 ('SpellHeldBack', 'Strategy')  (1.43 a game)
+     411 ('SpellNotCast', 'Strategy')  (1.43 a game)
+     372 ('Computer', 'Movement')  (1.29 a game)
+     215 ('Computer', 'Shooting')  (0.75 a game)
+      65 ('SpellHeldBack', 'Shooting')  (0.23 a game)
+      65 ('SpellNotCast', 'Shooting')  (0.23 a game)
+      46 ('SpellHeldBack', 'Movement')  (0.16 a game)
+      45 ('SpellNotCast', 'Movement')  (0.16 a game)
+by reason:
+     660 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     433 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+     261 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+     195 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+     195 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+     161 ('Computer', 'Movement', 'NEW OPPONENT NOT BUILT', 'a Conveyance')
+     154 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     154 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     146 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+     141 ('Computer', 'Movement', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+     135 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+     121 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell still in play')
+      70 ('Computer', 'Movement', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+      65 ('SpellHeldBack', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+      65 ('SpellNotCast', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+      62 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      62 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      44 ('SpellHeldBack', 'Movement', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+      44 ('SpellNotCast', 'Movement', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+      42 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+      38 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+       2 ('SpellHeldBack', 'Movement', 'NEW OPPONENT NOT BUILT', 'a Conveyance')
+       1 ('SpellNotCast', 'Movement', 'NEW OPPONENT NOT BUILT', 'a Conveyance')
+examples:
+   Great Bray-Shaman (Elementalism, General) does not cast Earthen Ramparts: Earthen Ramparts is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: shooting and magic at #12140 Ungors 1
+   SPELL HELD BACK: Earthen Ramparts: Earthen Ramparts is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: shooting and magic at #12140 Ungors 1 +0.9 = ~0.9 VP x 79% it stands - misca
+   SPELL NOT CAST: HELD BACK: Enchantment: Earthen Ramparts: Earthen Ramparts is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: shooting and magic at #12140 Ungors 1 +0.9 = ~0.9 VP 
+   Great Bray-Shaman (Elementalism, General) casts Travel Mystical Pathway at Gors (Monster Hunter's Tapestry): its best target by the figures: #12137 Gors (Monster Hunter's Tapestry) (802 pts, OFFENSIVE, 0"):; MOVE SPELL: 
+   Tries to dispel Steed of Shadows with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Great Bray-Shaman (Elementalism, General) casts Plague of Rust at Gigantic Spawn Of Chaos: its best target by the figures: #12155 Gigantic Spawn Of Chaos (14.1"): SPELL WORTH: this turn: #12139 Primal Warherd fighting #1
+   SPELL HELD BACK: Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 45% it stands - miscast ~1.7 = ~-1.7 VP); NEW OPPONENT NOT BUIL
+   SPELL NOT CAST: HELD BACK: Hex: Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 45% it stands - miscast ~1.7 = ~-1.7 VP); NEW OP
+   Great Bray-Shaman (Daemonology) does not cast Daemonic Vessel: Daemonic Vessel lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPON
+   SPELL HELD BACK: Daemonic Vessel: Daemonic Vessel lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPONENT NOT BUILT: a spell aimed 
+   SPELL NOT CAST: HELD BACK: Enchantment: Daemonic Vessel: Daemonic Vessel lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPONENT NO
+   Tries to dispel Oaken Shield with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Sorcerer-Prophet (General) casts Vortex of Chaos: NEW OPPONENT NOT BUILT: a Vortex
+   Tries to dispel Confounding Convocation with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell still in play
+   Tries to dispel Storm Call (Shaggoth) with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit

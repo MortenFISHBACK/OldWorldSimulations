@@ -1,0 +1,76 @@
+round	game	turn	turnSide	phase	logId	depth	unit	other	mover	moverSide	moveType	moveLogId
+2	game-L0235-1-1.log.jsonl	1	Opponent	Movement	5596	0.02	Warhawk Riders	off the table	Warhawk Riders	Opponent	March	5555
+2	game-L0235-1-1.log.jsonl	3	Mine	Movement	6410	0.93	Gors (Ring of Doom)	inside Razorgor 1	Gors (Ring of Doom)	Mine	RemainingMove	6402
+4	game-L0628-4-1.log.jsonl	2	Mine	Movement	5878	0.29	Thunderers 1	inside Gyrobomber	Gyrobomber	Mine	RemainingMove	5857
+5	game-L0823-1-1.log.jsonl	3	Mine	Movement	6325	3.56	Nuln Veteran State Troops	inside Necrosphinx 2	Nuln Veteran State Troops	Mine	RemainingMove	6307
+6	game-L1021-1-1.log.jsonl	4	Mine	Movement	6097	3.30	Shugengan Lord (The Sword of Reason, General)	inside Jade Warriors	Shugengan Lord (The Sword of Reason, General)	Mine	RemainingMove	6079
+7	game-L1114-4-1.log.jsonl	2	Mine	Movement	5731	0.12	Jade Warriors	inside Peasant Levies	Peasant Levies	Mine	RemainingMove	5727
+8	game-L1335-3-1.log.jsonl	2	Opponent	Combat	6384	0.36	Tree Kin 1	inside Tree Kin 2	Tree Kin 1	Opponent	FollowUp	6316
+9	game-L1625-5-1.log.jsonl	4	Mine	Shooting	6116	0.02	Mounted Yeomen 1	off the table	Mounted Yeomen 1	Mine	ReserveMove	6112
+9	game-L1625-5-1.log.jsonl	6	Mine	Movement	6644	2.11	Yeomen Guards	inside impassable terrain (impassable terrain)	Yeomen Guards	Mine	March	6629
+10	game-L1823-5-1.log.jsonl	2	Mine	Movement	6117	1.69	Ironguts	inside Gnoblar Fighters 2	Gnoblar Fighters 2	Mine	March	6109
+11	game-L2127-3-1.log.jsonl	3	Mine	Movement	6231	2.79	Giant Rats	inside Hexwraiths 1	Giant Rats	Mine	March	6229
+11	game-L2231-5-1.log.jsonl	6	Mine	Shooting	7228	0.03	Skeleton Horse Archers 1	off the table	Skeleton Horse Archers 1	Mine	ReserveMove	7224
+11	game-L2335-1-1.log.jsonl	2	Mine	Movement	6258	0.81	Skeleton Archers	inside Skeleton Horse Archers 1	Skeleton Archers	Mine	RemainingMove	6238
+12	game-L2531-5-1.log.jsonl	4	Mine	Movement	6279	0.26	Vampire Lord (Renegade 2.0) (General)	inside Corpse Cart (Renegade 2.0)	Corpse Cart (Renegade 2.0)	Mine	RemainingMove	6260
+12	game-L2730-6-1.log.jsonl	4	Mine	Movement	6419	0.12	Corpse Cart (Renegade 2.0)	inside Fell Bats	Corpse Cart (Renegade 2.0)	Mine	RemainingMove	6395
+12	game-L2730-6-1.log.jsonl	4	Opponent	Movement	6592	1.21	Chaos Marauders 2	inside Dragon Ogre Shaggoth	Chaos Marauders 2	Opponent	RemainingMove	6582
+14	game-L0307-1-1.log.jsonl	5	Mine	Movement	7040	1.35	Hobgoblin Cutthroats 1	inside impassable terrain (Mine's baggage train)	Hobgoblin Cutthroats 1	Mine	RemainingMove	7038
+15	game-L0512-2-1.log.jsonl	4	Mine	Movement	6335	0.40	Thunderers 1	inside Shugengan General	Thunderers 1	Mine	RemainingMove	6311
+16	game-L0632-2-1.log.jsonl	3	Opponent	Movement	6393	1.17	Marauder Horsemen 1	inside Chaos Warhounds 1	Chaos Warhounds 1	Opponent	RemainingMove	6378
+18	game-L0918-6-1.log.jsonl	5	Mine	Movement	6857	1.82	Imperial Ogres	inside impassable terrain (impassable terrain)	Imperial Ogres	Mine	March	6842
+19	game-L1228-4-1.log.jsonl	6	Opponent	Movement	6906	0.44	Chosen Chaos Knights	inside impassable terrain (impassable terrain)	Chosen Chaos Knights	Opponent	RemainingMove	6904
+23	game-L2235-3-1.log.jsonl	4	Opponent	Movement	7341	1.61	Glade Riders 1	off the table	Glade Riders 1	Opponent	RemainingMove	7325
+24	game-L3033-3-1.log.jsonl	6	Mine	Movement	6938	0.50	Marauder Tribe Berserkers	inside Dragon Ogre Shaggoth	Marauder Tribe Berserkers	Mine	RemainingMove	6929
+27	game-L0413-5-1.log.jsonl	3	Mine	Movement	6545	0.01	Hobgoblin Wolf Riders	off the table	Hobgoblin Wolf Riders	Mine	March	6537
+34	game-L1831-1-1.log.jsonl	6	Opponent	Combat	7050	0.01	Marauder Horsemen (Icon of Darkness)	off the table	Marauder Horsemen (Icon of Darkness)	Opponent	Overrun	7029
+36	game-L2832-6-1.log.jsonl	2	Mine	Movement	5784	1.28	Marauder Horsemen	inside Marauder Tribe Berserkers	Marauder Tribe Berserkers	Opponent	RemainingMove	5779
+41	game-L0835-1-1.log.jsonl	4	Opponent	Shooting	6873	0.02	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	6871
+44	game-L1427-5-1.log.jsonl	2	Mine	Movement	5648	0.01	Ellyrian Reavers 1	off the table	Ellyrian Reavers 1	Mine	RemainingMove	5633
+47	game-L2227-1-1.log.jsonl	5	Mine	Movement	7512	0.01	Skeleton Skirmishers 1	off the table	Skeleton Skirmishers 1	Mine	RemainingMove	7506
+47	game-L2527-1-1.log.jsonl	2	Mine	Movement	6045	4.46	Zombies 2	inside Spirit Hosts	Zombies 2	Mine	RemainingMove	6035
+48	game-L3234-6-1.log.jsonl	6	Mine	Movement	7114	1.46	Gigantic Spawn Of Chaos 2	inside Chaos Warhounds 1	Chaos Warhounds 1	Mine	RemainingMove	7112
+50	game-L0218-2-1.log.jsonl	4	Opponent	Movement	6881	3.40	Gnoblar Fighters 3	inside Ironblaster 1	Gnoblar Fighters 3	Opponent	March	6869
+50	game-L0218-2-1.log.jsonl	6	Opponent	Movement	7408	2.19	Gnoblar Fighters 1	inside Ironblaster 1	Ironblaster 1	Opponent	March	7399
+52	game-L0612-6-1.log.jsonl	2	Mine	Movement	6155	0.17	Organ Gun 1	inside Shugengan Lord (Meteor Hammer, General)	Shugengan Lord (Meteor Hammer, General)	Opponent	Charge	6131
+53	game-L0823-1-1.log.jsonl	3	Mine	Movement	6238	1.09	Great Cannon 2	inside Necrosphinx 2	Necrosphinx 2	Opponent	Charge	6219
+53	game-L0823-1-1.log.jsonl	3	Opponent	Movement	6239	0.52	Tomb King (Flail of Skulls, General)	inside Skeleton Horse Archers 1	Tomb King (Flail of Skulls, General)	Opponent	RemainingMove	6222
+54	game-L0930-6-1.log.jsonl	5	Opponent	Movement	6526	2.48	Marauder Horsemen 2	inside Dragon Ogres	Marauder Horsemen 2	Opponent	RemainingMove	6518
+55	game-L1114-4-1.log.jsonl	4	Mine	Movement	6571	0.41	Shugengan Lord	inside Sky Lantern	Shugengan Lord	Mine	RemainingMove	6565
+59	game-L2335-1-1.log.jsonl	1	Opponent	Movement	5431	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	March	5402
+59	game-L2335-1-1.log.jsonl	2	Opponent	Shooting	5924	0.01	Glade Riders 1	off the table	Glade Riders 1	Opponent	ReserveMove	5922
+59	game-L2335-1-1.log.jsonl	5	Mine	Movement	7551	3.69	Tomb King (Armour of Destiny)	inside impassable terrain (impassable terrain)	Tomb King (Armour of Destiny)	Mine	RemainingMove	7532
+60	game-L2934-6-1.log.jsonl	1	Opponent	Movement	5579	0.01	Glade Riders 2	off the table	Glade Riders 2	Opponent	RemainingMove	5560
+61	game-L0122-2-1.log.jsonl	4	Opponent	Movement	6745	3.46	Tomb King (Armour of Destiny)	inside impassable terrain (Herdstone)	Tomb King (Armour of Destiny)	Opponent	March	6718
+62	game-L0222-6-1.log.jsonl	1	Opponent	Shooting	5740	0.20	Tomb King (Armour of Meteoric Iron, General)	inside Skeleton Skirmishers 4	Skeleton Skirmishers 4	Opponent	ChariotRunners	5729
+62	game-L0222-6-1.log.jsonl	1	Opponent	Shooting	5741	0.95	Skeleton Skirmishers 2	inside Skeleton Skirmishers 3	Skeleton Skirmishers 2	Opponent	ReserveMove	5735
+62	game-L0222-6-1.log.jsonl	1	Opponent	Shooting	5742	0.58	Skeleton Skirmishers 2	inside Skeleton Skirmishers 4	Skeleton Skirmishers 2	Opponent	ReserveMove	5735
+62	game-L0222-6-1.log.jsonl	1	Opponent	Shooting	5743	0.88	Skeleton Skirmishers 3	inside Skeleton Skirmishers 4	Skeleton Skirmishers 4	Opponent	ChariotRunners	5729
+64	game-L0632-2-1.log.jsonl	2	Opponent	Movement	5762	3.18	Chaos Lord (General)	inside Exalted Champion	Exalted Champion	Opponent	RemainingMove	5743
+66	game-L0918-6-1.log.jsonl	6	Opponent	Movement	7051	1.82	Maneaters	inside impassable terrain (Mine's baggage train)	Maneaters	Opponent	March	7037
+68	game-L1435-1-1.log.jsonl	1	Opponent	Movement	5482	0.02	Glade Riders 1	off the table	Glade Riders 1	Opponent	March	5450
+68	game-L1435-1-1.log.jsonl	5	Opponent	Movement	7080	0.25	Wardancers 3	inside Tree Kin 2	Wardancers 3	Opponent	RemainingMove	7072
+69	game-L1629-3-1.log.jsonl	3	Opponent	Movement	6271	1.18	Chaos Marauders	inside impassable terrain (impassable terrain)	Chaos Marauders	Opponent	March	6264
+71	game-L2235-3-1.log.jsonl	1	Opponent	Shooting	5821	0.03	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5819
+72	game-L2535-3-1.log.jsonl	2	Opponent	Movement	5905	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	March	5871
+72	game-L2735-5-1.log.jsonl	2	Opponent	Movement	6074	0.03	Glade Riders 2	off the table	Glade Riders 2	Opponent	March	6048
+73	game-L0126-6-1.log.jsonl	5	Opponent	Movement	6630	1.12	Vampire Lord (Renegade 2.0) (Armour of Destiny, General)	inside Dire Wolves	Dire Wolves	Opponent	RemainingMove	6628
+73	game-L0126-6-1.log.jsonl	5	Opponent	Movement	6631	0.98	Dire Wolves	inside Zombies 1	Dire Wolves	Opponent	RemainingMove	6628
+74	game-L0311-5-1.log.jsonl	4	Opponent	Movement	6130	0.02	Peasant Levies	off the table	Peasant Levies	Opponent	March	6126
+76	game-L0533-5-1.log.jsonl	5	Opponent	Movement	6774	0.02	Glade Riders	off the table	Glade Riders	Opponent	RemainingMove	6763
+78	game-L0922-4-1.log.jsonl	1	Opponent	Shooting	5474	0.98	Skeleton Skirmishers 2	inside Skeleton Skirmishers 4	Skeleton Skirmishers 4	Opponent	ChariotRunners	5464
+78	game-L0922-4-1.log.jsonl	2	Opponent	Movement	5791	0.12	Skeleton Chariot	inside Skeleton Horse Archers 1	Skeleton Chariot	Opponent	RemainingMove	5774
+78	game-L0922-4-1.log.jsonl	6	Opponent	Shooting	7151	0.42	Skeleton Chariot	inside Skeleton Skirmishers 2	Skeleton Skirmishers 2	Opponent	ChariotRunners	7144
+79	game-L1122-6-1.log.jsonl	3	Opponent	Movement	6710	0.31	Tomb King (Armour of Meteoric Iron, General)	inside Skeleton Skirmishers 4	Tomb King (Armour of Meteoric Iron, General)	Opponent	RemainingMove	6700
+82	game-L1932-6-1.log.jsonl	4	Opponent	Movement	6101	0.44	Marauder Horsemen 1	inside Chaos Warhounds 2	Chaos Warhounds 2	Opponent	March	6099
+84	game-L3133-1-1.log.jsonl	5	Opponent	Movement	6777	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	RemainingMove	6769
+85	game-L0130-4-1.log.jsonl	5	Mine	Movement	6289	0.98	Ungors 1	inside Dragon Ogres	Ungors 1	Mine	Charge	6247
+86	game-L0315-3-1.log.jsonl	2	Opponent	Shooting	5868	1.19	Archmage	inside Prince (General)	Archmage	Opponent	March	5429
+89	game-L0835-1-1.log.jsonl	4	Opponent	Shooting	6939	0.03	Glade Riders 1	off the table	Glade Riders 1	Opponent	ReserveMove	6937
+89	game-L0835-1-1.log.jsonl	5	Opponent	Movement	7245	0.16	Wardancers 1	inside Wardancers 2	Wardancers 1	Opponent	RemainingMove	7227
+89	game-L0835-1-1.log.jsonl	6	Opponent	Movement	7521	0.81	Glade Lord (General)	inside Glade Riders 1	Glade Lord (General)	Opponent	RemainingMove	7496
+90	game-L1017-3-1.log.jsonl	3	Mine	Movement	6365	1.01	Jade Lancers (Ruby Ring of Ruin)	inside Sky Lantern	Sky Lantern	Mine	RemainingMove	6340
+92	game-L1427-5-1.log.jsonl	2	Opponent	Movement	5988	0.02	Fell Bats	off the table	Fell Bats	Opponent	March	5986
+93	game-L1621-1-1.log.jsonl	3	Opponent	Movement	6492	2.35	Giant Rats	inside impassable terrain (Opponent's baggage train)	Giant Rats	Opponent	RemainingMove	6490
+94	game-L1835-5-1.log.jsonl	2	Opponent	Movement	6117	0.01	Glade Riders 1	off the table	Glade Riders 1	Opponent	March	6092
+94	game-L2123-5-1.log.jsonl	4	Opponent	Movement	6220	0.02	Skeleton Skirmishers 3	off the table	Skeleton Skirmishers 3	Opponent	RemainingMove	6203

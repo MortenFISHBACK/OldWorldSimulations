@@ -1,0 +1,8 @@
+Trial batch n4-trial-de45, build de452207cf542ba6bc417256607cf77bbf5b3f1f (claude/project-thread-o2wh81), played 2026-12-24 00:49-00:52 UTC.
+Game 513: pair L0508, Mine = Dwarfen Mountain Holds = THE NEW OPPONENT, Opponent = Empire of Man = Baseline. Scenario CloseQuarters (mix scenario 4), sim seed 1, dice seed 1783.
+Result 825-1925 (Baseline wins).
+Command (from /home/user/WarhammerOldWorldSimulator at de452207):
+OWWT_NEW_TURN=both OWWT_NEW_OPPONENT=mine scripts/simulate-local.sh --opponent static-static --pairs L0508 --seeds 1 --scenarios mix --rules-off "<column 4 of line 1 of /mnt/project-files/newopp4-288-2026-12-24/rounds.txt>" --keep-as measurement --batch <name> --look-for /mnt/project-files/newopp4-288-2026-12-24/look-for.md
+(OWWT_SIM_ORIGIN pointed at a throwaway simulation-data repo; the other two trial games L0533, L0520 ran side by side.)
+Files: game-L0508-4-1.log.jsonl (full log), game-L0508-4-1.txt (report with the FINDING lines), records.db (the game's database), units.jsonl, plays.csv, games.csv.
+error-lines.txt: every NEW OPPONENT ERROR / game refused line with action id, turn, phase, side. Note it holds 5 more in shot lines (turns 3-5 Shooting: "wounds in more than one batch (the champion's share...)" and "a die rolled while the shot was worked out") besides the 3 in the FINDING.

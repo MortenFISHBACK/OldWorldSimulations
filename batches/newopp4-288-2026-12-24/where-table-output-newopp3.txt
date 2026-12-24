@@ -1,0 +1,222 @@
+===== a1
+objective VP a game by round (NEW, BASE):
+1 41 41
+2 42 46
+3 39 46
+4 29 51
+5 30 60
+6 25 52
+7 0 0
+BaggageTrainDestroyed 8 24
+Hill 28 45
+StrategicLocation 171 228
+('BASE', 'Shooting') 11.69
+('BASE', 'Shooting wounds') 4.15
+('BASE', 'WarMachineShot') 3.61
+('BASE', 'WarMachineShot wounds') 2.56
+('BASE', 'cast fail') 3.14
+('BASE', 'cast fail wounds') 0.0
+('BASE', 'cast ok') 5.37
+('BASE', 'cast ok wounds') 0.0
+('NEW', 'Shooting') 8.91
+('NEW', 'Shooting wounds') 3.43
+('NEW', 'WarMachineShot') 2.66
+('NEW', 'WarMachineShot wounds') 2.26
+('NEW', 'cast fail') 2.57
+('NEW', 'cast fail wounds') 0.0
+('NEW', 'cast ok') 4.52
+('NEW', 'cast ok wounds') 0.0
+charger gone by next round     NEW     0.76  BASE     0.88
+charger gone same turn         NEW     0.27  BASE     0.36
+charger pts                    NEW   782.75  BASE  1241.77
+cheaper charger                NEW     0.84  BASE     1.56
+contact                        NEW     2.69  BASE     4.02
+contact flank                  NEW     1.02  BASE     1.71
+contact front                  NEW     1.54  BASE     1.87
+contact rear                   NEW     0.13  BASE     0.43
+dearer charger                 NEW     1.81  BASE     2.41
+decl flank                     NEW     1.48  BASE     2.19
+decl front                     NEW     2.47  BASE     2.56
+decl rear                      NEW     0.26  BASE     0.63
+declared                       NEW     4.21  BASE     5.38
+declared round 1               NEW     0.36  BASE     0.15
+declared round 2               NEW     1.03  BASE     1.11
+declared round 3               NEW     0.89  BASE     1.16
+declared round 4               NEW     0.79  BASE     1.10
+declared round 5               NEW     0.68  BASE     0.98
+declared round 6               NEW     0.47  BASE     0.89
+known                          NEW     2.65  BASE     3.97
+lost pts by next round         NEW   171.58  BASE   213.28
+lost pts same turn             NEW    52.17  BASE    77.88
+pts unknown                    NEW     0.05  BASE     0.05
+target gone by next round      NEW     1.60  BASE     2.49
+target gone same turn          NEW     1.09  BASE     1.50
+target pts                     NEW   534.02  BASE  1063.52
+won pts by next round          NEW   238.57  BASE   570.78
+won pts same turn              NEW   151.43  BASE   322.83
+('BASE', 'active loses') 1.24
+('BASE', 'active wins') 3.54
+('BASE', 'draw') 0.35
+('NEW', 'active loses') 1.88
+('NEW', 'active wins') 2.54
+('NEW', 'draw') 0.34
+===== a3
+1127
+all                                n 1127 (3.93/game) landed  63% | claimed wins   96.9 loses  -18.6 | came same turn: won   41.9 lost   12.5 | by next round: won   72.4 lost   52.5 | target  184 charger  288 pts
+loses figure below 0               n  405 (1.41/game) landed  61% | claimed wins  105.7 loses  -62.9 | came same turn: won   33.8 lost    7.5 | by next round: won   63.1 lost   56.2 | target  187 charger  294 pts
+loses figure 0 or above            n  722 (2.52/game) landed  64% | claimed wins   92.0 loses    6.3 | came same turn: won   46.4 lost   15.2 | by next round: won   77.6 lost   50.4 | target  182 charger  285 pts
+value (wins-loses) > 200           n  203 (0.71/game) landed  70% | claimed wins  239.0 loses  -84.6 | came same turn: won   75.8 lost   11.3 | by next round: won  122.1 lost   66.4 | target  254 charger  356 pts
+value 50..200                      n  531 (1.85/game) landed  64% | claimed wins   97.4 loses   -6.6 | came same turn: won   48.9 lost   14.5 | by next round: won   80.9 lost   56.5 | target  169 charger  316 pts
+value <=50                         n  393 (1.37/game) landed  58% | claimed wins   23.0 loses   -0.5 | came same turn: won   14.9 lost   10.3 | by next round: won   35.1 lost   39.9 | target  168 charger  216 pts
+charger cheaper than half target   n  156 (0.54/game) landed  66% | claimed wins   89.1 loses  -11.2 | came same turn: won   40.0 lost   13.4 | by next round: won   80.7 lost   34.2 | target  392 charger  104 pts
+wins fig > target pts              n  177 (0.62/game) landed  67% | claimed wins  194.4 loses  -53.4 | came same turn: won   59.8 lost    9.1 | by next round: won   77.4 lost   48.9 | target  113 charger  318 pts
+L2832 ('Chaos Lord (General)', 'Chaos Knights', 5) wins 1054.0 loses -344.0 target 708.0 charger 599.0 target gone True charger gone False
+L2832 ('Exalted Champion', 'Chaos Knights', 5) wins 1054.0 loses -344.0 target 708.0 charger 489.0 target gone True charger gone False
+L1927 ('Black Knights', 'Goblin Wolf Riders 1', 1) wins 34.0 loses -315.0 target 55.0 charger 563.0 target gone False charger gone False
+L0126 ('Harpies', 'Zombies 1', 3) wins 266.0 loses -254.0 target 60.0 charger 55 target gone False charger gone False
+L1431 ('Prince (General)', 'Marauder Horsemen 1', 6) wins 342.0 loses -250.0 target 144 charger 589.0 target gone True charger gone False
+L1835 ('Glade Lord (General)', 'Gnoblar Fighters 2', 3) wins 31.0 loses -238.0 target 40.0 charger 599.0 target gone False charger gone False
+L0135 ('Warhawk Riders', 'Ungors 2', 2) wins 239.0 loses -201.0 target 65.0 charger 126.0 target gone True charger gone False
+L0135 ('Tree Kin 1', 'Ungors 2', 2) wins 239.0 loses -201.0 target 65.0 charger 102.0 target gone True charger gone False
+L0135 ('Tree Kin 2', 'Ungors 2', 2) wins 239.0 loses -201.0 target 65.0 charger 102 target gone True charger gone False
+L2231 ('Tomb King (Armour of Meteoric Iron, General)', 'Marauder Horsemen 2', 5) wins 420.0 loses -200.0 target 144.0 charger 511.0 target gone True charger gone False
+L1122 ('Shugengan Lord', 'Skeleton Skirmishers 2', 2) wins 49.0 loses -200.0 target 55.0 charger 369.0 target gone False charger gone False
+L1122 ('Shugengan Lord', 'Skeleton Skirmishers 2', 3) wins 49.0 loses -200.0 target 55.0 charger 369.0 target gone False charger gone False
+===== a4
+points of units lost a game, by how             NEW     BASE      gap
+it was charged (in flank/rear)                214.9     92.9    122.0   n 0.93 0.60
+it was charged (in front)                     175.4    107.8     67.6   n 1.05 0.76
+its own charge round later                     57.5     61.8     -4.4   n 0.24 0.23
+its own charge round same                      65.1    101.5    -36.4   n 0.33 0.44
+no fight: Combat                               72.7     57.0     15.7   n 0.46 0.36
+no fight: Movement                             62.8     47.1     15.8   n 0.47 0.34
+no fight: Shooting                            139.4     84.6     54.8   n 0.87 0.67
+no fight: Strategy                              1.6      0.6      1.0   n 0.02 0.00
+unknown unit                                    0.0      0.0      0.0   n 0.00 0.00
+{'NEW': 789.3905923344946, 'BASE': 553.3348432055749}
+===== a5
+March                                                   NEW    4.32 BASE    7.21
+March inches                                            NEW   41.29 BASE   76.68
+MissileNotTried: CHARGED                                NEW    0.25 BASE    0.14
+MissileNotTried: FLEEING                                NEW    0.05 BASE    0.02
+MissileNotTried: GONE                                   NEW    0.63 BASE    0.32
+MissileNotTried: HELD BACK                              NEW    0.18 BASE    0.00
+MissileNotTried: IN COMBAT                              NEW    0.88 BASE    1.07
+MissileNotTried: MARCHED                                NEW    1.02 BASE    0.72
+MissileNotTried: NO TARGET                              NEW    2.37 BASE    2.58
+MissileNotTried: NOT OFFERED                            NEW    0.02 BASE    0.01
+MissileNotTried: OFF THE TABLE                          NEW    0.15 BASE    0.06
+MissileNotTried: OTHER BAR                              NEW    0.04 BASE    0.07
+MissileNotTried: REAR RANK                              NEW    0.25 BASE    0.38
+MissileNotTried: STUPIDITY                              NEW    0.02 BASE    0.05
+RemainingMove                                           NEW    5.84 BASE   11.53
+RemainingMove inches                                    NEW   18.07 BASE   40.97
+ShotNotTaken: CHARGED                                   NEW    1.49 BASE    1.73
+ShotNotTaken: FLEEING                                   NEW    0.14 BASE    0.08
+ShotNotTaken: HELD FIRE                                 NEW    1.56 BASE    0.00
+ShotNotTaken: IN COMBAT                                 NEW    0.93 BASE    0.73
+ShotNotTaken: MARCHED                                   NEW    1.07 BASE    1.66
+ShotNotTaken: MOVED                                     NEW    0.93 BASE    0.02
+ShotNotTaken: NO LINE OF SIGHT                          NEW    1.85 BASE    1.75
+ShotNotTaken: NO TARGET IN RANGE                        NEW    3.10 BASE    2.80
+ShotNotTaken: ONLY IN COMBAT                            NEW    0.51 BASE    0.66
+ShotNotTaken: OTHER BAR                                 NEW    0.16 BASE    0.32
+ShotNotTaken: SHELTERED                                 NEW    0.25 BASE    0.35
+ShotNotTaken: STUPIDITY                                 NEW    0.01 BASE    0.01
+cast                                                    NEW    7.09 BASE    8.51
+holds fire: could not read                              NEW    1.60 BASE    0.00
+holds fire: other                                       NEW    0.08 BASE    0.30
+===== a7
+('BASE', 'job1: advance') 16.37
+('BASE', 'job1: charge') 4.23
+('BASE', 'job1: close') 5.79
+('BASE', 'job1: hold') 8.72
+('BASE', 'job1: join') 0.8
+('BASE', 'job1: shoot') 9.58
+('BASE', 'job1: support') 0.45
+('BASE', 'plan: charge') 4.23
+('BASE', 'plan: close in to charge') 5.79
+('NEW', 'job1: advance') 16.79
+('NEW', 'job1: charge') 2.43
+('NEW', 'job1: close') 6.94
+('NEW', 'job1: hold') 7.82
+('NEW', 'job1: join') 1.27
+('NEW', 'job1: shoot') 8.63
+('NEW', 'job1: support') 0.57
+('NEW', 'plan: charge') 2.43
+('NEW', 'plan: close in to charge') 6.94
+('BASE', 'not in the Baseline plan')          n/game 2.70 landed 72% flank/rear 48% target 248 charger 301 | a charge: won  96.0 lost  51.2 | a game: won 259.5 lost 138.5
+('BASE', 'planned by the Baseline plan too')  n/game 2.68 landed 76% flank/rear 56% target 259 charger 322 | a charge: won 116.3 lost  51.3 | a game: won 311.3 lost 137.4
+('NEW', 'not in the Baseline plan')           n/game 2.89 landed 60% flank/rear 36% target 186 charger 286 | a charge: won  46.9 lost  61.3 | a game: won 135.7 lost 177.3
+('NEW', 'planned by the Baseline plan too')   n/game 1.32 landed 72% flank/rear 50% target 196 charger 307 | a charge: won  79.4 lost  44.4 | a game: won 104.9 lost  58.6
+===== moves
+287
+act:marches                                      1240    4.3
+act:moves                                        3796   13.2
+act:stays                                        1363    4.7
+left-out lines                                    895    3.1
+left-out spots                                   8246   28.7
+marches/most VP                                    87    0.3
+marches/tie-break                                1153    4.0
+moves by calc                                    6399   22.3
+moves/most VP                                     187    0.7
+moves/other                                      2051    7.1
+moves/tie-break                                  1558    5.4
+objective VP this turn in pick                    241    0.8
+picked spot where his charge wins him             398    1.4
+spots read                                      83558  291.1
+stays/most VP                                     495    1.7
+stays/tie-break                                   868    3.0
+tb:its own shot does the most wounds              166    0.6
+tb:nearer to an objective                        3329   11.6
+tb:stay                                            84    0.3
+waits: dearer units move first                   7565   26.4
+why:most VP                                       769    2.7
+why:other                                        2051    7.1
+why:tie-break                                    3579   12.5
+[('our answer to his charge (read as the charge read takes it', 4193), ("the next round; the charge roll's chance (read as landing", 1183), ('the next round; follow up not read; pursuit of a unit fallin', 428), ('the next round; follow up not read', 89), ("the next round; follow up not read; other pursuers' end plac", 32), ('2', 20), ('the next round; pursuit of a unit falling back not read; fol', 16), ('the next round; follow up not read; terrain tests on models ', 15), ('DeploymentState Modified x1', 14), ("the next round; follow up not read; Perils on the flee's way", 13), ('General', 12), ('the next round; pursuit of a unit falling back not read; #12', 11)]
+Harpies does not charge: no charge wins more than it loses (best: Gigantic Spawn Of Chaos, worked out on the game's rules: wins 0 VP, loses 40 VP on average (not read: the next round; the charge roll's chance (read as landing); follow up not read; pursuit of a unit falling back not read; #12137 Gors (Monster Hunter's Tapestry)'s joined characters fleeing with it not read))
+Harpies does not charge: no charge wins more than it loses (best: Gigantic Spawn Of Chaos, worked out on the game's rules: wins 0 VP, loses 43 VP on average (not read: the next round; the charge roll's chance (read as landing); follow up not read; pursuit of a unit falling back not read; #12139 Primal Warherd's joined characters fleeing with it not read))
+Ungors 2 stands and shoots at Tuskgor Chariot 2: worked out on the game's rules: hold -41 VP (wins 0, loses 42), Stand & Shoot at Tuskgor Chariot 2 -41 VP, flee -56 VP (unit lost 72 in 100) (not read: the next round; the charge roll's chance (read as landing); follow up not read; pursuit of a unit falling back not read; #12161 pursuing off the table not read; the charger's Panic test after the Stand & Shoot's losses)
+Gors (Monster Hunter's Tapestry) does not charge: no charge wins more than it loses (best: Gors (Obsidian Lodestone), worked out on the game's rules: wins 7 VP, loses 113 VP on average (not read: the next round; the charge roll's chance (read as landing); follow up not read; pursuit of a unit falling back not read; #12138 Gors's joined characters fleeing with it not read))
+Harpies does not charge: no charge wins more than it loses (best: Gors (Obsidian Lodestone), worked out on the game's rules: wins 0 VP, loses 52 VP on average (not read: the next round; the charge roll's chance (read as landing); follow up not read; #12137 Gors (Monster Hunter's Tapestry)'s joined characters fleeing with it not read; Perils on the flee's way not read)); the calculation could not read the charge on Gigantic Spawn Of Chaos (Gigantic Spawn Of Chaos: its attacks after casualties wer
+===== units
+games 287
+cause:Combat                                 363.6     250.5
+cause:FledOff                                167.3      92.8
+cause:Magic                                   63.4      25.9
+cause:Misfire                                  3.5      10.0
+cause:Other                                   13.9       7.9
+cause:RunDown                                 83.3      33.3
+cause:Shooting                                55.2      26.1
+cause:WarMachine                              46.1      24.5
+cause:alive(half/flee)                        42.9      32.3
+chCont                                         2.8       4.2
+chDecl                                         4.4       5.6
+chRecv                                         5.6       4.4
+drawn                                          0.8       0.8
+gone                                           5.0       3.4
+gonePts                                      749.1     448.4
+lost                                           6.4       4.6
+n:Combat                                       2.2       1.7
+n:FledOff                                      1.1       0.7
+n:Magic                                        0.4       0.2
+n:Misfire                                      0.0       0.1
+n:Other                                        0.1       0.1
+n:RunDown                                      0.5       0.2
+n:Shooting                                     0.4       0.2
+n:WarMachine                                   0.2       0.2
+neverFoughtPts                               923.0     936.7
+pts                                         1992.7    1992.7
+round:1                                       20.5      18.2
+round:2                                      113.1      65.3
+round:3                                      149.6     108.0
+round:4                                      156.1      92.0
+round:5                                      197.8     105.5
+round:6                                      159.3      82.1
+units                                         12.1      12.1
+vpEarned                                     419.5     720.0
+vpGivenUp                                    839.3     503.4
+wDealt                                        24.7      33.6
+wTaken                                        30.4      21.9
+won                                            5.6       8.2

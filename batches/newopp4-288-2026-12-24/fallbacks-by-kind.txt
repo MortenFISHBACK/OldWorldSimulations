@@ -1,0 +1,5 @@
+    94  charge: said as failed (cannot reach)
+  1226  charges declared
+ 23378  move by the calculation
+    87  shot: could not read
+    13  war machine/breath: could not read

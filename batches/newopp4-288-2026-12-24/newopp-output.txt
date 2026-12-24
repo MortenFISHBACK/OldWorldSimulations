@@ -1,0 +1,47 @@
+games 288
+FALL BACKS on side A by kind (Computer lines):
+      74 shot (could not read)
+      26 war machine/breath (could not read)
+  top reasons:
+       7 shot (could not read): a shot: Skeleton Warriors (Monster Hunter's Tapestry) (no roll To Hit), Skeleton
+       4 shot (could not read): a shot: Clanrats N (no roll To Hit), Giant Rats N (no roll To Hit), Hell Pit Abo
+       3 shot (could not read): a shot: Giant Rats N (no roll To Hit), Hell Pit Abomination (Renegade N.N) N (no
+       3 shot (could not read): a shot: Gors (Obsidian Lodestone) (no roll To Hit), Gors (Ring of Doom) (no roll
+       2 shot (could not read): a shot: Jade Warriors (no roll To Hit)
+       2 shot (could not read): a shot: Baron (Armour of Destiny, General) (no roll To Hit), Knights of the Real
+       2 war machine/breath (could not read): a shot: Baron (Armour of Destiny, General) (no roll To Hit)
+       2 shot (could not read): a shot: Baron (Armour of Destiny, General) (no roll To Hit)
+       2 shot (could not read): a shot: Clanrats (Banner of Verminous Scurrying) (no roll To Hit), Giant Rats N 
+       2 shot (could not read): a shot: Hell Pit Abomination (Renegade N.N) N (no roll To Hit)
+       2 shot (could not read): a shot: Nuln Veteran State Troops (no roll To Hit), Outriders N (no roll To Hit)
+       2 war machine/breath (could not read): a shot: Prince (General) (no roll To Hit), Silver Helms N (no roll To Hit), Silv
+       2 war machine/breath (could not read): a shot: State Troops (no roll To Hit)
+       2 war machine/breath (could not read): a shot: State Troops (no roll To Hit), Empire Steam Tank (no roll To Hit)
+       2 war machine/breath (could not read): a shot: Gors (Ring of Doom) (no roll To Hit)
+       2 war machine/breath (could not read): a shot: Primal Warherd (no roll To Hit)
+       1 shot (could not read): a shot: Shugengan Lord (The Monkey King's Wisdom) (no roll To Hit), Shugengan Ge
+       1 shot (could not read): a shot: Shugengan General (no roll To Hit), Jade Warriors (no roll To Hit)
+       1 shot (could not read): a shot: Jade Lancers (Ring of Jet) (no roll To Hit), Jade Lancers (Ruby Ring of 
+       1 shot (could not read): a shot: Shugengan Lord (The Monkey King's Wisdom) (no roll To Hit), Jade Lancers
+       1 shot (could not read): a shot: Marauder Horsemen (no roll To Hit), Chosen Chaos Knights (no roll To Hit
+       1 war machine/breath (could not read): a shot: Chaos Knights (no roll To Hit), Chosen Chaos Knights (no roll To Hit)
+       1 shot (could not read): a shot: Chaos Knights (no roll To Hit), Chaos Warhounds (no roll To Hit), Chosen
+       1 shot (could not read): a shot: Chaos Knights (no roll To Hit)
+       1 shot (could not read): a shot: Dragon Ogre Shaggoth (no roll To Hit)
+       1 shot (could not read): a shot: Prince (General) (no roll To Hit)
+       1 war machine/breath (could not read): a shot: Glade Lord (General) (no roll To Hit), Glade Riders N (no roll To Hit), 
+       1 war machine/breath (could not read): a shot: Marauder Horsemen N (no roll To Hit), Marauder Horsemen N (no roll To Hi
+       1 shot (could not read): a shot: Gigantic Spawn Of Chaos N (no roll To Hit)
+       1 shot (could not read): a shot: Gigantic Spawn Of Chaos N (no roll To Hit), Chaos Warhounds N (no roll T
+side A CANDIDATES rows by kind (rows / with a not-read or could-not-read option):
+  JOB          5921 / 0
+  SHOT         5604 / 0
+  CHARGE       2546 / 173
+  DEPLOY       2025 / 0
+  REACTION     1166 / 0
+  MISSILE      1121 / 0
+  SPELL         841 / 0
+  DISPEL        360 / 0
+moves by the calculation 23378
+thinking per game round, side A: n 2008 mean 7.8 s median 6.0 s slowest 253.3 s over 5 s 1161 over 15 s 244
+thinking per game round, side B: n 2007 mean 11.0 s median 9.4 s slowest 64.4 s over 5 s 1477 over 15 s 543

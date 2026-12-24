@@ -1,0 +1,17 @@
+side A (new opponent), ended games: game rounds 1995, average 7.8 s, median 6.1 s, slowest 253.3 s, over 5 s 1153, over 15 s 241, over 30 s 20
+   single waits: 37774 rows, over 5 s 247, longest 134.9 s
+side B (Baseline), ended games: game rounds 1995, average 11.0 s, median 9.4 s, slowest 64.4 s, over 5 s 1470, over 15 s 540, over 30 s 56
+   single waits: 32091 rows, over 5 s 867, longest 30.9 s
+new opponent, by decision kind:
+  moves                   11836 rows      4689 s   0.40 s a row
+  magic                    2107 rows      2744 s   1.30 s a row
+  pick                     5112 rows      2144 s   0.42 s a row
+  charges                  1280 rows      1984 s   1.55 s a row
+  charge reaction          1394 rows       692 s   0.50 s a row
+  turn plan                1710 rows       667 s   0.39 s a row
+  facing                    485 rows       417 s   0.86 s a row
+  reform                   1246 rows       398 s   0.32 s a row
+  shooting                 2397 rows       341 s   0.14 s a row
+  dispel                   1449 rows       292 s   0.20 s a row
+  combat                    818 rows       258 s   0.32 s a row
+  deployment drop          2477 rows       197 s   0.08 s a row

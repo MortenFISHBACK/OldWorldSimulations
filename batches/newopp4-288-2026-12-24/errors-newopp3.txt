@@ -1,0 +1,6 @@
+games 288, with an OPPONENT ERROR line 0
+NewOpponentError rows by kind (side, step, what):
+OPPONENT ERROR inside Computer/other rows by kind (side, type/phase, why):
+  of those ending in "holds fire": 0
+"a challenge stands with no answer given": 0 lines in 0 games, 0 fights (combat phases), 0.00 a game over all games, 0.00 a game where it shows
+examples:

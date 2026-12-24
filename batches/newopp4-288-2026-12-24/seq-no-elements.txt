@@ -1,0 +1,11 @@
+games with it 1
+in game reports (side, phase, where):
+     1 ('B', 'Movement', 'TIMEOUT')
+     1 ('?', '-', 'Brain.ContextAsync.Assessment')
+     1 ('?', '-', 'ScriptedOpponentBrain.AssessAsync')
+in log lines (side, phase, type):
+     1 ('B', 'Strategy', 'Computer')
+examples:
+  r9 L1527-3-1. sim bug S-a4dff3 new: TIMEOUT: the computer's phase did not end within 3 min at Turn 2 Opponent Movement (its turn began at Turn 2 Opponent Movement); computer settled True; its notice: The computer is playing the Movement phase o
+  r9 L1527-3-1. sim bug S-c99dd3 new: OPPONENT ERROR at Brain.ContextAsync.Assessment: InvalidOperationException: Sequence contains no elements.; the computer played on without it, 2 times
+  r9 L1527-3-1. sim bug S-5a618a new: OPPONENT ERROR at ScriptedOpponentBrain.AssessAsync: InvalidOperationException: Sequence contains no elements.; the computer played on without it, 1 times

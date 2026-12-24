@@ -1,0 +1,6 @@
+     30 .
+     15 ./scripts
+      9 ./trial-L0508
+     96 ./rounds
+     13 ./scripts/w542
+      1 ./scripts/w542/__pycache__
