@@ -1,0 +1,19 @@
+side A (new opponent): game rounds 2016, average 8.1 s, median 7.0 s, slowest 80.2 s, over 5 s 1387, over 15 s 181, over 30 s 14
+   single waits: 38946 rows, over 5 s 294, longest 44.7 s at (85, 'game-L0214-4-1.log.jsonl', 2, 'Movement', "charges | parts: REACH: charge put in on the staged board 37.57 s (19), REACH: Charge roll walk 0.10 s (8), REACH: roll start, the charger's terms 0.09 s (88), REACH: put-in, the fight made (lone charger) 0.08 s (8), REACH: roll walk start (roll terms) 0.07 s (8), REACH: put-in, its roll and landing (lone charger) 0.05 s (8), REACH: roll start, geometry (route) 0.05 s (44), REACH: roll start, terrain crossed 0.03 s (44)")
+side B (Baseline): game rounds 2016, average 10.9 s, median 9.4 s, slowest 48.2 s, over 5 s 1492, over 15 s 529, over 30 s 61
+   single waits: 32143 rows, over 5 s 863, longest 25.3 s at (87, 'game-L0434-2-1.log.jsonl', 2, 'Movement', "moves | parts: MOVES: move plans 20.92 s (1), MOVES: moves from the turn's rows 20.92 s (1), charge way, asked 8.39 s (12907), charge way, worked out 8.01 s (12447), charge from a spot, asked 4.27 s (38797), charge from a spot, worked out 4.19 s (7674), reach ahead 2.83 s (5431), TURN: set up (job 4) 2.48 s (4)")
+new opponent, by decision kind:
+  moves                    11942 rows      4613 s   0.39 s a row
+  magic                     2335 rows      2420 s   1.04 s a row
+  deployment drop           2501 rows      2083 s   0.83 s a row
+  pick                      5172 rows      2031 s   0.39 s a row
+  charges                   1302 rows      1287 s   0.99 s a row
+  charge reaction           1366 rows       761 s   0.56 s a row
+  turn plan                 1728 rows       668 s   0.39 s a row
+  shooting                  2815 rows       426 s   0.15 s a row
+  reform                    1285 rows       375 s   0.29 s a row
+  facing                     502 rows       302 s   0.60 s a row
+  combat                     897 rows       297 s   0.33 s a row
+  dispel                    1428 rows       269 s   0.19 s a row
+  question                  3009 rows       205 s   0.07 s a row
+  deployment                 576 rows       205 s   0.36 s a row

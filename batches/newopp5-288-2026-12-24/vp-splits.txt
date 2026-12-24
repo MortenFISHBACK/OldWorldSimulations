@@ -1,0 +1,6 @@
+all ended games                          games 288  margin  -101 ±  64  won 140  errors a game   1.9  minutes  3.5
+without an overlap                       games 274  margin  -109 ±  66  won 133  errors a game   1.9  minutes  3.4
+with an overlap                          games  14  margin   +48 ± 334  won   7  errors a game   1.4  minutes  3.7
+fewest error lines (third) 0-0           games  96  margin  -193 ± 103  won  43  errors a game   0.0  minutes  3.6
+middle third 0-2                         games  96  margin    -5 ± 113  won  50  errors a game   0.9  minutes  3.4
+most error lines (third) 2-21            games  96  margin  -106 ± 118  won  47  errors a game   4.8  minutes  3.4

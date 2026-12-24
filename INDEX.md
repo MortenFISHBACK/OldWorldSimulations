@@ -58,3 +58,4 @@
 | newopp2-288-2026-12-21 | 2026-12-21 | ca728363 | 284 | 21 | batches/newopp2-288-2026-12-21/report.md |
 | newopp3-288-2026-12-22 | 2026-12-22 | 00a8f649 | 287 | 60 | batches/newopp3-288-2026-12-22/report.md |
 | newopp4-288-2026-12-24 | 2026-12-24 | de452207 | 285 | 59 | batches/newopp4-288-2026-12-24/report.md |
+| newopp5-288-2026-12-24 | 2026-12-24 | 23cd187c | 288 | 56 | batches/newopp5-288-2026-12-24/report.md |

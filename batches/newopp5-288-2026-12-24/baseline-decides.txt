@@ -1,0 +1,43 @@
+games 288
+by type and phase:
+    1644 ('Computer', 'Strategy')  (5.71 a game)
+     445 ('SpellHeldBack', 'Strategy')  (1.55 a game)
+     445 ('SpellNotCast', 'Strategy')  (1.55 a game)
+     216 ('Computer', 'Shooting')  (0.75 a game)
+     139 ('Computer', 'Movement')  (0.48 a game)
+      67 ('SpellHeldBack', 'Shooting')  (0.23 a game)
+      66 ('SpellNotCast', 'Shooting')  (0.23 a game)
+by reason:
+     681 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     433 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+     260 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+     186 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+     186 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Enchantment')
+     183 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     183 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+     163 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+     139 ('Computer', 'Movement', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+     127 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+     107 ('Computer', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a spell still in play')
+      76 ('SpellHeldBack', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      76 ('SpellNotCast', 'Strategy', 'NEW OPPONENT NOT BUILT', 'a Hex')
+      67 ('SpellHeldBack', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+      66 ('SpellNotCast', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a Vortex')
+      48 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a spell aimed by the page')
+      41 ('Computer', 'Shooting', 'NEW OPPONENT NOT BUILT', 'a spell that is not a Magic Missile, or one with no target unit')
+examples:
+   Great Bray-Shaman (Elementalism, General) does not cast Earthen Ramparts: Earthen Ramparts is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: shooting and magic at #12140 Ungors 1
+   SPELL HELD BACK: Earthen Ramparts: Earthen Ramparts is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: shooting and magic at #12140 Ungors 1 +0.9 = ~0.9 VP x 79% it stands - misca
+   SPELL NOT CAST: HELD BACK: Enchantment: Earthen Ramparts: Earthen Ramparts is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: shooting and magic at #12140 Ungors 1 +0.9 = ~0.9 VP 
+   Tries to dispel Steed of Shadows with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Great Bray-Shaman (Elementalism, General) does not cast Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: #12157 Razorgor 1 charging #12141 Ungors 
+   SPELL HELD BACK: Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: #12157 Razorgor 1 charging #12141 Ungors 2 (42% reach, half) +0.1 = ~0.1 VP x 70
+   SPELL NOT CAST: HELD BACK: Hex: Plague of Rust: Plague of Rust is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: enemy turn: #12157 Razorgor 1 charging #12141 Ungors 2 (42% reach, half) +0.1
+   Great Bray-Shaman (Daemonology) does not cast Daemonic Vessel: Daemonic Vessel lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPON
+   SPELL HELD BACK: Daemonic Vessel: Daemonic Vessel lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPONENT NOT BUILT: a spell aimed 
+   SPELL NOT CAST: HELD BACK: Enchantment: Daemonic Vessel: Daemonic Vessel lasts only this turn and no unit it works on fights this turn (no combat, no charge planned): output 0, its only risk is a miscast; NEW OPPONENT NO
+   Tries to dispel Oaken Shield with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   Sorcerer-Prophet (General) casts Vortex of Chaos: NEW OPPONENT NOT BUILT: a Vortex
+   Tries to dispel Column of Crystal with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell still in play
+   Tries to dispel Tree Singing with the Fated Dispel: NEW OPPONENT NOT BUILT: a spell that is not a Magic Missile, or one with no target unit
+   SPELL HELD BACK: Column of Crystal: Column of Crystal is not worth a cast: its best worth is not above the miscast risk (SPELL WORTH: nothing it changes = ~0 VP x 42% it stands - miscast ~0.3 = ~-0.3 VP); NEW OPPONENT NO

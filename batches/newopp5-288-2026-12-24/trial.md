@@ -1,0 +1,7 @@
+Trial n5-trial-854e on 854ea47d (L0508, L0533, L0520 seed 1, new opponent on Mine), 24 Dec 09:39-09:47 UTC (7 min with the build): all 3 ended.
+Game minutes 3.3 / 3.7 / 3.2 (newopp4 trial on de452207: 3.0 / 3.2 / 3.1).
+Thinking per game round, new opponent v Baseline: L0508 11.6 s (slowest 24.9) v 7.6; L0520 9.0 (13.7) v 12.1; L0533 4.8 (8.9) v 12.4. Longest single new-opponent wait 7.7 s. No "out of time" line (time limits lifted by OWWT_SIMULATE=1).
+Switches as on de452207 (deployment drop order, dispels, Fly move spells ON; Khsar, equal spots Q625, set-ups, restrain, after-fight choice, spells in a fight OFF), plus newly ON by default on this head: ChargeCutOn, StopsOnceSettled, FireKept (OWWT_FIRE_KEPT not off), MoveAgainOn, PlacingOn (move spells placing), ContactFirstOn.
+Finding: L0508 deployment fight read refused 3 times ("its charge reaches him from none of the places tried"); 6 and 9 OPPONENT ERROR lines in L0508 / L0533.
+Build thread 09:48 UTC: do NOT start on 854ea47d (its stress run had a Baseline stop "taken 18.1 VP, best 40.8 VP - no reason named"); a new head follows. PlacingOn (Travel Mystical Pathway, Infernal Gateway, this turn's move) and MoveAgainOn (Arcane Urgency) stay on; MoveSpellSetUpsOn and ReserveSpellsOn (Khsar's) are off by default.
+Go 10:31 UTC from the build thread on 23cd187c (stress 8/8; defaults; no new trial: 854ea47d trial + part 48 as first check).
