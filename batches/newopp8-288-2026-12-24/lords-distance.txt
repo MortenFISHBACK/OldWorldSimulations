@@ -1,0 +1,20 @@
+288
+lord (character 150+ points, alone)
+   NEW avg inches to nearest enemy after own move, rounds 1-6: [20.4, 12.6, 10.2, 10.2, 10.4, 11.1]
+   NEW within 12", share: [23, 56, 70, 70, 68, 66] moved nearer: [44, 21, 20, 20, 18, 22] away: [4, 2, 4, 5, 7, 7]
+   BASE avg inches to nearest enemy after own move, rounds 1-6: [17.5, 9.8, 8.1, 7.9, 8.3, 9.0]
+   BASE within 12", share: [26, 70, 80, 83, 80, 73] moved nearer: [46, 20, 19, 22, 25, 27] away: [1, 5, 4, 8, 7, 6]
+small character alone
+   NEW avg inches to nearest enemy after own move, rounds 1-6: [21.0, 14.1, 11.4, 11.8, 10.9, 11.0]
+   NEW within 12", share: [17, 49, 62, 60, 62, 63] moved nearer: [37, 18, 17, 14, 16, 11] away: [13, 5, 5, 6, 4, 3]
+   BASE avg inches to nearest enemy after own move, rounds 1-6: [21.4, 13.9, 11.8, 13.0, 12.0, 13.5]
+   BASE within 12", share: [15, 45, 57, 57, 62, 54] moved nearer: [31, 14, 15, 15, 14, 6] away: [1, 3, 3, 1, 4, 3]
+unit
+   NEW avg inches to nearest enemy after own move, rounds 1-6: [19.2, 13.0, 12.2, 12.6, 13.5, 13.2]
+   NEW within 12", share: [19, 50, 57, 56, 52, 54] moved nearer: [36, 16, 15, 12, 13, 12] away: [2, 2, 3, 5, 4, 4]
+   BASE avg inches to nearest enemy after own move, rounds 1-6: [19.9, 13.7, 12.2, 12.5, 12.7, 12.8]
+   BASE within 12", share: [18, 45, 54, 54, 55, 54] moved nearer: [31, 14, 16, 18, 18, 20] away: [2, 2, 3, 5, 4, 3]
+25.5 a game tie-break: nearer to an objective or an enemy
+8.7 a game the most VP
+3.1 a game tie-break: its own shot does the most wounds
+0.7 a game tie-break: stay

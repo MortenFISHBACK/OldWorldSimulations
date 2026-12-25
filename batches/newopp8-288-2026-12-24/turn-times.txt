@@ -1,0 +1,19 @@
+side A (new opponent): game rounds 2016, average 7.9 s, median 6.6 s, slowest 82.4 s, over 5 s 1304, over 15 s 201, over 30 s 19
+   single waits: 40062 rows, over 5 s 295, longest 46.2 s at (26, 'game-L0226-4-1.log.jsonl', 5, 'Movement', 'moves | parts: REACH: his charge read at a spot (whole) 45.98 s (33), REACH: charge put in on the staged board 0.22 s (33), REACH: who can charge a spot (threat search) 0.14 s (34), REACH: Charge roll walk 0.12 s (33), REACH: put-in, the fight made (lone charger) 0.10 s (33), REACH: put-in, its roll and landing (lone charger) 0.09 s (33), REACH: roll start, geometry (route) 0.07 s (66), REACH: roll walk, a landing 0.06 s (208)')
+side B (Baseline): game rounds 2016, average 10.6 s, median 8.9 s, slowest 72.8 s, over 5 s 1422, over 15 s 495, over 30 s 63
+   single waits: 32734 rows, over 5 s 837, longest 43.4 s at (90, 'game-L1017-3-1.log.jsonl', 2, 'Movement', "moves | parts: MOVES: move plans 26.54 s (1), MOVES: moves from the turn's rows 26.54 s (1), TURN: set up (job 4) 12.48 s (4), charge way, asked 5.89 s (4631), charge way, worked out 5.65 s (4172), fight figure, asked 4.01 s (1187), fight figure, worked out 3.69 s (837), reach ahead 3.48 s (2665)")
+new opponent, by decision kind:
+  moves                    11299 rows      4935 s   0.44 s a row
+  pick                      6125 rows      2196 s   0.36 s a row
+  deployment drop           2501 rows      1929 s   0.77 s a row
+  magic                     2243 rows      1534 s   0.68 s a row
+  charges                   1407 rows      1316 s   0.94 s a row
+  charge reaction           1419 rows       753 s   0.53 s a row
+  turn plan                 1728 rows       619 s   0.36 s a row
+  shooting                  2812 rows       455 s   0.16 s a row
+  dispel                    1487 rows       412 s   0.28 s a row
+  reform                    1459 rows       368 s   0.25 s a row
+  question                  3343 rows       297 s   0.09 s a row
+  combat                    1018 rows       284 s   0.28 s a row
+  facing                     489 rows       284 s   0.58 s a row
+  deployment                 576 rows       177 s   0.31 s a row

@@ -1,0 +1,10 @@
+b7 games 272
+  lords points                   NEW    699  BASE    704  new less old    -5 ±26
+  lords in a fight by round 2    NEW    177  BASE    234  new less old   -56 ±20
+  lords never fight              NEW    258  BASE    162  new less old   +96 ±19
+  lords VP earned                NEW    272  BASE    323  new less old   -51 ±32
+b8 games 288
+  lords points                   NEW    700  BASE    700  new less old    +0 ±26
+  lords in a fight by round 2    NEW    236  BASE    248  new less old   -12 ±22
+  lords never fight              NEW    182  BASE    154  new less old   +28 ±18
+  lords VP earned                NEW    365  BASE    360  new less old    +5 ±36

@@ -1,0 +1,1 @@
+- newopp8-288-2026-12-24: new opponent (o2wh81 e39e6d88) with his order for equal spots on (OWWT_Q625=on, Q656) v Baseline; 288 of 288 ended; game by game v newopp7 +97 ±67 on 272; alone -21 ±60; lords in a fight by round 2 236 v 248; replays c3b20736cc
