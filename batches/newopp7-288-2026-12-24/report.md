@@ -136,4 +136,4 @@ elements": 0. Picks priced above twice the unit's points 32 v 415; units set up 
 reads low: it writes fewer JOB SPLIT lines).
 
 - **Replays:** WarhammerOldWorldSimulator, branch claude/project-thread-jn1klg, commit 3d3fdbdb77.
-- **Archive:** OldWorldSimulations, the same branch, commit ARCHIVE.
+- **Archive:** OldWorldSimulations, the same branch, commit 66a9333.
