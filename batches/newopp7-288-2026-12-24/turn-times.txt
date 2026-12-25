@@ -1,0 +1,19 @@
+side A (new opponent): game rounds 1947, average 8.4 s, median 7.1 s, slowest 60.5 s, over 5 s 1302, over 15 s 236, over 30 s 20
+   single waits: 37203 rows, over 5 s 393, longest 36.5 s at (71, 'game-L2235-3-1.log.jsonl', 2, 'Movement', "charge reaction | parts: reaction: Stand & Shoot reads 14.87 s (1), reaction: Fire & Flee read 14.04 s (3), reaction: flee reads 6.50 s (1), REACH: roll start, geometry (route) 1.27 s (450), reaction: hold read 1.10 s (1), REACH: charge put in on the staged board 0.94 s (18), REACH: roll start, the charger's terms 0.10 s (900), REACH: roll start, terrain crossed 0.07 s (450)")
+side B (Baseline): game rounds 1948, average 11.1 s, median 9.5 s, slowest 65.6 s, over 5 s 1440, over 15 s 531, over 30 s 65
+   single waits: 30641 rows, over 5 s 866, longest 29.9 s at (92, 'game-L1331-5-1.log.jsonl', 4, 'Movement', "moves | parts: MOVES: move plans 21.25 s (1), MOVES: moves from the turn's rows 21.25 s (1), charged only if it gains him (spot) 6.15 s (866), his chargers together (sets) 5.01 s (1001), reach ahead 4.59 s (2706), TURN: set up (job 4) 4.35 s (4), reach next turn, by the move rule 4.21 s (728), move list, his 3.23 s (875)")
+new opponent, by decision kind:
+  moves                    11303 rows      5309 s   0.47 s a row
+  deployment drop           2501 rows      2097 s   0.84 s a row
+  pick                      4973 rows      1983 s   0.40 s a row
+  magic                     2207 rows      1759 s   0.80 s a row
+  charges                   1269 rows      1211 s   0.95 s a row
+  charge reaction           1350 rows       803 s   0.59 s a row
+  turn plan                 1652 rows       645 s   0.39 s a row
+  shooting                  2612 rows       463 s   0.18 s a row
+  reform                    1240 rows       370 s   0.30 s a row
+  dispel                    1291 rows       363 s   0.28 s a row
+  facing                     481 rows       346 s   0.72 s a row
+  combat                     818 rows       264 s   0.32 s a row
+  question                  2911 rows       260 s   0.09 s a row
+  deployment                 576 rows       204 s   0.35 s a row

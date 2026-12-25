@@ -1,0 +1,17 @@
+side new: games read 261, skipped (units did not match) 27
+characters hit as the target: wounded 127 (0.49 a game), wounds 342; destroyed by the end 43 (34%), by the next round 32 (25%); alive but VP given 11; points wounded 42948, destroyed 9881
+other units: wounded 562 (2.15 a game), wounds 2137; destroyed by the end 294 (52%), by the next round 201 (36%); alive but VP given 30; points wounded 83110, destroyed 35506
+how the destroyed went: other Combat 75, other Magic 56, other WarMachine 56, other Shooting 45, other FledOff 29, other RunDown 21, char Combat 14, char WarMachine 13, other Other 11, char Magic 9, char Shooting 6, other Misfire 1, char Other 1
+side old: games read 261, skipped (units did not match) 27
+characters hit as the target: wounded 161 (0.62 a game), wounds 453; destroyed by the end 72 (45%), by the next round 46 (29%); alive but VP given 10; points wounded 51423, destroyed 17973
+other units: wounded 725 (2.78 a game), wounds 2890; destroyed by the end 442 (61%), by the next round 277 (38%); alive but VP given 54; points wounded 104025, destroyed 55318
+how the destroyed went: other Combat 118, other Shooting 102, other Magic 73, other FledOff 66, other WarMachine 51, other RunDown 22, char Shooting 20, char Magic 18, char Combat 16, char WarMachine 15, other Other 8, char FledOff 3, other Misfire 2
+== newopp6
+side new: games read 277, skipped (units did not match) 11
+characters hit as the target: wounded 121 (0.44 a game), wounds 286; destroyed by the end 49 (40%), by the next round 33 (27%); alive but VP given 8; points wounded 37774, destroyed 10782
+other units: wounded 650 (2.35 a game), wounds 2471; destroyed by the end 339 (52%), by the next round 231 (36%); alive but VP given 46; points wounded 92623, destroyed 40109
+how the destroyed went: other Combat 83, other Magic 68, other WarMachine 65, other Shooting 57, other FledOff 38, other RunDown 16, char Combat 15, char Shooting 12, char WarMachine 12, other Other 12, char Magic 7, char FledOff 1, char Other 1, char RunDown 1
+side old: games read 277, skipped (units did not match) 11
+characters hit as the target: wounded 182 (0.66 a game), wounds 517; destroyed by the end 88 (48%), by the next round 64 (35%); alive but VP given 12; points wounded 56238, destroyed 23009
+other units: wounded 790 (2.85 a game), wounds 3124; destroyed by the end 480 (61%), by the next round 300 (38%); alive but VP given 55; points wounded 111706, destroyed 59495
+how the destroyed went: other Combat 129, other Shooting 114, other Magic 87, other FledOff 64, other WarMachine 47, other RunDown 30, char Shooting 25, char Magic 24, char Combat 21, char WarMachine 16, other Other 9, char RunDown 1, char FledOff 1

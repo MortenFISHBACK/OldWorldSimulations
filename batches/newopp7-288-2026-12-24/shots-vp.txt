@@ -1,0 +1,4 @@
+games ended in every batch: 271
+/home/user/n6merge new: 99 a game (shots 26, machines 42, magic 31) old: 166 a game (shots 69, machines 41, magic 55)
+/home/user/n7merge new: 99 a game (shots 21, machines 46, magic 32) old: 168 a game (shots 63, machines 52, magic 53)
+new opponent, change game by game (last less first): -0 ± 9

@@ -1,0 +1,27 @@
+round	game	turn	turnSide	phase	logId	depth	unit	other	mover	moverSide	moveType	moveLogId
+5	game-L0823-1-1.log.jsonl	4	Opponent	Movement	6609	0.01	Skeleton Skirmishers 3	off the table	Skeleton Skirmishers 3	Opponent	RemainingMove	6605
+11	game-L2231-5-1.log.jsonl	3	Mine	Shooting	6204	0.02	Skeleton Horse Archers 1	off the table	Skeleton Horse Archers 1	Mine	ReserveMove	6199
+12	game-L2934-6-1.log.jsonl	1	Opponent	Movement	5661	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	RemainingMove	5646
+15	game-L0425-5-1.log.jsonl	3	Mine	Movement	6033	0.02	Hobgoblin Wolf Riders	off the table	Hobgoblin Wolf Riders	Mine	RemainingMove	6018
+18	game-L1026-6-1.log.jsonl	3	Mine	Combat	6150	0.27	Shugengan Lord (The Sword of Reason, General)	inside Jade Lancers (Ruby Ring of Ruin)	Jade Lancers (Ruby Ring of Ruin)	Mine	FollowUp	6145
+24	game-L2735-5-1.log.jsonl	4	Mine	Movement	6387	0.02	Fell Bats	off the table	Fell Bats	Mine	RemainingMove	6385
+26	game-L0327-3-1.log.jsonl	5	Mine	Movement	6697	2.50	Deathshrieker Rocket Launcher (Renegade 2.0) 2	inside Hexwraiths 1	Hexwraiths 1	Opponent	Charge	6631
+37	game-L0114-6-1.log.jsonl	1	Mine	Movement	5438	0.02	Harpies	off the table	Harpies	Mine	RemainingMove	5420
+40	game-L0624-6-1.log.jsonl	4	Mine	Combat	6925	0.72	Rangers	inside Master Necromancer	Master Necromancer	Opponent	LumberingPivot	6910
+44	game-L1427-5-1.log.jsonl	2	Mine	Movement	5649	0.01	Ellyrian Reavers 1	off the table	Ellyrian Reavers 1	Mine	RemainingMove	5634
+53	game-L0823-1-1.log.jsonl	2	Mine	Movement	5849	6.46	Outriders 1	off the table	Outriders 1	Mine	Overrun	5582
+56	game-L1431-3-1.log.jsonl	2	Mine	Movement	5966	0.02	Ellyrian Reavers 1	off the table	Ellyrian Reavers 1	Mine	RemainingMove	5959
+59	game-L2335-1-1.log.jsonl	1	Opponent	Movement	5430	0.02	Deepwood Scouts	off the table	Deepwood Scouts	Opponent	March	5402
+60	game-L2934-6-1.log.jsonl	1	Opponent	Shooting	5601	0.01	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5599
+61	game-L0122-2-1.log.jsonl	1	Opponent	Shooting	5673	0.89	Skeleton Skirmishers 2	inside Skeleton Skirmishers 4	Skeleton Skirmishers 4	Opponent	ChariotRunners	5666
+62	game-L0323-5-1.log.jsonl	5	Opponent	Movement	7182	0.01	Skeleton Horse Archers 1	off the table	Skeleton Horse Archers 1	Opponent	RemainingMove	7174
+68	game-L1323-3-1.log.jsonl	5	Opponent	Combat	7068	0.52	Tomb King (Flail of Skulls, General)	inside Necrosphinx 2	Necrosphinx 2	Opponent	FollowUp	7067
+71	game-L2235-3-1.log.jsonl	1	Opponent	Shooting	5840	0.03	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5838
+71	game-L2235-3-1.log.jsonl	4	Opponent	Movement	7142	1.51	Glade Riders 1	inside impassable terrain (Opponent's baggage train)	Glade Riders 1	Opponent	RemainingMove	7130
+72	game-L2735-5-1.log.jsonl	6	Opponent	Shooting	7142	0.02	Glade Riders 1	off the table	Glade Riders 1	Opponent	ReserveMove	7138
+78	game-L0922-4-1.log.jsonl	1	Opponent	Shooting	5488	0.29	Skeleton Skirmishers 2	inside Skeleton Skirmishers 4	Skeleton Skirmishers 2	Opponent	ChariotRunners	5478
+81	game-L1535-5-1.log.jsonl	3	Opponent	Movement	6519	0.02	Glade Riders 1	off the table	Glade Riders 1	Opponent	RemainingMove	6496
+83	game-L2223-3-1.log.jsonl	3	Mine	Combat	6620	0.28	Tomb King (Armour of Destiny)	inside Necrosphinx 2	Tomb King (Armour of Destiny)	Mine	FollowUp	6618
+84	game-L3133-1-1.log.jsonl	6	Opponent	Shooting	6734	1.75	Glade Riders	off the table	Glade Riders	Opponent	PanicTest	6729
+94	game-L2123-5-1.log.jsonl	3	Opponent	Movement	5944	0.02	Skeleton Skirmishers 3	off the table	Skeleton Skirmishers 3	Opponent	RemainingMove	5930
+96	game-L2634-6-1.log.jsonl	1	Opponent	Shooting	5629	0.02	Glade Riders 2	off the table	Glade Riders 2	Opponent	ReserveMove	5626

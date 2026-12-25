@@ -1,0 +1,5 @@
+games in both 271: change -26 ± 55 (1 SE); better 110, worse 108, same 53
+  kills      change -24 ± 36
+  objectives change -6 ± 24
+  leaders    change +4 ± 5
+pairs with both games 133: change -12 ± 51

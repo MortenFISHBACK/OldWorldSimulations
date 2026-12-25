@@ -1,0 +1,12 @@
+rounds passed 85 of 96
+FAILED (3, ['game-L0508-4-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (19, ['game-L1135-1-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (28, ['game-L0533-5-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (30, ['game-L1013-5-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (42, ['game-L1034-2-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (53, ['game-L0733-1-1.log.jsonl new-opponent lines from []'])
+FAILED (66, ['game-L0934-4-1.log.jsonl new-opponent lines from []'])
+FAILED (67, ['game-L1135-1-1.log.jsonl new-opponent lines from []'])
+FAILED (89, ['game-L0835-1-1.log.jsonl no Baseline new-turn rows from side B'])
+FAILED (90, ['game-L1034-2-1.log.jsonl new-opponent lines from []'])
+FAILED (94, ['game-L2021-5-1.log.jsonl no Baseline new-turn rows from side B'])
