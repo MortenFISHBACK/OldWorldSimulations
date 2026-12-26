@@ -1,0 +1,26 @@
+kind | what | cause | lines | games
+move | its own shot from a spot | a skirmish unit's models at a spot are not placed | 712 | 116
+move | its own shot from a spot | wounds in more than one batch | 489 | 93
+move | its own shot from a spot | wounds not resolved as one batch | 265 | 25
+combat | pursue, overrun, follow up or restrain | no fight found after the charge | 145 | 84
+move | its own shot from a spot | the shot's count was not noted | 67 | 18
+move | a free reform | no fight found after the charge | 66 | 55
+move | its own shot from a spot | a volley gun's Artillery dice | 63 | 21
+move | its own shot from a spot | the number of shots is rolled | 36 | 14
+move | its own shot from a spot | Master Rune of Bursting Flame: 2D3 hits for each that hits | 32 | 14
+move | its own shot from a spot | the sight board does not hold the shooter there | 27 | 10
+move | its own shot from a spot | Light Cannon: D3 hits for each that hits | 23 | 8
+move | its own shot from a spot | a joined character's share | 19 | 4
+combat | pursue, overrun, follow up or restrain | a loser given ground off the table: its fight's next round is not read | 16 | 16
+move | its own shot from a spot | more than one part counted by the spot | 11 | 4
+move | its own shot from where it stands | the shot refused: a fight read would write: ShootingLog Added x1 | 11 | 6
+move | its own shot from a spot | Rivet Gun: D3 hits for each that hits | 9 | 5
+reaction | Evade | Pursuit into a Fresh Enemy | 8 | 8
+move | its own shot from where it stands | wounds not resolved as one batch | 7 | 2
+charge | RedirectTarget | no fight found after the charge | 7 | 5
+spell | dispel Spectral Doppelganger | 1 | 6 | 4
+move | its own shot from where it stands | a second casualty step on one part | 6 | 5
+combat | pursue, overrun, follow up or restrain | removal plan step 11b | 5 | 5
+move | his charges on it after a free reform | no fight found after the charge | 4 | 4
+move | its own shot from where it stands | ShootingLog Added, GameActionLog Added | 4 | 3
+combat | pursue, overrun, follow up or restrain | Vortex of Chaos | 3 | 1

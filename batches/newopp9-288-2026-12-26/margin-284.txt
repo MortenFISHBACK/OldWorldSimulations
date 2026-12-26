@@ -1,0 +1,5 @@
+games 284
+newopp9 margin a game +189 ± 68
+newopp8 margin a game (same games) -13 ± 73
+change game by game +203 ± 82
+pairs 142 newopp9 margin by pair +189 ± 59

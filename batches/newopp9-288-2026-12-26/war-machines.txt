@@ -1,0 +1,30 @@
+== new opponent
+ALL                              machines  286  shots a game  3.3  turns on table 4.9, with a target 4.6, fired  72% of those  | not fired with a target: held fire 27, moved 253, other bar 18, sheltered 17
+Great Cannon                     machines   75  shots a game  3.3  turns on table 4.8, with a target 4.7, fired  70% of those  | not fired with a target: moved 78, other bar 3, sheltered 10
+Cathayan Grand Cannon            machines   46  shots a game  3.2  turns on table 4.7, with a target 4.6, fired  70% of those  | not fired with a target: moved 56, other bar 3
+Cannon                           machines   33  shots a game  3.7  turns on table 4.9, with a target 4.2, fired  88% of those  | not fired with a target: held fire 1, other bar 2, sheltered 5
+Deathshrieker Rocket Launcher (Renegade 2.0) machines   21  shots a game  2.6  turns on table 4.6, with a target 4.5, fired  59% of those  | not fired with a target: moved 29
+Eagle-Claw Bolt Thrower          machines   20  shots a game  3.8  turns on table 5.3, with a target 4.9, fired  78% of those  | not fired with a target: moved 18
+Organ Gun                        machines   18  shots a game  4.3  turns on table 5.1, with a target 4.8, fired  90% of those  | not fired with a target: held fire 1, other bar 4
+Grudge Thrower                   machines   16  shots a game  3.8  turns on table 4.7, with a target 4.7, fired  80% of those  | not fired with a target: moved 14
+Border Princes Bombard           machines   14  shots a game  3.1  turns on table 4.9, with a target 4.9, fired  63% of those  | not fired with a target: held fire 6, moved 15, sheltered 2
+Cannon (Stalwart Rune)           machines    9  shots a game  5.0  turns on table 5.8, with a target 5.6, fired  90% of those  | not fired with a target: other bar 2
+Helblaster Volley Gun            machines    9  shots a game  1.4  turns on table 5.8, with a target 4.6, fired  32% of those  | not fired with a target: moved 28
+Bolt Thrower                     machines    9  shots a game  4.0  turns on table 5.2, with a target 5.1, fired  78% of those  | not fired with a target: held fire 1, moved 6, other bar 2
+Flame Cannon                     machines    9  shots a game  0.0  turns on table 5.7, with a target 2.3, fired   0% of those  | not fired with a target: held fire 18, other bar 2
+Dreadquake Mortar (Renegade 2.0) machines    7  shots a game  3.0  turns on table 4.6, with a target 4.6, fired  66% of those  | not fired with a target: moved 9
+== old opponent
+ALL                              machines  284  shots a game  3.9  turns on table 5.1, with a target 4.4, fired  89% of those  | not fired with a target: held fire 1, moved 3, other bar 51, sheltered 43
+Great Cannon                     machines   75  shots a game  4.1  turns on table 5.2, with a target 4.6, fired  88% of those  | not fired with a target: other bar 17, sheltered 13
+Cathayan Grand Cannon            machines   44  shots a game  3.9  turns on table 4.7, with a target 4.3, fired  90% of those  | not fired with a target: held fire 1, other bar 8, sheltered 4
+Cannon                           machines   33  shots a game  3.9  turns on table 5.4, with a target 4.5, fired  87% of those  | not fired with a target: other bar 4, sheltered 15
+Deathshrieker Rocket Launcher (Renegade 2.0) machines   21  shots a game  4.0  turns on table 4.7, with a target 4.4, fired  91% of those  | not fired with a target: moved 1, other bar 2
+Eagle-Claw Bolt Thrower          machines   20  shots a game  5.2  turns on table 5.5, with a target 5.3, fired  97% of those  | not fired with a target: 
+Organ Gun                        machines   18  shots a game  3.5  turns on table 5.8, with a target 3.8, fired  91% of those  | not fired with a target: other bar 5
+Grudge Thrower                   machines   16  shots a game  4.9  turns on table 5.4, with a target 5.3, fired  93% of those  | not fired with a target: other bar 6
+Border Princes Bombard           machines   14  shots a game  3.6  turns on table 4.4, with a target 3.9, fired  93% of those  | not fired with a target: moved 1, other bar 1, sheltered 1
+Cannon (Stalwart Rune)           machines    9  shots a game  3.2  turns on table 5.3, with a target 4.6, fired  71% of those  | not fired with a target: other bar 2, sheltered 9
+Helblaster Volley Gun            machines    9  shots a game  2.3  turns on table 4.8, with a target 2.7, fired  88% of those  | not fired with a target: moved 1
+Bolt Thrower                     machines    9  shots a game  5.2  turns on table 6.0, with a target 5.6, fired  94% of those  | not fired with a target: other bar 2, sheltered 1
+Flame Cannon                     machines    9  shots a game  0.0  turns on table 5.3, with a target 1.8, fired   0% of those  | not fired with a target: other bar 2
+Dreadquake Mortar (Renegade 2.0) machines    7  shots a game  4.1  turns on table 5.0, with a target 4.6, fired  91% of those  | not fired with a target: other bar 2

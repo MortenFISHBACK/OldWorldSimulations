@@ -1,0 +1,19 @@
+side A (new opponent): game rounds 2002, average 10.4 s, median 7.1 s, slowest 264.3 s, over 5 s 1345, over 15 s 366, over 30 s 91
+   single waits: 40627 rows, over 5 s 559, longest 154.0 s at (61, 'game-L0106-4-1.log.jsonl', 3, 'Movement', "charges | parts: sight (game) 0.07 s (55), REACH: charge put in on the staged board 0.03 s (2), REACH: Charge roll walk 0.02 s (2), REACH: put-in, its roll and landing (lone charger) 0.02 s (2), REACH: put-in, the fight made (lone charger) 0.01 s (2), REACH: roll walk start (roll terms) 0.01 s (2), REACH: roll start, the charger's terms 0.01 s (10), REACH: roll start, geometry (route) 0.01 s (5)")
+side B (Baseline): game rounds 2002, average 10.7 s, median 9.1 s, slowest 88.9 s, over 5 s 1442, over 15 s 506, over 30 s 51
+   single waits: 32512 rows, over 5 s 763, longest 52.3 s at (57, 'game-L1723-1-1.log.jsonl', 2, 'Movement', "moves | parts: MOVES: move plans 47.91 s (1), MOVES: moves from the turn's rows 47.91 s (1), charge way, asked 5.63 s (8064), charge way, worked out 5.43 s (7112), charge from a spot, asked 4.60 s (24059), charge from a spot, worked out 4.56 s (4735), TURN: set up (job 4) 2.55 s (4), tables (assessment build) 2.44 s (1)")
+new opponent, by decision kind:
+  moves                    11595 rows      5022 s   0.43 s a row
+  pick                      6188 rows      4189 s   0.68 s a row
+  charges                   1430 rows      3645 s   2.55 s a row
+  magic                     2179 rows      1810 s   0.83 s a row
+  deployment drop           2483 rows      1392 s   0.56 s a row
+  reform                    1578 rows      1085 s   0.69 s a row
+  charge reaction           1404 rows       662 s   0.47 s a row
+  turn plan                 1716 rows       600 s   0.35 s a row
+  shooting                  2980 rows       565 s   0.19 s a row
+  facing                     480 rows       394 s   0.82 s a row
+  dispel                    1427 rows       375 s   0.26 s a row
+  question                  3399 rows       282 s   0.08 s a row
+  combat                    1005 rows       217 s   0.22 s a row
+  reserve moves              368 rows       188 s   0.51 s a row

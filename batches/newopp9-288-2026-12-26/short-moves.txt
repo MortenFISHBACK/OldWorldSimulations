@@ -1,0 +1,12 @@
+/home/user/n8merge: 284 games | MOVE SHORT WHY rows: new 652 (2.3 a game), old 18 | StopsShort rows new 47 old 78
+     368  a skirmisher moved model by model
+     136  the board's move stops it N" short with move to spare: something in it
+      72  no march was made: a plain move
+      43  difficult terrain: −1 M: wood
+      28  the move costs N" with its wheel, it may go N"
+       3  difficult terrain: Move Through Cover: no −1 M
+/home/user/n9merge: 284 games | MOVE SHORT WHY rows: new 69 (0.2 a game), old 30 | StopsShort rows new 90 old 93
+      29  the move costs N" with its wheel, it may go N"
+      21  the board's move stops it N" short with move to spare: something in it
+      16  no march was made: a plain move
+       2  difficult terrain: −1 M: wood
